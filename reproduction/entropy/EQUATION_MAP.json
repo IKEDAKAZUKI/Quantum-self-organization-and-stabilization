@@ -1,8 +1,8 @@
 {
   "schema": "QTP-manuscript-equation-map-1",
-  "manuscript_revision": 63,
+  "manuscript_revision": 64,
   "source": "compiled_LaTeX_auxiliary_labels",
-  "equation_numbering_unchanged_from_revision": 62,
+  "equation_numbering_unchanged_from_revision": 63,
   "references": [
     {
       "latex_label": "sec:model",

@@ -1,6 +1,6 @@
 {
   "schema": "QTP-reproduction-metadata-1",
-  "manuscript_revision": 63,
+  "manuscript_revision": 64,
   "settings_preserved_from_revision": 62,
   "repository": "https://github.com/IKEDAKAZUKI/Quantum-self-organization-and-stabilization",
   "repository_directory": "reproduction/entropy",
@@ -1121,5 +1121,34 @@
       "input_and_proof_provenance"
     ],
     "standalone_manuscript_build": false
+  },
+  "manuscript_time_notation": {
+    "scope": "manuscript_time_symbols_and_their_distinct_numerical_instances",
+    "main_text_persistence_start": {
+      "symbol": "t_0",
+      "value": 400
+    },
+    "continuation_observation_sequence": {
+      "symbol": "tau_j",
+      "first_symbol": "tau_0",
+      "first_value": 400,
+      "times_key": "observation_design.continuation.times"
+    },
+    "output_entropy_comparison": {
+      "t_1": 400,
+      "t_2": 1200,
+      "quantitative_increment_bounds_apply_to_this_pair": true
+    },
+    "register_exposure": {
+      "symbol": "T_0",
+      "meaning": "time_integral_of_the_number_of_unconverted_registers",
+      "is_observation_time": false
+    },
+    "autonomous_classicalization_reference": {
+      "symbol": "t_*",
+      "value": 345,
+      "ensemble": "48_original_autonomous_runs",
+      "separate_from_entropy_persistence_start": true
+    }
   }
 }

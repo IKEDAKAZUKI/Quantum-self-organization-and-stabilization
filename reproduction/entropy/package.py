@@ -18,8 +18,8 @@ SELECTION_FILE = "DISTRIBUTION_FILES.json"
 DATA_HASH_FILE = "SOURCE_DATA_SHA256.json"
 MANIFEST_FILE = "DISTRIBUTION_MANIFEST.json"
 GENERATED_FILES = {DATA_HASH_FILE, MANIFEST_FILE}
-RELEASE = "QTP entropy v63"
-ARCHIVE_ROOT = "QTP_Entropy_Reproduction_v63"
+RELEASE = "QTP entropy v64"
+ARCHIVE_ROOT = "QTP_Entropy_Reproduction_v64"
 FORBIDDEN_DIRECTORIES = {
     "history", "archive", "archives", "feedback", "validation", "review",
     "__pycache__", ".pytest_cache", "node_modules", ".git", "qa",
@@ -43,7 +43,7 @@ def validate_relative_name(name: str) -> None:
            for part in path.parts[:-1]):
         raise ValueError(f"Historical or temporary directory is not distributable: {name}")
     for match in re.finditer(r"(?:^|[_-])v(\d+)(?=[_.-]|$)", path.name, flags=re.IGNORECASE):
-        if match.group(1) != "63":
+        if match.group(1) != "64":
             raise ValueError(f"A previous-release filename was selected: {name}")
 
 
@@ -144,7 +144,7 @@ def make_package(root: Path, output: Path) -> dict:
     }
     write_json(root / MANIFEST_FILE, manifest)
     output.parent.mkdir(parents=True, exist_ok=True)
-    timestamp = datetime.fromtimestamp(int(os.environ.get("SOURCE_DATE_EPOCH", "1795996800")), timezone.utc)
+    timestamp = datetime.fromtimestamp(int(os.environ.get("SOURCE_DATE_EPOCH", "1796083200")), timezone.utc)
     if timestamp.year < 1980:
         raise ValueError("ZIP timestamps must be in 1980 or later.")
     date_time = (timestamp.year, timestamp.month, timestamp.day,
