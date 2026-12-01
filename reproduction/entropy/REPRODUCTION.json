@@ -1,0 +1,1125 @@
+{
+  "schema": "QTP-reproduction-metadata-1",
+  "manuscript_revision": 63,
+  "settings_preserved_from_revision": 62,
+  "repository": "https://github.com/IKEDAKAZUKI/Quantum-self-organization-and-stabilization",
+  "repository_directory": "reproduction/entropy",
+  "path_base": "directory_containing_this_file",
+  "entry_point": "reproduce.py",
+  "scope": {
+    "units": {
+      "entropy": "nats_per_cell",
+      "time": "D4_inverse",
+      "D4": 1
+    },
+    "statistical_observation": "one_independent_whole_lattice_history",
+    "conditioning": [
+      "initial_occupation_configuration",
+      "static_disorder"
+    ],
+    "cohort_assignments_fixed_across_times_and_continuation": true,
+    "reference_development_independent_of_evaluation": true,
+    "include_all_histories_in_persistence": true,
+    "include_histories_failing_at_time_400": true,
+    "persistence_time_scope": "predetermined_observation_times_only",
+    "uninterrupted_continuous_time_persistence_claimed": false,
+    "monte_carlo_standard_errors_are_simultaneous_confidence_bands": false,
+    "new_physical_trajectories_in_this_revision": 0,
+    "new_reference_fits_in_this_revision": 0,
+    "new_probability_events_in_this_revision": 0,
+    "completion_probability_bounds_extend_by_irreversibility_to_all_times_at_least": 400,
+    "completion_based_register_entropy_upper_bounds_extend_to_all_times_at_least": 400
+  },
+  "recomputation_capabilities": {
+    "analytic_bounds": [
+      {
+        "calculation": "record_entropy_lower_bound",
+        "script": "code/reservoir_correlations/evaluate_record_bound.py",
+        "documented_parameters": "data/models/leakage_repair_parameters.json",
+        "runtime_parameters_embedded_in_script": true,
+        "comparison": "data/reference_results/reservoir_correlations/exact_rational_certificate.json"
+      },
+      {
+        "calculation": "coherence_solution_and_archived_comparison",
+        "script": "code/coherence_comparison/evaluate_coherence_gap.py",
+        "inputs": [
+          "data/models/coherence_parameters.json"
+        ],
+        "comparison": "data/reference_results/coherence_comparison/uniform_gap_certificate.json"
+      },
+      {
+        "calculation": "full_generator_temporal_mode_upper_bounds_and_two_time_output_increment",
+        "script": "code/full_generator_bounds/evaluate_bounds.py",
+        "inputs": [
+          "data/full_generator_bounds/inputs.json"
+        ],
+        "comparison": [
+          "data/full_generator_bounds/results.json",
+          "data/full_generator_bounds/curve.csv"
+        ]
+      },
+      {
+        "calculation": "emission_count_entropy_corrections_and_mean_sector_increments",
+        "script": "code/count_sector_increase/verify_count_sector_increase.py",
+        "inputs": [
+          "data/count_sector_increase/inputs.json"
+        ],
+        "comparison": "data/count_sector_increase/results.json",
+        "also_checks_archived_endpoint_fraction_targets": true
+      }
+    ],
+    "saved_score_reaggregation": {
+      "script": "code/release_claims/verify_claims.py",
+      "scores": "data/protocol_entropy/late_parent_scores.csv",
+      "score_rows": 13320,
+      "means": 60,
+      "covariance_entries": 1200,
+      "mean_definition_source": "data/protocol_entropy/late_variable_definitions.csv",
+      "covariance_reference": "data/protocol_entropy/late_mean_covariance.csv",
+      "covariance_includes_parent_overlap_and_paired_time_dependence": true,
+      "fixed_membership_group_sizes": [
+        60,
+        192
+      ],
+      "conditional_stripe_entropy_standard_errors": {
+        "persistence_probability_lower_bound_held_fixed": 0.981,
+        "reestimate_probability_bound_during_error_propagation": false
+      }
+    },
+    "saved_count_recomputation": {
+      "script": "code/release_claims/verify_claims.py",
+      "input": "data/protocol_entropy/main_summary.json",
+      "json_keys": [
+        "completion_cohort_counts",
+        "continuation.headline_common_400_to1200"
+      ],
+      "outputs": [
+        "completion_probability_endpoints",
+        "persistence_probability_endpoints",
+        "register_entropy_upper_endpoints",
+        "conversion_output_lower_endpoints",
+        "classical_persistence_lower_endpoints"
+      ],
+      "raw_history_classification_recomputed": false
+    },
+    "archived_summary_checks_only": {
+      "quantities": [
+        "earlier_paired_entropy_errors",
+        "intermediate_register_lower_endpoints"
+      ],
+      "sources": [
+        "data/protocol_entropy/main_summary.json",
+        "data/protocol_entropy/matched_entropy_bounds.csv"
+      ],
+      "raw_scores_for_these_checks_included": false
+    },
+    "figure_regeneration": {
+      "script": "code/figures/compose_figures.py",
+      "manuscript_figures": [
+        6,
+        7
+      ],
+      "regenerated": [
+        "figure_composition",
+        "labels",
+        "analytic_output_bound_curves"
+      ],
+      "preserved_empirical_vector_panels": "data/figure_panels",
+      "empirical_panels_reestimated_from_trajectories": false,
+      "font": "code/figures/fonts/Tinos-Regular.ttf",
+      "font_license": "code/figures/fonts/LICENSE.txt"
+    },
+    "unavailable_in_this_entropy_bundle": [
+      "full_physical_histories",
+      "fitted_reference_objects",
+      "raw_intermediate_register_path_scores"
+    ],
+    "unsupported_operations": [
+      "generate_original_lattice_trajectories",
+      "refit_original_reference_distributions",
+      "rescore_original_physical_configurations"
+    ],
+    "reference_definition_excerpts": {
+      "directory": "code/reference_definition",
+      "checked_source_files": 10,
+      "audit": "code/reference_definition/reference_definition_audit.json",
+      "executed_by_standard_replay": false,
+      "historical_imports_and_paths_preserved": true
+    }
+  },
+  "observation_design": {
+    "common": {
+      "initial_time_included": true,
+      "positive_time_count": 129,
+      "total_time_count": 130,
+      "times": [
+        0.0,
+        0.001,
+        0.002,
+        0.005,
+        0.01,
+        0.02,
+        0.05,
+        0.075,
+        0.1,
+        0.15,
+        0.2,
+        0.3,
+        0.5,
+        0.75,
+        1.0,
+        1.5,
+        2.0,
+        3.0,
+        5.0,
+        7.5,
+        10.0,
+        15.0,
+        20.0,
+        25.0,
+        30.0,
+        35.0,
+        40.0,
+        45.0,
+        50.0,
+        52.5,
+        55.0,
+        57.5,
+        60.0,
+        62.5,
+        65.0,
+        67.5,
+        70.0,
+        72.5,
+        75.0,
+        77.5,
+        80.0,
+        82.5,
+        85.0,
+        87.5,
+        90.0,
+        92.5,
+        95.0,
+        97.5,
+        100.0,
+        102.5,
+        105.0,
+        107.5,
+        110.0,
+        112.5,
+        115.0,
+        117.5,
+        120.0,
+        122.5,
+        125.0,
+        127.5,
+        130.0,
+        132.5,
+        135.0,
+        137.5,
+        140.0,
+        142.5,
+        145.0,
+        147.5,
+        150.0,
+        152.5,
+        155.0,
+        157.5,
+        160.0,
+        162.5,
+        165.0,
+        167.5,
+        170.0,
+        172.5,
+        175.0,
+        177.5,
+        180.0,
+        182.5,
+        185.0,
+        187.5,
+        190.0,
+        192.5,
+        195.0,
+        197.5,
+        200.0,
+        202.5,
+        205.0,
+        207.5,
+        210.0,
+        212.5,
+        215.0,
+        217.5,
+        220.0,
+        222.5,
+        225.0,
+        227.5,
+        230.0,
+        232.5,
+        235.0,
+        237.5,
+        240.0,
+        242.5,
+        245.0,
+        247.5,
+        250.0,
+        255.0,
+        260.0,
+        265.0,
+        270.0,
+        275.0,
+        280.0,
+        285.0,
+        290.0,
+        295.0,
+        300.0,
+        300.05,
+        310.0,
+        320.0,
+        330.0,
+        340.0,
+        350.0,
+        360.0,
+        370.0,
+        380.0,
+        390.0,
+        400.0
+      ],
+      "fixed_before_outcome_inspection": true,
+      "source": "code/reference_definition/common_time_entropy_jump.cpp",
+      "source_symbol": "saves",
+      "independent_check": "data/protocol_entropy/matched_entropy_bounds.csv:t"
+    },
+    "continuation": {
+      "times": [
+        400.0,
+        402.5,
+        405.0,
+        407.5,
+        410.0,
+        412.5,
+        415.0,
+        417.5,
+        420.0,
+        422.5,
+        425.0,
+        427.5,
+        430.0,
+        432.5,
+        435.0,
+        437.5,
+        440.0,
+        442.5,
+        445.0,
+        447.5,
+        450.0,
+        452.5,
+        455.0,
+        457.5,
+        460.0,
+        462.5,
+        465.0,
+        467.5,
+        470.0,
+        472.5,
+        475.0,
+        477.5,
+        480.0,
+        482.5,
+        485.0,
+        487.5,
+        490.0,
+        492.5,
+        495.0,
+        497.5,
+        500.0,
+        502.5,
+        505.0,
+        507.5,
+        510.0,
+        512.5,
+        515.0,
+        517.5,
+        520.0,
+        522.5,
+        525.0,
+        527.5,
+        530.0,
+        532.5,
+        535.0,
+        537.5,
+        540.0,
+        542.5,
+        545.0,
+        547.5,
+        550.0,
+        552.5,
+        555.0,
+        557.5,
+        560.0,
+        562.5,
+        565.0,
+        567.5,
+        570.0,
+        572.5,
+        575.0,
+        577.5,
+        580.0,
+        582.5,
+        585.0,
+        587.5,
+        590.0,
+        592.5,
+        595.0,
+        597.5,
+        600.0,
+        602.5,
+        605.0,
+        607.5,
+        610.0,
+        612.5,
+        615.0,
+        617.5,
+        620.0,
+        622.5,
+        625.0,
+        627.5,
+        630.0,
+        632.5,
+        635.0,
+        637.5,
+        640.0,
+        642.5,
+        645.0,
+        647.5,
+        650.0,
+        652.5,
+        655.0,
+        657.5,
+        660.0,
+        662.5,
+        665.0,
+        667.5,
+        670.0,
+        672.5,
+        675.0,
+        677.5,
+        680.0,
+        682.5,
+        685.0,
+        687.5,
+        690.0,
+        692.5,
+        695.0,
+        697.5,
+        700.0,
+        702.5,
+        705.0,
+        707.5,
+        710.0,
+        712.5,
+        715.0,
+        717.5,
+        720.0,
+        722.5,
+        725.0,
+        727.5,
+        730.0,
+        732.5,
+        735.0,
+        737.5,
+        740.0,
+        742.5,
+        745.0,
+        747.5,
+        750.0,
+        752.5,
+        755.0,
+        757.5,
+        760.0,
+        762.5,
+        765.0,
+        767.5,
+        770.0,
+        772.5,
+        775.0,
+        777.5,
+        780.0,
+        782.5,
+        785.0,
+        787.5,
+        790.0,
+        792.5,
+        795.0,
+        797.5,
+        800.0,
+        802.5,
+        805.0,
+        807.5,
+        810.0,
+        812.5,
+        815.0,
+        817.5,
+        820.0,
+        822.5,
+        825.0,
+        827.5,
+        830.0,
+        832.5,
+        835.0,
+        837.5,
+        840.0,
+        842.5,
+        845.0,
+        847.5,
+        850.0,
+        852.5,
+        855.0,
+        857.5,
+        860.0,
+        862.5,
+        865.0,
+        867.5,
+        870.0,
+        872.5,
+        875.0,
+        877.5,
+        880.0,
+        882.5,
+        885.0,
+        887.5,
+        890.0,
+        892.5,
+        895.0,
+        897.5,
+        900.0,
+        902.5,
+        905.0,
+        907.5,
+        910.0,
+        912.5,
+        915.0,
+        917.5,
+        920.0,
+        922.5,
+        925.0,
+        927.5,
+        930.0,
+        932.5,
+        935.0,
+        937.5,
+        940.0,
+        942.5,
+        945.0,
+        947.5,
+        950.0,
+        952.5,
+        955.0,
+        957.5,
+        960.0,
+        962.5,
+        965.0,
+        967.5,
+        970.0,
+        972.5,
+        975.0,
+        977.5,
+        980.0,
+        982.5,
+        985.0,
+        987.5,
+        990.0,
+        992.5,
+        995.0,
+        997.5,
+        1000.0,
+        1002.5,
+        1005.0,
+        1007.5,
+        1010.0,
+        1012.5,
+        1015.0,
+        1017.5,
+        1020.0,
+        1022.5,
+        1025.0,
+        1027.5,
+        1030.0,
+        1032.5,
+        1035.0,
+        1037.5,
+        1040.0,
+        1042.5,
+        1045.0,
+        1047.5,
+        1050.0,
+        1052.5,
+        1055.0,
+        1057.5,
+        1060.0,
+        1062.5,
+        1065.0,
+        1067.5,
+        1070.0,
+        1072.5,
+        1075.0,
+        1077.5,
+        1080.0,
+        1082.5,
+        1085.0,
+        1087.5,
+        1090.0,
+        1092.5,
+        1095.0,
+        1097.5,
+        1100.0,
+        1102.5,
+        1105.0,
+        1107.5,
+        1110.0,
+        1112.5,
+        1115.0,
+        1117.5,
+        1120.0,
+        1122.5,
+        1125.0,
+        1127.5,
+        1130.0,
+        1132.5,
+        1135.0,
+        1137.5,
+        1140.0,
+        1142.5,
+        1145.0,
+        1147.5,
+        1150.0,
+        1152.5,
+        1155.0,
+        1157.5,
+        1160.0,
+        1162.5,
+        1165.0,
+        1167.5,
+        1170.0,
+        1172.5,
+        1175.0,
+        1177.5,
+        1180.0,
+        1182.5,
+        1185.0,
+        1187.5,
+        1190.0,
+        1192.5,
+        1195.0,
+        1197.5,
+        1200.0
+      ],
+      "observation_count": 321,
+      "start": 400,
+      "stop": 1200,
+      "spacing": {
+        "numerator": 5,
+        "denominator": 2
+      },
+      "histories_per_morphology": 512,
+      "state": "complete_Markov_state_at_400",
+      "future_random_numbers_independent": true,
+      "generator_unchanged": true,
+      "criteria_fixed": true,
+      "grid_and_probability_allocation_fixed_before_outcome_inspection": true,
+      "first_failure_index_origin": 0,
+      "no_failure_manuscript_convention": "infinity",
+      "no_failure_finite_observation_sentinel": 321,
+      "source": "data/protocol_entropy/main_summary.json:continuation"
+    },
+    "late_entropy_times": [
+      400.0,
+      500.0,
+      600.0,
+      800.0,
+      1200.0
+    ]
+  },
+  "sampling": {
+    "initial_comparison": {
+      "histories_per_condition": 2048,
+      "upper_reference_at_time": 1,
+      "training": 12,
+      "validation": 4,
+      "refit": 16,
+      "independent_evaluation": 16,
+      "archived_source": {
+        "revision": 62,
+        "file": "README.txt",
+        "heading": "SAMPLING AND OBSERVATION SETTINGS"
+      }
+    },
+    "common_ensembles": [
+      {
+        "registers": false,
+        "histories_per_morphology": 128,
+        "excluded_pilot_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "training": {
+          "start_inclusive": 8,
+          "stop_exclusive": 128,
+          "modulus": 8,
+          "residues": [
+            0,
+            1
+          ],
+          "count": 30
+        },
+        "validation": {
+          "start_inclusive": 8,
+          "stop_exclusive": 128,
+          "modulus": 8,
+          "residues": [
+            2,
+            3
+          ],
+          "count": 30
+        },
+        "development_refit": {
+          "start_inclusive": 8,
+          "stop_exclusive": 128,
+          "modulus": 8,
+          "residues": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "count": 60
+        },
+        "lower_evaluation": {
+          "start_inclusive": 8,
+          "stop_exclusive": 128,
+          "modulus": 8,
+          "residues": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 60
+        },
+        "upper_evaluation": {
+          "start_inclusive": 8,
+          "stop_exclusive": 128,
+          "modulus": 8,
+          "residues": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 60
+        }
+      },
+      {
+        "registers": true,
+        "histories_per_morphology": 512,
+        "excluded_pilot_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "training": {
+          "start_inclusive": 8,
+          "stop_exclusive": 512,
+          "modulus": 8,
+          "residues": [
+            0,
+            1
+          ],
+          "count": 126
+        },
+        "validation": {
+          "start_inclusive": 8,
+          "stop_exclusive": 512,
+          "modulus": 8,
+          "residues": [
+            2,
+            3
+          ],
+          "count": 126
+        },
+        "development_refit": {
+          "start_inclusive": 8,
+          "stop_exclusive": 512,
+          "modulus": 8,
+          "residues": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "count": 252
+        },
+        "lower_evaluation": {
+          "start_inclusive": 8,
+          "stop_exclusive": 512,
+          "modulus": 8,
+          "residues": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 252
+        },
+        "upper_evaluation": {
+          "start_inclusive": 128,
+          "stop_exclusive": 512,
+          "modulus": 8,
+          "residues": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 192
+        },
+        "upper_evaluation_is_subset_of_lower": true
+      }
+    ],
+    "assignment_sources": [
+      "data/protocol_entropy/cohort_provenance.json",
+      "data/protocol_entropy/late_frozen_plan.json",
+      "code/reference_definition/score_common_windows.py"
+    ],
+    "labyrinth_separate_entropy_comparisons": {
+      "refined_early_upper_time": 1,
+      "refined_early_upper_independent_evaluation": 512,
+      "paired_early_upper_late_lower_independent_histories": 128,
+      "paired_endpoints_use_same_parent_histories": true
+    },
+    "labyrinth_completion_extension": {
+      "initial_independent_histories": 512,
+      "additional_independent_histories": 128,
+      "total_histories": 640,
+      "additional_sample_generated_after_initial_sample_inspection": true,
+      "comparison_time": 400,
+      "all_sampled_histories_complete": true,
+      "bound_uniform_in_sample_size": true,
+      "failure_probability": {
+        "numerator": 559,
+        "denominator": 726000
+      },
+      "separate_from_original_512_history_persistence_ensemble": true,
+      "source": "data/protocol_entropy/main_summary.json:completion_cohort_counts"
+    }
+  },
+  "reference_settings": {
+    "occupation_lower": {
+      "late_window_duration": 0.1,
+      "window": "[t-0.1,t]",
+      "up_rate": "b0+a0*max(-d,0)",
+      "down_rate": "b0+a0*max(d,0)",
+      "displacement_d": "occupation_index_minus_window_start_occupation_index",
+      "morphologies": {
+        "stripe": {
+          "a0": 5,
+          "b0": 2
+        },
+        "spot": {
+          "a0": 5,
+          "b0": 2
+        },
+        "labyrinth": {
+          "a0": 0,
+          "b0": 3.563
+        }
+      },
+      "reference_support": "all_integer_displacements",
+      "reference_outward_rates_retained_at_physical_cutoff": true,
+      "label_states": 5,
+      "label_generator_independent_of_occupation": true,
+      "reference_conversion_rate_with_registers": 0.002,
+      "reference_conversion_rate_without_registers": 0,
+      "physical_source_dephasing_leakage_repair_rates_retained": true,
+      "includes_occupation_and_conversion_path_costs": true,
+      "sources": [
+        "code/reference_definition/reference_probabilities.py",
+        "code/reference_definition/refine_homogeneous_reference.py",
+        "code/reference_definition/score_lower.py",
+        "code/reference_definition/lower_provenance.json",
+        "code/reference_definition/support_consistency.json"
+      ]
+    },
+    "unconditional_upper": {
+      "early_labyrinth_lattice_orderings": 4,
+      "early_labyrinth_ordering_weights": "equal",
+      "late_gaussian_components": {
+        "stripe": 4,
+        "spot": 1,
+        "labyrinth": 1
+      },
+      "uniform_jitter_interval": [
+        -0.5,
+        0.5
+      ],
+      "uniform_jitter_averaged_analytically": true,
+      "choices_fixed_before_independent_evaluation": true,
+      "frozen_plan": "data/protocol_entropy/late_frozen_plan.json",
+      "selected_parameters": "data/protocol_entropy/late_frozen_selection.json",
+      "same_126_validation_and_252_development_histories_used_at_late_times": true
+    },
+    "register_lower": {
+      "independent_histories": 384,
+      "history_ids_start_inclusive": 128,
+      "history_ids_stop_exclusive": 512,
+      "window_duration": 20,
+      "stored_reference_clock": 0.002,
+      "reweighted_reference_clock": "ln(2)/20",
+      "adjacent_stored_windows": 4,
+      "stored_window_duration": 5,
+      "reported_observation_count": 93,
+      "reported_time_range": [
+        20,
+        300
+      ],
+      "exact_certified_observation_subset_available_in_compact_bundle": false,
+      "observation_count_status": "preserved_archived_design_count",
+      "inactive_register_exposure": "A_tau*Delta_t-sum_j(t-T_j)",
+      "maximum_physical_conversion_rate": 0.082,
+      "conditions": [
+        "Lambda_max*Delta_t<=exp(1)*ln(2)",
+        "0<lambda0<=ln(2)/Delta_t"
+      ],
+      "archived_source": {
+        "revision": 62,
+        "file": "README.txt",
+        "heading": "REGISTER IMPLEMENTATION AND PROBABILITY ALLOCATION"
+      }
+    },
+    "register_upper": {
+      "history_assignment": {
+        "start_inclusive": 128,
+        "stop_exclusive": 512,
+        "modulus": 8,
+        "residues": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 192
+      },
+      "observation_grid": "observation_design.common.times",
+      "exclude_initial_time": true,
+      "positive_time_count": 129,
+      "log_2_to_M_minus_1_over_M_upper_bound": "ln(2)",
+      "parent_identifiers_retained_for_covariance": true
+    }
+  },
+  "probability_allocation": {
+    "alpha_stat": {
+      "numerator": 13,
+      "denominator": 1089000
+    },
+    "alpha_stat_original_expression": "0.039/3267",
+    "delta_stat": {
+      "numerator": 559,
+      "denominator": 363000
+    },
+    "delta_stat_original_expression": "129*alpha_stat",
+    "allocations": [
+      {
+        "family": "converted_fraction",
+        "inequality_count": 1548,
+        "failure_per_inequality": {
+          "numerator": 13,
+          "denominator": 1089000
+        }
+      },
+      {
+        "family": "register_lower",
+        "inequality_count": 558,
+        "failure_per_inequality": {
+          "numerator": 13,
+          "denominator": 1089000
+        }
+      },
+      {
+        "family": "register_upper",
+        "inequality_count": 387,
+        "failure_per_inequality": {
+          "numerator": 13,
+          "denominator": 1089000
+        }
+      },
+      {
+        "family": "completion_regular",
+        "band_count": 5,
+        "failure_per_band": {
+          "numerator": 559,
+          "denominator": 363000
+        }
+      },
+      {
+        "family": "labyrinth_completion_split",
+        "bound_count": 2,
+        "failure_per_bound": {
+          "numerator": 559,
+          "denominator": 726000
+        }
+      },
+      {
+        "family": "persistence",
+        "band_count": 6,
+        "failure_per_band": {
+          "numerator": 1,
+          "denominator": 6000
+        }
+      }
+    ],
+    "register_and_conversion_total": {
+      "numerator": 39,
+      "denominator": 1000
+    },
+    "persistence_total": {
+      "numerator": 1,
+      "denominator": 1000
+    },
+    "assigned_total": {
+      "numerator": 1,
+      "denominator": 25
+    },
+    "unassigned_legacy_information_allowance": {
+      "numerator": 1,
+      "denominator": 100
+    },
+    "unassigned_allowance_redistributed": false,
+    "reported_failure_budget": {
+      "numerator": 1,
+      "denominator": 20
+    },
+    "reported_joint_confidence_at_least": {
+      "numerator": 19,
+      "denominator": 20
+    },
+    "combination": "union_bound",
+    "independence_between_bounds_required": false,
+    "implementation": "code/release_claims/verify_claims.py",
+    "saved_current_claims": "data/release_claims/results.json",
+    "legacy_metadata": "data/protocol_entropy/main_summary.json:confidence_allocation",
+    "legacy_information_events_used_by_current_claims": false
+  },
+  "separable_bound_evaluation": {
+    "theta": 0.15,
+    "admissibility": [
+      "0<theta<1",
+      "d>0"
+    ],
+    "original_repository_function": "qtp.bounds.comparison_constants",
+    "manuscript_coefficient_definitions": "manuscript/comparison_proof.tex",
+    "physical_parameters": "manuscript/parameters.tex"
+  },
+  "output_entropy_evaluation": {
+    "common_coherence_ceiling": 783,
+    "temporal_level_J": 22,
+    "early_time": 400,
+    "late_time": 1200,
+    "quantum_output_increment_lower": 0.57,
+    "mean_sector_entropy_increment_strict_lower": 0.25,
+    "source": "data/full_generator_bounds/inputs.json",
+    "count_source": "data/count_sector_increase/inputs.json",
+    "bounds_use_specified_reservoir_realization_and_channel_grouping": true,
+    "long_time_scope": "fixed_finite_lattice_and_fixed_occupation_cutoff",
+    "endpoint_fraction_supplements_remain_in_code_and_saved_results": true
+  },
+  "lyapunov_historical_summary": {
+    "autonomous_runs": 48,
+    "stored_post_classicalization_configurations": 9225,
+    "end_time": 1200,
+    "maximum_V_up_per_cell_approximate": -0.000908,
+    "reference_time_t_star": 345,
+    "all_registers_converted_in_all_48_sampled_runs_at_t_star": true,
+    "maximum_abs_u_at_t_star_upper": 0.87,
+    "box_U": 1,
+    "box_condition_applies_to": "configurations_at_t_star",
+    "negative_V_up_condition_applies_to": "all_stored_post_classicalization_configurations_through_1200",
+    "morphology_filter_applied": false,
+    "lattice_sizes_checked": 1,
+    "deterministic_statement": "For each stated t_star configuration and every allowed static disorder realization.",
+    "finite_noise_statement": "Observed persistence over the reported simulation interval.",
+    "raw_configurations_in_entropy_bundle": false,
+    "rerun_by_reproduce_py": false,
+    "status": "preserved_historical_validation_summary",
+    "archived_source": {
+      "revision": 62,
+      "file": "README.txt",
+      "heading": "LYAPUNOV CONFIGURATION CHECKS"
+    }
+  },
+  "runtime": {
+    "historically_validated_python": "3.12",
+    "requirements_file": "requirements.txt",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "mpmath": "1.3.0",
+      "matplotlib": "3.10.8",
+      "PyMuPDF": "1.26.6"
+    },
+    "full_replay_requires_network_after_dependencies_installed": false,
+    "raw_reference_excerpt_programs_are_standalone_reproduction_commands": false
+  },
+  "commands": {
+    "working_directory": "bundle_root",
+    "shell_required": false,
+    "install_dependencies_argv": [
+      "python3",
+      "-m",
+      "pip",
+      "install",
+      "-r",
+      "requirements.txt"
+    ],
+    "recompute_and_check_argv": [
+      "python3",
+      "reproduce.py"
+    ],
+    "recompute_and_retain_argv": [
+      "python3",
+      "reproduce.py",
+      "--output-dir",
+      "{output_dir}"
+    ],
+    "output_dir_requirement": {
+      "absolute": true,
+      "outside_bundle": true,
+      "empty": true
+    },
+    "retained_report": "{output_dir}/reproduction_summary.json",
+    "numeric_comparison_tolerance": {
+      "relative": 2e-11,
+      "absolute": 2e-13
+    }
+  },
+  "settings_source_archive": {
+    "name": "QTP_Readability_Revision_v62.zip",
+    "sha256": "5bfc5f353ce766e51d3c7b798f509be003d450e815b19f5ece7014cb015dd545"
+  },
+  "source_fragments": {
+    "purpose": [
+      "mathematical_definitions",
+      "input_and_proof_provenance"
+    ],
+    "standalone_manuscript_build": false
+  }
+}

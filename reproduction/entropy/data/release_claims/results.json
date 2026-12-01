@@ -1,0 +1,278 @@
+{
+  "schema": "QTP-release-claims-1",
+  "passed": true,
+  "late_parent_score_reaggregation": {
+    "score_rows": 13320,
+    "mean_variables": 60,
+    "covariance_entries": 1200,
+    "cohorts": [
+      {
+        "family": "stripe",
+        "lower_parents": 252,
+        "upper_parents": 192,
+        "shared_parents": 192,
+        "lower_only_parents": 60
+      },
+      {
+        "family": "spot",
+        "lower_parents": 252,
+        "upper_parents": 192,
+        "shared_parents": 192,
+        "lower_only_parents": 60
+      },
+      {
+        "family": "labyrinth",
+        "lower_parents": 252,
+        "upper_parents": 192,
+        "shared_parents": 192,
+        "lower_only_parents": 60
+      }
+    ],
+    "maximum_mean_discrepancy": 0.0,
+    "maximum_covariance_discrepancy": 2.0328790734103208e-20,
+    "fixed_reference_selection_verified": true,
+    "fitted_models_rescored": false
+  },
+  "entropy": {
+    "late_increments": [
+      {
+        "family": "stripe",
+        "time": 400,
+        "increment_lower_estimate": 0.43090123663087965,
+        "mcse": 0.0012132173696173167
+      },
+      {
+        "family": "stripe",
+        "time": 500,
+        "increment_lower_estimate": 0.4312335585829018,
+        "mcse": 0.001312859636816555
+      },
+      {
+        "family": "stripe",
+        "time": 600,
+        "increment_lower_estimate": 0.4299905283966886,
+        "mcse": 0.001119894756774513
+      },
+      {
+        "family": "stripe",
+        "time": 800,
+        "increment_lower_estimate": 0.4313414319772416,
+        "mcse": 0.0011860534967139701
+      },
+      {
+        "family": "stripe",
+        "time": 1200,
+        "increment_lower_estimate": 0.42851400108050697,
+        "mcse": 0.0012493086980514432
+      },
+      {
+        "family": "spot",
+        "time": 400,
+        "increment_lower_estimate": 0.44605273591112427,
+        "mcse": 0.0011709811068016422
+      },
+      {
+        "family": "spot",
+        "time": 500,
+        "increment_lower_estimate": 0.44322703766257654,
+        "mcse": 0.001103009347451141
+      },
+      {
+        "family": "spot",
+        "time": 600,
+        "increment_lower_estimate": 0.4425437042724337,
+        "mcse": 0.001178965223537366
+      },
+      {
+        "family": "spot",
+        "time": 800,
+        "increment_lower_estimate": 0.4445792392201181,
+        "mcse": 0.001252351583270338
+      },
+      {
+        "family": "spot",
+        "time": 1200,
+        "increment_lower_estimate": 0.44369698394241974,
+        "mcse": 0.0013204179761065738
+      },
+      {
+        "family": "labyrinth",
+        "time": 400,
+        "increment_lower_estimate": 0.45863357839477337,
+        "mcse": 0.000684060994382126
+      },
+      {
+        "family": "labyrinth",
+        "time": 500,
+        "increment_lower_estimate": 0.45801838661257144,
+        "mcse": 0.0007255921731978846
+      },
+      {
+        "family": "labyrinth",
+        "time": 600,
+        "increment_lower_estimate": 0.4575074220413061,
+        "mcse": 0.0006333538557036847
+      },
+      {
+        "family": "labyrinth",
+        "time": 800,
+        "increment_lower_estimate": 0.45775004514607,
+        "mcse": 0.0006698286756647198
+      },
+      {
+        "family": "labyrinth",
+        "time": 1200,
+        "increment_lower_estimate": 0.4585607987428918,
+        "mcse": 0.0007482708476702115
+      }
+    ],
+    "formation_to_400": [
+      {
+        "family": "stripe",
+        "time_start": 1,
+        "time_end": 400,
+        "lower_estimate": 0.040391753322420065,
+        "saved_mcse": 0.0018935168226508,
+        "mcse_scope": "Saved paired standard error; early raw parent scores are not included."
+      },
+      {
+        "family": "spot",
+        "time_start": 1,
+        "time_end": 400,
+        "lower_estimate": 0.03473240014780532,
+        "saved_mcse": 0.0018609386578308,
+        "mcse_scope": "Saved paired standard error; early raw parent scores are not included."
+      },
+      {
+        "family": "labyrinth",
+        "time_start": 1,
+        "time_end": 400,
+        "lower_estimate": -0.0006365778601293837,
+        "saved_mcse": 0.0014971484830394,
+        "mcse_scope": "Saved paired standard error; early raw parent scores are not included."
+      }
+    ],
+    "early_common_time_summary_contrasts_verified": 9,
+    "ordered_stripe": {
+      "persistence_lower_used": 0.981,
+      "occupation_values_per_cell": 402,
+      "parents": 252,
+      "rows": [
+        {
+          "time": 400,
+          "lower_estimate": 0.3231491890783511,
+          "mcse_with_probability_endpoint_fixed": 0.0012357748020092717
+        },
+        {
+          "time": 500,
+          "lower_estimate": 0.32347230091389895,
+          "mcse_with_probability_endpoint_fixed": 0.0013385347077367023
+        },
+        {
+          "time": 600,
+          "lower_estimate": 0.3222020664241099,
+          "mcse_with_probability_endpoint_fixed": 0.001142071503608263
+        },
+        {
+          "time": 800,
+          "lower_estimate": 0.32358539290432664,
+          "mcse_with_probability_endpoint_fixed": 0.001209417162573255
+        },
+        {
+          "time": 1200,
+          "lower_estimate": 0.3207115451625514,
+          "mcse_with_probability_endpoint_fixed": 0.0012739852684600455
+        }
+      ],
+      "finite_sample_entropy_sign_claim": false
+    },
+    "uncertainty": "Monte Carlo errors quantify estimates of bound expectations. They are separate from probability confidence events.",
+    "early_figure_panel": "Retained vector asset from the original independent early comparison; its parent scores are not included."
+  },
+  "probabilities": {
+    "rows": [
+      {
+        "family": "stripe",
+        "completion_histories": 512,
+        "incomplete_conversion_upper_400": 0.01390092381950799,
+        "register_entropy_upper_per_cell": 0.009662633706586576,
+        "conversion_output_lower_per_cell": 0.6812413403197252,
+        "late_occupation_gap_upper_per_cell": 0.009704693939947816,
+        "persistent_histories_400_to1200": 512,
+        "persistence_lower": 0.9818259449034787,
+        "classical_persistence_lower": 0.9679250210839707,
+        "register_turnover_lower_per_cell_from_saved_lower_endpoint": 0.20504010322639604
+      },
+      {
+        "family": "spot",
+        "completion_histories": 512,
+        "incomplete_conversion_upper_400": 0.01390092381950799,
+        "register_entropy_upper_per_cell": 0.009662633706586576,
+        "conversion_output_lower_per_cell": 0.6812413403197252,
+        "late_occupation_gap_upper_per_cell": 0.009704693939947816,
+        "persistent_histories_400_to1200": 431,
+        "persistence_lower": 0.7402639089367805,
+        "classical_persistence_lower": 0.7263629851172725,
+        "register_turnover_lower_per_cell_from_saved_lower_endpoint": 0.14459275541204092
+      },
+      {
+        "family": "labyrinth",
+        "completion_histories": 640,
+        "incomplete_conversion_upper_400": 0.011139299355142695,
+        "register_entropy_upper_per_cell": 0.00774393195061543,
+        "conversion_output_lower_per_cell": 0.6831555525309654,
+        "late_occupation_gap_upper_per_cell": 0.007790481728707642,
+        "persistent_histories_400_to1200": 483,
+        "persistence_lower": 0.8746755596627726,
+        "classical_persistence_lower": 0.8635362603076299,
+        "register_turnover_lower_per_cell_from_saved_lower_endpoint": 0.23195298269664227
+      }
+    ],
+    "joint_confidence_at_least": 0.95,
+    "original_allocations_retained": true,
+    "new_probability_events": 0,
+    "recomputed": "Completion and persistence endpoints from saved counts, then their analytic consequences.",
+    "summary_only": "Intermediate register lower endpoints. Underlying register path scores are not included.",
+    "scope": "The q and register upper endpoints extend to all times >=400. Persistence refers to the stated observation grid."
+  },
+  "analytic_consequences": {
+    "uniform_coherence_ratio_upper_approx": 0.019099140699027406,
+    "coherence_ratio_strictly_below_two_percent_exact": true,
+    "coherence_ratio_valid_for_all_t_ge400_on_existing_event": true,
+    "subsystem_entropy_sum_increases": [
+      {
+        "time": 400,
+        "strict_display_lower": 0.778,
+        "certified_lower_expression_approx": 0.7785182285293284
+      },
+      {
+        "time": 1200,
+        "strict_display_lower": 3.72,
+        "certified_lower_expression_approx": 3.7255324461399457
+      }
+    ],
+    "individual_output_asymptotic_rate_lower_approx": 0.0018418838860066358,
+    "output_correlation_asymptotic_rate_lower_approx": 0.0036837677720132716,
+    "arithmetic": "Exact rational logarithm enclosures for the displayed threshold comparisons."
+  },
+  "input_sha256": {
+    "data/models/coherence_parameters.json": "14bb27a1f64482534a876783e39e9910df9926c477fe260b9845ed2a87ff37df",
+    "data/protocol_entropy/main_summary.json": "17fa28a688e52bcd6050dd5ca068bc175d055b6247f8488d24b50017dc967106",
+    "data/protocol_entropy/matched_entropy_bounds.csv": "7b94cb68456f39f11718addd6c9dbf2c9a92b08b210c526e96e369a1e62a7aeb",
+    "data/protocol_entropy/cohort_provenance.json": "b6658f72ef9cbb83d6a4ce04c074a230098d23bd38ca6efc9f1ff6ae14709426",
+    "data/protocol_entropy/late_parent_scores.csv": "ea357e0d6e952d79ae94ebcf08ee856239955e76cabc864fdb486ea190b6c2aa",
+    "data/protocol_entropy/late_entropy_bounds.csv": "80d95024b14518c285070223d66c11264713ea5503309049c3a2e54083e169d2",
+    "data/protocol_entropy/late_variable_definitions.csv": "6c9794e42ba834cb8a6ed9ecd058337d87a6bdbd7352dae0cd8b5262f4a2c00e",
+    "data/protocol_entropy/late_mean_covariance.csv": "b7d7139822abafa6318ddab6a36539c8e431633c14b5d51b1305e6442e1bd909",
+    "data/protocol_entropy/late_frozen_plan.json": "440814584f967bcbecbcdeacc02592c5c806ac7d20696346c06c10bde49a4b23",
+    "data/protocol_entropy/late_frozen_selection.json": "2759d25c86a175d446de508200540f607de84f8fecf4891c794aebc7376e030f",
+    "data/protocol_entropy/late_summary.json": "dc420808acc7274bf48e6730e085b60b3fbaa8b445ccfc8960c65c6a79f01257",
+    "data/protocol_entropy/original_score_sources.json": "afba421feffc2026d63cd1e184022ca44ccebcbc98388615eb83bb736087e9ea",
+    "data/reference_results/reservoir_correlations/exact_rational_certificate.json": "b7da85ab56449b7af9343e89120a07270005e74907eb2023ace72f1787618aa9"
+  },
+  "new_lattice_trajectories": 0,
+  "new_reference_fits": 0,
+  "raw_trajectory_replay": false,
+  "reference_model_scope": "Frozen selections and available model hashes are included. Fitted model files and original physical histories are not reconstructed.",
+  "proof_scope": "The manuscript and its appendices supply the analytic inequalities. This script checks their retained numerical consequences and saved empirical summaries."
+}

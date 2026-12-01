@@ -1,0 +1,192 @@
+{
+  "schema": "QTP-full-generator-bounds-results-1",
+  "scope": "Analytical full-generator temporal-mode bounds of Appendix E.6 for the original six conditions. The lower curve is the simple record lower bound L. No new trajectories, reference fits or statistical claims.",
+  "input_sha256": "2e5f65cb8812ce13f040e15983c4ae24bb7dc0f9344b8e5f31ff9b8ebb2e25db",
+  "verified_sources": [
+    {
+      "path": "manuscript/parameters.tex",
+      "sha256": "b20dc80d8be6fbb4e10c809415be9794499a9a6ada81fe16a60cc1b7f0381bd8"
+    },
+    {
+      "path": "data/models/coherence_parameters.json",
+      "sha256": "14bb27a1f64482534a876783e39e9910df9926c477fe260b9845ed2a87ff37df"
+    },
+    {
+      "path": "manuscript/methods.tex",
+      "sha256": "9af0c798fb3f1ebfc46fd9d7f0d26be47200a886c6d24671c38723bf7e56320a",
+      "selection": {
+        "start_inclusive": "\\begin{equation}\n \\Gamma=0.002",
+        "end_inclusive": "\\end{equation}"
+      }
+    }
+  ],
+  "arithmetic": {
+    "decimal_precision": 80,
+    "output_decimal_places": 18,
+    "transcendental_enclosure": "Correctly rounded Decimal exp/ln, expanded to adjacent representable numbers at the working precision. All arithmetic operations use directed rounding."
+  },
+  "rates_exact": {
+    "a": "1/5000",
+    "b": "2",
+    "r": "20",
+    "eta": "1"
+  },
+  "coherence_derivation": [
+    {
+      "morphology": "stripe",
+      "with_registers": false,
+      "field_bound_exact": "8915018080801/12800000000",
+      "coherence_bound_exact": "8940619360801/12800000000",
+      "coherence_bound": {
+        "lower": "698.485887562578125000",
+        "upper": "698.485887562578125000"
+      }
+    },
+    {
+      "morphology": "stripe",
+      "with_registers": true,
+      "field_bound_exact": "8915018080801/12800000000",
+      "coherence_bound_exact": "8941720160801/12800000000",
+      "coherence_bound": {
+        "lower": "698.571887562578125000",
+        "upper": "698.571887562578125000"
+      }
+    },
+    {
+      "morphology": "spot",
+      "with_registers": false,
+      "field_bound_exact": "7822363680801/12800000000",
+      "coherence_bound_exact": "7847964960801/12800000000",
+      "coherence_bound": {
+        "lower": "613.122262562578125000",
+        "upper": "613.122262562578125000"
+      }
+    },
+    {
+      "morphology": "spot",
+      "with_registers": true,
+      "field_bound_exact": "7822363680801/12800000000",
+      "coherence_bound_exact": "7849065760801/12800000000",
+      "coherence_bound": {
+        "lower": "613.208262562578125000",
+        "upper": "613.208262562578125000"
+      }
+    },
+    {
+      "morphology": "labyrinth",
+      "with_registers": false,
+      "field_bound_exact": "9990730080801/12800000000",
+      "coherence_bound_exact": "10016331360801/12800000000",
+      "coherence_bound": {
+        "lower": "782.525887562578125000",
+        "upper": "782.525887562578125000"
+      }
+    },
+    {
+      "morphology": "labyrinth",
+      "with_registers": true,
+      "field_bound_exact": "9990730080801/12800000000",
+      "coherence_bound_exact": "10017432160801/12800000000",
+      "coherence_bound": {
+        "lower": "782.611887562578125000",
+        "upper": "782.611887562578125000"
+      }
+    }
+  ],
+  "common_coherence_ceiling": 783,
+  "gram_constants_per_cell_exact": {
+    "leakage": "7880001/25000000",
+    "repair": "7890001/25002500"
+  },
+  "endpoint_certificate": {
+    "early_time": 400,
+    "late_time": 1200,
+    "fixed_J": 22,
+    "fixed_J_bounds_at_400": {
+      "leakage": {
+        "J": 22,
+        "beta": {
+          "lower": "0.000000000179170478",
+          "upper": "0.000000000179170479"
+        },
+        "retained": {
+          "lower": "1.557301558264262650",
+          "upper": "1.557301558264262651"
+        },
+        "tail": {
+          "lower": "0.074635455827730305",
+          "upper": "0.074635455827730306"
+        },
+        "upper": {
+          "lower": "1.631937014091992955",
+          "upper": "1.631937014091992956"
+        }
+      },
+      "repair": {
+        "J": 22,
+        "beta": {
+          "lower": "0.000000000179379914",
+          "upper": "0.000000000179379915"
+        },
+        "retained": {
+          "lower": "1.555454859040461926",
+          "upper": "1.555454859040461927"
+        },
+        "tail": {
+          "lower": "0.074719182790767563",
+          "upper": "0.074719182790767564"
+        },
+        "upper": {
+          "lower": "1.630174041831229490",
+          "upper": "1.630174041831229491"
+        }
+      }
+    },
+    "L_at_400": {
+      "lower": "0.735832704544636837",
+      "upper": "0.735832704544636838"
+    },
+    "L_at_1200": {
+      "lower": "2.209339813349945544",
+      "upper": "2.209339813349945545"
+    },
+    "common_upper_at_400": "1.631937014091992956",
+    "common_increment_lower": "0.577402799257952588",
+    "checks": {
+      "common_coherence_ceiling_is_783": true,
+      "both_J22_beta_at_400_at_most_one": true,
+      "both_output_entropies_at_400_below_1_632": true,
+      "simple_L_at_1200_above_2_209": true,
+      "both_output_entropy_increments_at_least_0_57": true
+    }
+  },
+  "curve": {
+    "path": "curve.csv",
+    "rows": 121,
+    "grid": {
+      "start": 0,
+      "stop": 1200,
+      "step": 10
+    },
+    "level_candidates": {
+      "minimum_J": 0,
+      "maximum_J": 32
+    },
+    "selection": "For each family, minimize the upper endpoint over admissible J, then take the maximum of those two upper bounds. This finite search supplies an upper bound without claiming a global optimum over all J.",
+    "lower": "L(t)=ab/(a+b)^2*((a+b)*t-1+exp(-(a+b)*t))*ln(b/a)",
+    "columns": [
+      "time",
+      "lower_L_nats_per_cell",
+      "upper_common_nats_per_cell",
+      "upper_leakage_nats_per_cell",
+      "upper_repair_nats_per_cell",
+      "J_leakage",
+      "J_repair"
+    ],
+    "rounding": "Lower curve downwards and upper curves upwards to 18 decimal places."
+  },
+  "new_physical_trajectories": 0,
+  "new_reference_fits": 0,
+  "new_confidence_events": 0,
+  "passed": true
+}

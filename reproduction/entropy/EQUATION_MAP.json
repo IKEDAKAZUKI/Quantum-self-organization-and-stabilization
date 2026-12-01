@@ -1,0 +1,704 @@
+{
+  "schema": "QTP-manuscript-equation-map-1",
+  "manuscript_revision": 63,
+  "source": "compiled_LaTeX_auxiliary_labels",
+  "equation_numbering_unchanged_from_revision": 62,
+  "references": [
+    {
+      "latex_label": "sec:model",
+      "number": "2"
+    },
+    {
+      "latex_label": "sec:local-space",
+      "number": "2.1"
+    },
+    {
+      "latex_label": "eq:space",
+      "number": "2"
+    },
+    {
+      "latex_label": "eq:F",
+      "number": "8"
+    },
+    {
+      "latex_label": "eq:fieldjumps",
+      "number": "9"
+    },
+    {
+      "latex_label": "eq:gen",
+      "number": "10"
+    },
+    {
+      "latex_label": "eq:moments",
+      "number": "11"
+    },
+    {
+      "latex_label": "sec:coherence",
+      "number": "2.2"
+    },
+    {
+      "latex_label": "eq:source",
+      "number": "12"
+    },
+    {
+      "latex_label": "eq:sourceinf",
+      "number": "13"
+    },
+    {
+      "latex_label": "eq:eln",
+      "number": "14"
+    },
+    {
+      "latex_label": "eq:linear-guide",
+      "number": "15"
+    },
+    {
+      "latex_label": "eq:amplification-guide",
+      "number": "16"
+    },
+    {
+      "latex_label": "eq:causal-threshold",
+      "number": "17"
+    },
+    {
+      "latex_label": "sec:bounds",
+      "number": "3"
+    },
+    {
+      "latex_label": "sec:witness",
+      "number": "3"
+    },
+    {
+      "latex_label": "sec:geometry-bound",
+      "number": "3.1"
+    },
+    {
+      "latex_label": "sec:comparison-class",
+      "number": "3.1"
+    },
+    {
+      "latex_label": "eq:order",
+      "number": "18"
+    },
+    {
+      "latex_label": "eq:Gdef",
+      "number": "19"
+    },
+    {
+      "latex_label": "eq:geometry-decomposition",
+      "number": "20"
+    },
+    {
+      "latex_label": "sec:separable-bounds",
+      "number": "3.2"
+    },
+    {
+      "latex_label": "eq:weighted",
+      "number": "21"
+    },
+    {
+      "latex_label": "eq:leakenergy",
+      "number": "22"
+    },
+    {
+      "latex_label": "eq:transport-diagnostic",
+      "number": "23"
+    },
+    {
+      "latex_label": "eq:comparison",
+      "number": "24"
+    },
+    {
+      "latex_label": "eq:comparison-floor",
+      "number": "25"
+    },
+    {
+      "latex_label": "eq:geometry-order",
+      "number": "26"
+    },
+    {
+      "latex_label": "eq:Gbound",
+      "number": "27"
+    },
+    {
+      "latex_label": "eq:mainbound",
+      "number": "28"
+    },
+    {
+      "latex_label": "eq:maintenance-intensity",
+      "number": "29"
+    },
+    {
+      "latex_label": "eq:conditional-maint",
+      "number": "30"
+    },
+    {
+      "latex_label": "sec:resource-definition",
+      "number": "3.3"
+    },
+    {
+      "latex_label": "eq:geometry-transport-budget",
+      "number": "31"
+    },
+    {
+      "latex_label": "sec:results",
+      "number": "4"
+    },
+    {
+      "latex_label": "sec:confirmation",
+      "number": "4.1"
+    },
+    {
+      "latex_label": "fig:geometry-overview",
+      "number": "1"
+    },
+    {
+      "latex_label": "fig:resource-geometry",
+      "number": "2"
+    },
+    {
+      "latex_label": "sec:projected",
+      "number": "4.2"
+    },
+    {
+      "latex_label": "eq:projected",
+      "number": "32"
+    },
+    {
+      "latex_label": "fig:geometry-maintenance",
+      "number": "3"
+    },
+    {
+      "latex_label": "sec:dephasing",
+      "number": "4.3"
+    },
+    {
+      "latex_label": "fig:source-control",
+      "number": "4"
+    },
+    {
+      "latex_label": "sec:Classicalization",
+      "number": "5"
+    },
+    {
+      "latex_label": "eq:classicalization_transport",
+      "number": "33"
+    },
+    {
+      "latex_label": "eq:classicalization_activity",
+      "number": "34"
+    },
+    {
+      "latex_label": "eq:classicalization_rate",
+      "number": "35"
+    },
+    {
+      "latex_label": "eq:classicalization_jump",
+      "number": "36"
+    },
+    {
+      "latex_label": "eq:classicalization_negativity",
+      "number": "37"
+    },
+    {
+      "latex_label": "fig:classicalization",
+      "number": "5"
+    },
+    {
+      "latex_label": "sec:general-mechanism",
+      "number": "6"
+    },
+    {
+      "latex_label": "eq:mechanism-entanglement-integral",
+      "number": "38"
+    },
+    {
+      "latex_label": "sec:entropy-statistics",
+      "number": "7"
+    },
+    {
+      "latex_label": "sec:entropy-occupations",
+      "number": "7.1"
+    },
+    {
+      "latex_label": "eq:entropy-occupation",
+      "number": "39"
+    },
+    {
+      "latex_label": "eq:entropy-occupation-gap",
+      "number": "40"
+    },
+    {
+      "latex_label": "sec:entropy-conversion",
+      "number": "7.2"
+    },
+    {
+      "latex_label": "eq:entropy-classical-persistence",
+      "number": "41"
+    },
+    {
+      "latex_label": "fig:entropy",
+      "number": "6"
+    },
+    {
+      "latex_label": "fig:entropy-common-times",
+      "number": "7"
+    },
+    {
+      "latex_label": "sec:entropy-outputs",
+      "number": "7.3"
+    },
+    {
+      "latex_label": "eq:entropy-reservoir-balance",
+      "number": "42"
+    },
+    {
+      "latex_label": "app:model-details",
+      "number": "A"
+    },
+    {
+      "latex_label": "app:source-transient",
+      "number": "A"
+    },
+    {
+      "latex_label": "eq:leakjumps",
+      "number": "44"
+    },
+    {
+      "latex_label": "eq:leakage-transient",
+      "number": "45"
+    },
+    {
+      "latex_label": "eq:exact-source",
+      "number": "46"
+    },
+    {
+      "latex_label": "app:comparison-details",
+      "number": "B"
+    },
+    {
+      "latex_label": "app:weighted-derivation",
+      "number": "B.1"
+    },
+    {
+      "latex_label": "app:bounds-derivation",
+      "number": "B.2"
+    },
+    {
+      "latex_label": "eq:d",
+      "number": "48"
+    },
+    {
+      "latex_label": "eq:cnl",
+      "number": "49"
+    },
+    {
+      "latex_label": "eq:cdiff",
+      "number": "50"
+    },
+    {
+      "latex_label": "eq:gleak",
+      "number": "51"
+    },
+    {
+      "latex_label": "eq:constants",
+      "number": "52"
+    },
+    {
+      "latex_label": "eq:quadratic-drift-bound",
+      "number": "53"
+    },
+    {
+      "latex_label": "eq:comparison-detail",
+      "number": "55"
+    },
+    {
+      "latex_label": "app:integrated-transport",
+      "number": "B.3"
+    },
+    {
+      "latex_label": "eq:unrestricted-budget",
+      "number": "56"
+    },
+    {
+      "latex_label": "app:projected-validation",
+      "number": "C"
+    },
+    {
+      "latex_label": "eq:projectedrates",
+      "number": "58"
+    },
+    {
+      "latex_label": "eq:projectedvariance",
+      "number": "60"
+    },
+    {
+      "latex_label": "app:methods",
+      "number": "D"
+    },
+    {
+      "latex_label": "sec:numerical-settings",
+      "number": "D"
+    },
+    {
+      "latex_label": "eq:classicalization_parameters",
+      "number": "61"
+    },
+    {
+      "latex_label": "tab:model-parameters",
+      "number": "1"
+    },
+    {
+      "latex_label": "app:entropy-probability",
+      "number": "D.1"
+    },
+    {
+      "latex_label": "eq:completion-order-statistic",
+      "number": "62"
+    },
+    {
+      "latex_label": "eq:completion-anytime-endpoint",
+      "number": "63"
+    },
+    {
+      "latex_label": "eq:entropy-activation-bernstein",
+      "number": "64"
+    },
+    {
+      "latex_label": "eq:entropy-bounded-register-score",
+      "number": "65"
+    },
+    {
+      "latex_label": "eq:entropy-register-observable-score",
+      "number": "66"
+    },
+    {
+      "latex_label": "eq:entropy-register-martingale-bound",
+      "number": "67"
+    },
+    {
+      "latex_label": "eq:entropy-register-confidence-lower",
+      "number": "68"
+    },
+    {
+      "latex_label": "eq:order-continuation-persistence",
+      "number": "69"
+    },
+    {
+      "latex_label": "app:mechanism",
+      "number": "E"
+    },
+    {
+      "latex_label": "app:mechanism-resource",
+      "number": "E.1"
+    },
+    {
+      "latex_label": "eq:mechanism-structural-comparison",
+      "number": "70"
+    },
+    {
+      "latex_label": "eq:mechanism-envelope",
+      "number": "71"
+    },
+    {
+      "latex_label": "eq:mechanism-budget",
+      "number": "72"
+    },
+    {
+      "latex_label": "eq:mechanism-space-time",
+      "number": "73"
+    },
+    {
+      "latex_label": "eq:mechanism-weighted-witness",
+      "number": "74"
+    },
+    {
+      "latex_label": "eq:mechanism-neighborhood-negativity",
+      "number": "75"
+    },
+    {
+      "latex_label": "eq:mechanism-witness-negativity",
+      "number": "76"
+    },
+    {
+      "latex_label": "eq:mechanism-explicit-constant",
+      "number": "77"
+    },
+    {
+      "latex_label": "app:mechanism-maintenance",
+      "number": "E.2"
+    },
+    {
+      "latex_label": "eq:mechanism-finite-average",
+      "number": "78"
+    },
+    {
+      "latex_label": "eq:mechanism-maintenance-average",
+      "number": "79"
+    },
+    {
+      "latex_label": "eq:mechanism-resource-free-persistence",
+      "number": "80"
+    },
+    {
+      "latex_label": "eq:mechanism-lifetime",
+      "number": "81"
+    },
+    {
+      "latex_label": "app:mechanism-classicalization",
+      "number": "E.3"
+    },
+    {
+      "latex_label": "eq:mechanism-environment-generator",
+      "number": "82"
+    },
+    {
+      "latex_label": "eq:mechanism-number-preservation",
+      "number": "83"
+    },
+    {
+      "latex_label": "eq:mechanism-response-transfer",
+      "number": "84"
+    },
+    {
+      "latex_label": "eq:mechanism-gradient-transfer",
+      "number": "85"
+    },
+    {
+      "latex_label": "eq:mechanism-extended-moment",
+      "number": "86"
+    },
+    {
+      "latex_label": "eq:mechanism-environment-resource",
+      "number": "87"
+    },
+    {
+      "latex_label": "app:mechanism-stability",
+      "number": "E.4"
+    },
+    {
+      "latex_label": "eq:mechanism-classical-drift",
+      "number": "88"
+    },
+    {
+      "latex_label": "eq:mechanism-reflected-flow",
+      "number": "89"
+    },
+    {
+      "latex_label": "eq:mechanism-classical-potential",
+      "number": "90"
+    },
+    {
+      "latex_label": "eq:mechanism-lyapunov",
+      "number": "91"
+    },
+    {
+      "latex_label": "eq:mechanism-variance-energy",
+      "number": "92"
+    },
+    {
+      "latex_label": "eq:mechanism-persistent-variance",
+      "number": "93"
+    },
+    {
+      "latex_label": "eq:mechanism-ensemble-persistence",
+      "number": "94"
+    },
+    {
+      "latex_label": "eq:mechanism-upper-potential",
+      "number": "95"
+    },
+    {
+      "latex_label": "eq:mechanism-disorder-persistence",
+      "number": "96"
+    },
+    {
+      "latex_label": "eq:mechanism-size-uniform-persistence",
+      "number": "97"
+    },
+    {
+      "latex_label": "app:entropy",
+      "number": "E.5"
+    },
+    {
+      "latex_label": "eq:entropy-population",
+      "number": "98"
+    },
+    {
+      "latex_label": "eq:entropy-marginals",
+      "number": "99"
+    },
+    {
+      "latex_label": "eq:entropy-dephasing",
+      "number": "100"
+    },
+    {
+      "latex_label": "eq:entropy-bounds",
+      "number": "101"
+    },
+    {
+      "latex_label": "eq:entropy-leakage",
+      "number": "102"
+    },
+    {
+      "latex_label": "eq:entropy-full-lower",
+      "number": "103"
+    },
+    {
+      "latex_label": "eq:entropy-register-incomplete",
+      "number": "104"
+    },
+    {
+      "latex_label": "eq:entropy-classicalization-distance",
+      "number": "105"
+    },
+    {
+      "latex_label": "eq:entropy-joint-classicalization-distance",
+      "number": "106"
+    },
+    {
+      "latex_label": "eq:entropy-classical-record-distance",
+      "number": "107"
+    },
+    {
+      "latex_label": "eq:entropy-late-occupation-gap",
+      "number": "108"
+    },
+    {
+      "latex_label": "eq:entropy-path-cost",
+      "number": "109"
+    },
+    {
+      "latex_label": "eq:entropy-data-processing",
+      "number": "110"
+    },
+    {
+      "latex_label": "eq:entropy-combined-reference",
+      "number": "111"
+    },
+    {
+      "latex_label": "eq:entropy-covariance-upper",
+      "number": "112"
+    },
+    {
+      "latex_label": "eq:entropy-ordered-class-lower",
+      "number": "113"
+    },
+    {
+      "latex_label": "app:entropy-reservoirs",
+      "number": "E.6"
+    },
+    {
+      "latex_label": "eq:entropy-collision-unitary",
+      "number": "114"
+    },
+    {
+      "latex_label": "eq:entropy-total-conservation",
+      "number": "115"
+    },
+    {
+      "latex_label": "eq:entropy-conversion-full-lattice-bound",
+      "number": "116"
+    },
+    {
+      "latex_label": "eq:entropy-record-closed-lower",
+      "number": "117"
+    },
+    {
+      "latex_label": "eq:entropy-record-likelihood",
+      "number": "118"
+    },
+    {
+      "latex_label": "eq:entropy-reservoir-correlation-lower",
+      "number": "119"
+    },
+    {
+      "latex_label": "eq:entropy-output-gram-increment",
+      "number": "120"
+    },
+    {
+      "latex_label": "eq:entropy-mode-entropy",
+      "number": "121"
+    },
+    {
+      "latex_label": "eq:entropy-haar-remainder",
+      "number": "122"
+    },
+    {
+      "latex_label": "eq:entropy-output-upper",
+      "number": "123"
+    },
+    {
+      "latex_label": "eq:entropy-all-family-finiteness",
+      "number": "124"
+    },
+    {
+      "latex_label": "eq:entropy-flag-output-jumps",
+      "number": "125"
+    },
+    {
+      "latex_label": "eq:entropy-output-coherence-constant",
+      "number": "126"
+    },
+    {
+      "latex_label": "eq:entropy-output-field-constant",
+      "number": "127"
+    },
+    {
+      "latex_label": "eq:entropy-output-rate-difference",
+      "number": "128"
+    },
+    {
+      "latex_label": "eq:entropy-output-kernel-deficits",
+      "number": "129"
+    },
+    {
+      "latex_label": "eq:entropy-output-gram-constants",
+      "number": "130"
+    },
+    {
+      "latex_label": "eq:entropy-reservoir-persistence-increase",
+      "number": "131"
+    },
+    {
+      "latex_label": "eq:entropy-count-sector-lower",
+      "number": "132"
+    },
+    {
+      "latex_label": "eq:entropy-count-upper",
+      "number": "133"
+    },
+    {
+      "latex_label": "eq:entropy-count-probabilities",
+      "number": "134"
+    },
+    {
+      "latex_label": "eq:entropy-count-coarse-lower",
+      "number": "135"
+    },
+    {
+      "latex_label": "eq:entropy-count-sector-increase",
+      "number": "136"
+    },
+    {
+      "latex_label": "eq:entropy-persistence-entropy-increments",
+      "number": "137"
+    },
+    {
+      "latex_label": "eq:entropy-count-sector-asymptotic",
+      "number": "138"
+    },
+    {
+      "latex_label": "eq:entropy-output-capacity",
+      "number": "139"
+    },
+    {
+      "latex_label": "eq:entropy-output-correlation-asymptotic",
+      "number": "140"
+    },
+    {
+      "latex_label": "eq:entropy-subsystem-sum-lower",
+      "number": "141"
+    }
+  ]
+}

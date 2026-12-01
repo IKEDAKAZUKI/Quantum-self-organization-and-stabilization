@@ -1,0 +1,215 @@
+% Continuation of Appendix E.6, within the blue addition environment.
+\paragraph{Information in the leakage and repair records.}
+The independent leakage indicators in Eq.~\eqref{eq:entropy-leakage}
+have rates $\leak$ and $\repair$, with $0<\leak<\repair$ for the
+parameters in Appendix~\ref{app:methods}.
+The output entropies refer to the unconditional ensembles.
+Let $\mathcal T_{\mathrm l}$ and $\mathcal T_{\mathrm r}$ be the complete
+emission-time records at one cell, each combining the two local output
+ports and including the empty record. The mean repair count is
+$m_{\mathrm r}(t)=\repair\int_0^t\ell(u)\,du$, which defines the lower bound
+\begin{equation}
+ L(t)=m_{\mathrm r}(t)\ln\frac{\repair}{\leak}
+ =\frac{\leak\repair}{\leak+\repair}
+ \left[t-\frac{1-e^{-(\leak+\repair)t}}{\leak+\repair}\right]
+ \ln\frac{\repair}{\leak}.
+ \label{eq:entropy-record-closed-lower}
+\end{equation}
+
+Given the joint leakage and repair history before time $u$, the
+conditional intensities are $\lambda_{\mathrm l}=\leak(1-l)$ and
+$\lambda_{\mathrm r}=\repair l$.
+Given only family $i$'s past record, its conditional intensity
+$\widehat\lambda_i$ is at most $\leak$. After an event the next waiting
+time in that family is the sum of independent exponential times of
+rates $\leak,\repair$, with conditional intensity
+\[
+ h(v)=\frac{\leak\repair[1-e^{-(\repair-\leak)v}]}
+ {\repair-\leak e^{-(\repair-\leak)v}}\leq\leak
+\]
+at elapsed time $v$ since the last event of that family.
+The first leakage event has rate $\leak$, and the first repair waiting
+time already has the two-stage law. The point-process likelihood
+comparison with the product of the marginals therefore gives
+\cite{Pantazis2013PathEntropy}
+\begin{align}
+ I(\mathcal T_{\mathrm l}:\mathcal T_{\mathrm r})
+ &=\mathbb E\int_0^t\!\left[
+ \lambda_{\mathrm l}\ln\frac{\leak}{\widehat\lambda_{\mathrm l}}
+ +\lambda_{\mathrm r}\ln\frac{\repair}{\widehat\lambda_{\mathrm r}}
+ \right]du\nonumber\\
+ &\geq\repair\int_0^t\ell(u)\,du\ln\frac{\repair}{\leak}=L(t).
+ \label{eq:entropy-record-likelihood}
+\end{align}
+The integrated-intensity terms cancel because
+$\mathbb E\widehat\lambda_i=\mathbb E\lambda_i$.
+The first logarithmic term is nonnegative and the second is at least
+$\lambda_{\mathrm r}\ln(\repair/\leak)$, with zero-intensity terms defined by
+continuity.
+Measuring one output prepares an ensemble in the other. The Holevo
+bound~\cite{Holevo1973Information}, additivity of the classical record
+information over cells, and local data processing give
+\begin{equation}
+ \frac{s_{B_i}(t)}M\geq L(t),\qquad
+ \frac{\mathcal I_B(t)}M\geq
+ \frac{I(B_{\mathrm l}:B_{\mathrm r})_t}M\geq L(t),
+ \qquad i=\mathrm l,\mathrm r.
+ \label{eq:entropy-reservoir-correlation-lower}
+\end{equation}
+The measurement argument applies first to finite time bins and then to
+increasingly fine records. The following temporal-mode bound establishes
+finite output entropies at every finite time.
+
+\input{entropy_output_bounds.tex}
+
+\paragraph{Entropy within the count sectors.}
+Let $J_{i,x}$ count emissions in both local output ports of family $i$
+at cell $x$, and put $\boldsymbol J_i=(J_{i,x})_{x=1}^M$.
+The joint state has support only where
+$J_{\mathrm l,x}-J_{\mathrm r,x}=l_x$. This relation holds for the
+coherent sums over occupation indices. Tracing the retained system
+and the other outputs therefore removes coherences between different
+per-cell counts in $B_i$. With $p_i(\boldsymbol j;t)$ the sector
+probability and $\rho_{i,\boldsymbol j}(t)$ its normalized state,
+\begin{equation}
+ \begin{aligned}
+ \rho_{B_i}(t)&=\bigoplus_{\boldsymbol j}p_i(\boldsymbol j;t)
+                         \rho_{i,\boldsymbol j}(t),\\
+ \overline s_i(t)&=\sum_{\boldsymbol j}p_i(\boldsymbol j;t)
+                              s(\rho_{i,\boldsymbol j}(t))
+ =s_{B_i}(t)-H(\boldsymbol J_i(t)).
+ \end{aligned}
+ \label{eq:entropy-count-sector-lower}
+\end{equation}
+The count label does not distinguish emissions into the two local output ports.
+Let $J_i(t)$ denote the emission count at one cell. Independence of
+the indicator histories gives $H(\boldsymbol J_i(t))=M H(J_i(t))$.
+
+A rate-$\leak$ Poisson candidate process, accepted only outside leakage,
+realizes the leakage events. Thus $J_{\mathrm r}\leq J_{\mathrm l}\leq Z$
+pathwise for $Z\sim\operatorname{Pois}(\mu)$ with $\mu=\leak t$.
+Relative entropy to this Poisson law gives
+\begin{align}
+ H(J_i(t))&\leq\mu-\mathbb E[J_i]\ln\mu+
+                      \mathbb E[\ln(J_i!)]\nonumber\\
+ &\leq H_{\rm up}(t):=\mu(1-\ln\mu)+\frac{\mu^2}{2}\ln2,
+ \qquad 0<\mu<1.
+ \label{eq:entropy-count-upper}
+\end{align}
+Here Poisson domination bounds the first two factorial moments by
+$\mu,\mu^2$, and multiplying $j\leq2^{j-1}$ for $j=1,\ldots,n$
+gives $\ln(n!)\leq n(n-1)\ln2/2$.
+
+To bound the entropy of the emission count from below, write
+$p_{fn}(t)=\Pr(l(t)=f,J_{\mathrm r}(t)=n)$,
+$d=\repair-\leak$, $A=e^{-\leak t}$ and $B=e^{-\repair t}$.
+The equations $\dot p_{0n}=-\leak p_{0n}+\repair p_{1,n-1}$ and
+$\dot p_{1n}=\leak p_{0n}-\repair p_{1n}$, with $p_{1,-1}=0$ and initial
+$p_{00}=1$, give
+\begin{equation}
+ \begin{aligned}
+ p_{00}&=A,&p_{10}&=\frac{\leak(A-B)}d,\\
+ p_{01}&=\frac{\leak\repair[(dt-1)A+B]}{d^2},&
+ p_{11}&=\frac{\leak^2\repair[(dt-2)A+(dt+2)B]}{d^3}.
+ \end{aligned}
+ \label{eq:entropy-count-probabilities}
+\end{equation}
+Grouping counts as $0,1,\geq2$ gives probabilities
+$(q_{\mathrm l,0},q_{\mathrm l,1})=(p_{00},p_{01}+p_{10})$ for
+leakage and
+$(q_{\mathrm r,0},q_{\mathrm r,1})=(p_{00}+p_{10},p_{01}+p_{11})$
+for repair. In each case $q_{i,2}=1-q_{i,0}-q_{i,1}$ includes
+the entire remaining count tail. With the convention $0\ln0=0$, we obtain
+\begin{equation}
+ H_i^{(3)}(t):=-\sum_{j=0}^2q_{i,j}(t)\ln q_{i,j}(t)
+ \leq H(J_i(t)).
+ \label{eq:entropy-count-coarse-lower}
+\end{equation}
+
+% Begin analytic count-sector increment bound.
+For $0<t_1<t_2<1/\leak$, the sector decomposition and
+Eq.~\eqref{eq:entropy-reservoir-persistence-increase} give
+\begin{equation}
+ \begin{aligned}
+ \frac{\overline s_i(t_2)-\overline s_i(t_1)}M
+ &=\frac{s_{B_i}(t_2)-s_{B_i}(t_1)}M
+   -H(J_i(t_2))+H(J_i(t_1))\\
+ &\geq L(t_2)-U_i(t_1)-H_{\rm up}(t_2)+H_i^{(3)}(t_1).
+ \end{aligned}
+ \label{eq:entropy-count-sector-increase}
+\end{equation}
+At $t_1=400$ and $t_2=1200$, these model expressions give the second
+bound in Eq.~\eqref{eq:entropy-persistence-entropy-increments}.
+Each mean is weighted by the sector probabilities at the corresponding time.
+% End analytic count-sector increment bound.
+
+For all three parameter sets, with and without registers, these
+evaluations give
+\begin{equation}
+ \frac{s_{B_i}(1200)-s_{B_i}(400)}{M}\geq0.57,
+ \qquad
+ \frac{\overline s_i(1200)-\overline s_i(400)}{M}>0.25,
+ \qquad i=\mathrm l,\mathrm r.
+ \label{eq:entropy-persistence-entropy-increments}
+\end{equation}
+
+At long times the means satisfy
+$m_{\mathrm l}(t)=m_{\mathrm r}(t)+\ell(t)
+=\leak\repair t/(\leak+\repair)+O(1)$.
+Relative entropy to the geometric distribution of the same mean gives
+$H(J_i(t))\leq g(m_i(t))=O(\ln t)$, where $g$ is defined in
+Eq.~\eqref{eq:entropy-mode-entropy}. Hence
+\begin{equation}
+ 0\leq1-\frac{\overline s_i(t)}{s_{B_i}(t)}
+ \leq\frac{g(m_i(t))}{L(t)}
+ =O\!\left(\frac{\ln t}{t}\right),\qquad t\to\infty.
+ \label{eq:entropy-count-sector-asymptotic}
+\end{equation}
+Thus uncertainty in the emission counts contributes a vanishing
+fraction of each leakage or repair output entropy at long times.
+The mean entropy within the count sectors has a lower asymptotic
+growth rate per cell of at least
+$\leak\repair\ln(\repair/\leak)/(\leak+\repair)$ in model time units.
+
+\paragraph{The entropy sum and correlations among outputs.}
+At fixed lattice and occupation cutoff, the retained system has finite
+dimension. The joint output entropy is consequently bounded, while
+the leakage and repair entropies have linearly increasing lower bounds.
+To make the relation to correlations explicit, let $d_{\mathrm{loc}}$
+be the dimension of the invariant Hilbert space at one cell, including
+the register when present. The three active states at each
+$n=0,\ldots,n_{\max}$ give
+$d_{\mathrm{loc}}=3(n_{\max}+1)$, doubled when a register is included.
+The auxiliary state in $P_0$ stays unoccupied. Araki--Lieb and
+Eq.~\eqref{eq:entropy-total-conservation} give
+\begin{equation}
+ |s_X(t)-M\ln2|\leq s_B(t)\leq s_X(t)+M\ln2
+ \leq M\ln(2d_{\mathrm{loc}}).
+ \label{eq:entropy-output-capacity}
+\end{equation}
+The finite family entropies established above,
+$\mathcal I_B(t)=\sum_\alpha s_{B_\alpha}(t)-s_B(t)$, and
+$s_{B_i}(t)\geq ML(t)$
+then imply
+\begin{equation}
+ \liminf_{t\to\infty}\frac{\mathcal I_B(t)}{Mt}
+ \geq\frac{2\leak\repair}{\leak+\repair}
+ \ln\frac{\repair}{\leak},\qquad
+ \frac{\mathcal I_B(t)}{\sum_\alpha s_{B_\alpha}(t)}\longrightarrow1.
+ \label{eq:entropy-output-correlation-asymptotic}
+\end{equation}
+The ratio follows from $s_B(t)/\sum_\alpha s_{B_\alpha}(t)\to0$ since
+the numerator is bounded and the denominator is at least $2ML(t)$.
+Nonnegativity of the other entropies and
+Eq.~\eqref{eq:entropy-reservoir-balance} also give
+\begin{equation}
+ \frac{\Delta s_S+\Delta s_E+\sum_\alpha s_{B_\alpha}(t)}M
+ \geq\max\{L(t),\,2L(t)-\ln2\}>0,\qquad t>0.
+ \label{eq:entropy-subsystem-sum-lower}
+\end{equation}
+Here $L(t)>0$ follows from $\repair>\leak$ and
+$x-1+e^{-x}>0$ for $x=(\leak+\repair)t>0$.
+The finite retained dimension bounds the remaining correlations by
+$0\leq I(S:E)_t+I(X:B)_t\leq2M\ln d_{\mathrm{loc}}$.
+Consequently, correlations among outputs carry the leading long-time
+increase of the sum of subsystem entropies, while $s_{XB}(t)=M\ln2$.

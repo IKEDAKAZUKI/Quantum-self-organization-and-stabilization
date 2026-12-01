@@ -1,0 +1,45 @@
+{
+  "reference_state_space": "Z^M times the five compressed label states at each cell.",
+  "physical_occupation_cutoff": 100,
+  "physical_outward_rates_zero_at_cutoff": true,
+  "reference_outward_rates_retained_at_physical_cutoff": true,
+  "reference_total_occupation_rate_per_cell": 7.126,
+  "label_extension": "The same finite five-state reference generator, with conversion rate0.002, is assigned to every integer occupation configuration. It is independent of occupation.",
+  "nonexplosion": "Total reference rate is bounded by M times (2b+21.0022).",
+  "absolute_continuity": "Every transition with positive physical rate has a positive reference rate. Physical blocked outward moves contribute kt(0,b)=b to the path cost.",
+  "label_transition_column_sum_error": 2.220446049250313e-16,
+  "boundary_examples": [
+    {
+      "position": -100,
+      "physical_up": 4.2,
+      "physical_down": 0.0,
+      "reference_up": 3.563,
+      "reference_down": 3.563,
+      "reference_escape": 7.126,
+      "path_cost": 3.6168228823956197,
+      "identity_error": 8.881784197001252e-16
+    },
+    {
+      "position": 0,
+      "physical_up": 2.9,
+      "physical_down": 4.7,
+      "reference_up": 3.563,
+      "reference_down": 3.563,
+      "reference_escape": 7.126,
+      "path_cost": 0.23062298990318997,
+      "identity_error": -8.881784197001252e-16
+    },
+    {
+      "position": 100,
+      "physical_up": 0.0,
+      "physical_down": 3.1,
+      "reference_up": 3.563,
+      "reference_down": 3.563,
+      "reference_escape": 7.126,
+      "path_cost": 3.594477597088945,
+      "identity_error": 4.440892098500626e-16
+    }
+  ],
+  "physical_source_sha256": "24c96b8e4339e0929a7c17a3e05af1e6d2bb9d712c6a2996f159de3ec88a59ea",
+  "scoring_source_sha256": "ce774d96af5c5ebb17172431811f943482235296402b67ff266c6097aa471822"
+}

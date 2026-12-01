@@ -1,0 +1,62 @@
+{
+  "schema": "QTP-count-sector-increase-inputs-1",
+  "time_start": "400",
+  "time_end": "1200",
+  "initial_leakage_flag": "0",
+  "input_quantum_increment_lower_per_cell": "57/100",
+  "exp_even_degree": 24,
+  "log_series_terms": 32,
+  "probability_decimal_places": 18,
+  "endpoint_decimal_places": 18,
+  "targets": {
+    "count_entropy_start_lower": "283/1000",
+    "count_entropy_end_upper": "603/1000",
+    "count_entropy_increment_upper": "8/25",
+    "mean_sector_increment_lower": "1/4"
+  },
+  "fraction_targets": [
+    {
+      "time": "400",
+      "count_entropy_upper": "57/200",
+      "record_entropy_lower": "147/200",
+      "fraction_lower": "61/100"
+    },
+    {
+      "time": "1200",
+      "count_entropy_upper": "603/1000",
+      "record_entropy_lower": "2209/1000",
+      "fraction_lower": "18/25"
+    }
+  ],
+  "sources": {
+    "record_parameters": {
+      "path": "data/models/leakage_repair_parameters.json",
+      "sha256": "767a2b7e3cf06a5fdc3d895ea0bbd96de60fc594ac69efad7a31d9ee814cb800"
+    },
+    "quantum_late_certificate": {
+      "path": "data/reference_results/reservoir_correlations/exact_rational_certificate.json",
+      "sha256": "b7da85ab56449b7af9343e89120a07270005e74907eb2023ace72f1787618aa9"
+    },
+    "quantum_increment_proof": {
+      "path": "parts/entropy_output_bounds.tex",
+      "selection": {
+        "start_inclusive": "% Begin analytic output increment bound.",
+        "end_exclusive": "% End analytic output increment bound."
+      },
+      "sha256": "5fff60f8cbe56bd62512bb7964f0f47d1e33395f1e7867f705b67ec66c05ab90"
+    },
+    "count_increment_proof": {
+      "path": "parts/entropy_reservoir_sectors.tex",
+      "selection": {
+        "start_inclusive": "% Begin analytic count-sector increment bound.",
+        "end_exclusive": "% End analytic count-sector increment bound."
+      },
+      "sha256": "d36b49d6b10fb42c3663be58302136f0dd1b061bfb68eb5d6875ecb63690d1ff"
+    },
+    "quantum_increment_evaluation": {
+      "path": "data/full_generator_bounds/results.json",
+      "sha256": "9ffda75e0dbede5591bf7ada1a3a2009c71265f7bfadb69283c82348b67206ec"
+    }
+  },
+  "scope": "Original rates, full interacting generator and reservoir partition, fixed lattice/cutoff, initially zero leakage, and all six original conditions. Each per-cell count sums the two polarization ports. The results concern the increase in the mean entropy within the count sectors between 400 and 1200, and its fraction of each output entropy at these endpoints."
+}

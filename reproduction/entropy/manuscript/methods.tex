@@ -1,0 +1,55 @@
+\section{Numerical methods}\label{app:methods}\label{sec:numerical-settings}
+The bosonic parameters are listed in Table~\ref{tab:model-parameters}. For the environmental model in Sec.~\ref{sec:Classicalization}, we retain these parameters and set
+\begin{equation}
+ \Gamma=0.002,\qquad
+ \beta=0.08,\qquad
+ A_*=0.10,\qquad
+ \chi=0.91.
+ \label{eq:classicalization_parameters}
+\end{equation}
+\revised{Times are measured in units of $D_4^{-1}$, with $D_4=1$.} Pattern formation starts from a state diagonal in the physical number basis, with Gaussian occupation fluctuations of root-mean-square contrast $0.02$, zero intermode coherence and no leakage. The \bodyrevised{environmental registers} in Sec.~\ref{sec:Classicalization} initially have $h_x=0$. The initial second moment $E_0=M^{-1}\sum_xu_x(0)^2$ determines the formation bound in Eq.~\eqref{eq:mainbound}.
+
+\input{entropy_methods_initialization.tex}
+
+\input{parameters.tex}
+
+\revised{For the parameters in Table~\ref{tab:model-parameters},
+Eq.~\eqref{eq:sourceinf} gives $2\ellinf\simeq2.0\times10^{-4}$
+and $\einf\simeq0.91$.
+The thresholds $e_c$ obtained from Eq.~\eqref{eq:amplification-guide}
+range from approximately $0.61$ to $0.78$, so all three parameter sets
+satisfy Eq.~\eqref{eq:causal-threshold}.}
+
+We simulate the continuous-time population dynamics using the Gillespie algorithm~\cite{gillespie}. The original bosonic model is sampled in the joint $|n,s\rangle$ basis. For Sec.~\ref{sec:Classicalization}, the sampled states also include the environmental variables and the corresponding local basis specified there.
+
+The formation, persistence and autonomous classicalization simulations use $48\times56$ cells with periodic boundaries and unit lattice spacing. For the formation and persistence comparisons in Sec.~\ref{sec:results}, each parameter set has sixteen independent stochastic realizations with the initial field and disorder held fixed. Quantum and number-projected evolutions start from the same occupation and leakage configurations. \input{entropy_methods_classicalization_scope.tex} \input{entropy_methods_sampling.tex} The dephasing cycle uses $24\times28$ cells and four realizations per parameter set. At $\eta=30$, the stationary coherence is approximately $0.25$, below the thresholds in Eq.~\eqref{eq:amplification-guide}.
+
+\revised{Additional formation and persistence calculations use four independently
+sampled combinations of the initial field and static disorder, with two stochastic
+realizations for each combination. Standard errors are computed from the four
+mean intensities obtained by averaging over the two realizations for each
+combination.}
+
+The spectral band comprises the unstable modes of Eq.~\eqref{eq:linear-guide} at $e=1$ on the finite reciprocal lattice. The same fixed criteria for morphology and spatial extent apply to quantum and projected evolution. \input{entropy_methods_errorbars_scope.tex}
+
+For each parameter set, we test the separable bounds at the end of formation, $t_f=600$, and after quantum evolution for $\tau=120$. For realization $i$, let $G_i=G_g(u_i)$ be the final pattern intensity and let $B_i$ be the corresponding bound from Eq.~\eqref{eq:mainbound} or Eq.~\eqref{eq:conditional-maint}, evaluated with that realization's initial contrast or starting leakage. Under separable evolution, the normalized intensity
+$X_i=G_i/B_i$ is nonnegative and has expectation at most one. Independence of the sixteen realizations therefore gives
+\[
+ \mathbb E_{\mathrm{sep}}\left[
+   \prod_{i=1}^{16}\frac{1+X_i}{2}
+ \right]\leq1.
+\]
+Markov's inequality, followed by a Bonferroni correction across the six formation and quantum-persistence tests, gives the conservative adjusted $p$-value
+\[
+ p_{\mathrm{adj}}
+ =\min\left\{
+   1,\,
+   6\left[\prod_{i=1}^{16}\frac{1+X_i}{2}\right]^{-1}
+ \right\}.
+\]
+All realizations are included. A realization with zero target intensity contributes a factor of $1/2$.
+The largest adjusted $p$-value is $1.9\times10^{-3}$. These tests use the main formation and quantum-persistence ensembles and assume the stated simulation model and independent realizations. The individual normalizations used here differ from the ratio of mean intensity to mean bound displayed in Fig.~\ref{fig:geometry-maintenance}(d).
+
+\input{entropy_methods_computation.tex}
+
+\input{entropy_probability_methods.tex}

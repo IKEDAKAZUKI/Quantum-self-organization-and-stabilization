@@ -1,0 +1,17 @@
+{
+  "source_revision": "v36",
+  "rates": {
+    "source_r": "20",
+    "dephasing_eta": "1",
+    "leakage": "0.0002",
+    "repair": "2"
+  },
+  "initial_coherence_e": "0",
+  "initial_leakage_ell": "0",
+  "principal_incomplete_conversion_upper": "0.014",
+  "principal_confidence_coverage_at_least": "0.95",
+  "confidence_valid_from_time": "400",
+  "late_checkpoints": [400, 500, 600, 800, 1200],
+  "safe_common_gap_nats_per_cell": "0.498",
+  "scope": "Three original principal preparations. The common probability bound belongs to the existing simultaneous event and applies for all t >= 400. Additional preparations 01 and 02 use a separate probability allocation and are not included here."
+}

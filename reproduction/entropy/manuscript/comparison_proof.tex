@@ -1,0 +1,101 @@
+\section{Derivation of the separable bounds}\label{app:comparison-details}
+\subsection{Weighted partial-transpose inequality}\label{app:weighted-derivation}
+We derive the local entanglement bounds \eqref{eq:eln} and the weighted transport inequality \eqref{eq:weighted}.
+The state $|n_{\max}+1,n_{\max}+1\rangle$ lies outside the invariant subspace and has zero population. Its projector is included in $P_0$ so that the boundary contribution remains nonnegative under partial transposition. For the local witness $2P_0-C$, the partial transpose is positive on the chain of equal-occupation states $\{|n,n\rangle:0\le n\le n_{\max}+1\}$ and has operator norm at most four. This gives the negativity bound in Eq.~\eqref{eq:eln}.
+
+To derive Eq.~\eqref{eq:weighted}, consider a lattice state supported on the tensor product of the local spaces in Sec.~\ref{sec:local-space} and positive under partial transposition of mode $b_x$. For positive symmetric weights $j_{xy}$, the same derivation replaces $f_x$ by $f_{j,x}=\sum_yj_{xy}(u_x-u_y)^2$ and $z$ by $\sum_yj_{xy}$ in the correction term.
+
+The partial transpose of $C_x f_x$ has off-diagonal matrix elements between $|n,n\rangle$ and $|n+1,n+1\rangle$, weighted by $f_x$ evaluated midway between the occupation contrasts of the two states. With all neighboring occupations held fixed, shifting the contrast at cell $x$ by $\pm\ee/2$ gives
+\begin{equation}
+ f_x(u+\ee/2)+f_x(u-\ee/2)=2f_x(u)+z\ee^2/2.
+\end{equation}
+For either sign, the partial transpose of $P_0(2f_x+z\ee^2/2)\pm C_xf_x$ is unitarily equivalent to a weighted Laplacian on the chain of equal-occupation states, with additional nonnegative diagonal terms at the boundaries. For the sign with positive off-diagonal entries, the unitary changes the sign of alternating equal-occupation basis vectors. This holds for each fixed configuration of all remaining occupations. Taking the expectation in a PPT state and summing over the remaining occupations gives the inequality for both signs. Positive edge weights give the stated extension.
+
+\begin{addedpassage}
+Since $|u_x|\leq U_e$ and $j_{xy}\leq J$, the four nearest neighbors
+of each cell give
+\[
+ f_{j,x}\leq4J(2U_e)^2=16JU_e^2,
+ \qquad \sum_yj_{xy}\leq4J.
+\]
+The weighted inequality therefore yields
+\[
+ \langle C_xf_{j,x}\rangle
+ \leq\left(32JU_e^2+2J\ee^2\right)\langle P_{0,x}\rangle.
+\]
+\end{addedpassage}
+\revised{Averaging over the cells gives Eq.~\eqref{eq:leakenergy}.}
+Bounding each edge weight by $J$ while keeping the local leakage--gradient correlations gives $\mathcal W_{\mathrm{tr}}\leq0$ (Eq.~\eqref{eq:transport-diagnostic}) for states separable across the physical modes.
+
+\subsection{Derivation of the formation and maintenance bounds}\label{app:bounds-derivation}
+We derive the differential inequality \eqref{eq:comparison} from the conditional moments \eqref{eq:moments}, then integrate it to obtain the formation and maintenance bounds \eqref{eq:Gbound}--\eqref{eq:conditional-maint}. The quantity being bounded is the mean squared contrast, $E=M^{-1}\sum_x\langle u_x^2\rangle$.
+
+The following coefficients separate the damping of $E$
+from the terms that can increase it. Here $d$ denotes the net damping remaining after bounding the local nonlinear and coherence-independent amplification terms. The constant $C_{\rm nl}$ comes from the nonlinear terms, and $C_{\rm diff}$ includes it in the bound on the variance of the field jumps. The quantity $g_\ee$ bounds the increase of $u_x^2$ in one leakage or repair event. Choose $0<\theta<1$ with $d>0$. Set
+\begin{align}
+ d&=2\delta_- -16\Dcl-\frac{\nu^2}{2b(1-\theta)}-\ee|\nu|>0,
+ &\alpha&=d/2, \label{eq:d}\\
+ C_{\rm nl}&=\frac{27b\ee^4}{2048\theta^3}+\frac{5^5c\,\ee^6}{2^5 6^6},\label{eq:cnl}\\
+ C_{\rm diff}&=\ee^2\left[\frac{\delta_+^2}{d}
+ +\frac{(8D_4+\Dcl)^2}{4D_4}+\frac\zeta2
+ +\frac{2J^2}{\sqrt{dD_4}}\right]+C_{\rm nl}, \label{eq:cdiff}\\
+ g_\ee&=\ee U_e+\ee^2/4,
+ &c_0&=C_{\rm diff}+\ee s_0+2\Db+g_\ee\leak,\label{eq:gleak}\\
+ c_1&=32JU_e^2+2J\ee^2+g_\ee\repair,
+ &B_\infty&=(c_0+c_1\ellinf)/\alpha. \label{eq:constants}
+\end{align}
+
+
+The field jumps contribute to $\dot E$ through the conditional drift and second moment in Eq.~\eqref{eq:moments}. Hence
+\[
+ \left.\frac{dE}{dt}\right|_{\mathrm{field}}
+ \le\frac1M\sum_x\left\langle
+ 2u_xF_x+\ee\sqrt{F_x^2+s_0^2}+2\Db\right\rangle
+ \le\frac1M\sum_x\langle2u_xF_x+\ee|F_x|\rangle+\ee s_0+2\Db,
+\]
+where the second inequality uses $\sqrt{F_x^2+s_0^2}\le |F_x|+s_0$. The first relation is an equality away from the occupation cutoffs. At a cutoff, the omitted outward jumps would increase $u_x^2$, so the upper estimate remains valid.
+
+The nonlinear part of the drift \eqref{eq:F} contributes $2\nu u_x^3-2bu_x^4-2cu_x^6$ to $2u_xF_x$.
+The deterministic local terms obey
+\begin{equation}
+ 2\nu u^3\le2b(1-\theta)u^4+\frac{\nu^2}{2b(1-\theta)}u^2.\label{eq:quadratic-drift-bound}
+\end{equation}
+Bounding $\ee|F_x|$ using Eq.~\eqref{eq:F} adds the nonlinear terms $\ee|\nu|u_x^2$, $\ee b|u_x|^3$ and $\ee c|u_x|^5$. After Eq.~\eqref{eq:quadratic-drift-bound}, the remaining nonlinear damping controls the cubic and quintic terms through $\ee b|u|^3-2b\theta u^4\le27b\ee^4/(2048\theta^3)$ and $\ee c|u|^5-2cu^6\le 5^5c\,\ee^6/(2^5 6^6)$. These constants form $C_{\rm nl}$ in Eq.~\eqref{eq:cnl}. The term $\ee|\nu|u^2$ is included in the definition of $d$.
+
+For the spatial terms, define $A=M^{-1}\langle u^TL^2u\rangle$, $B=M^{-1}\langle u^TL_yu\rangle$ and $X=M^{-1}\langle u^TLu\rangle$. They satisfy $X\le8E$ and $X\le\sqrt{EA}$. The deterministic spatial damping contributes $-2D_4A-2\zeta B$. The coherence-independent amplification is bounded by $2\Dcl X\le16\Dcl E$, and the weighted inequality in Appendix~\ref{app:weighted-derivation} bounds the remaining transport by $K_\ell\ell$.
+
+We retain the negative gradient terms when bounding the contributions to the jump variance from the part of $F_x$ linear in $u$. These contributions are at most
+\begin{equation}
+ \ee\delta_+\sqrt E+\ee(8D_4+\Dcl)\sqrt A
+ +2\ee\zeta\sqrt B+\ee J\sqrt{8X}.
+\end{equation}
+The first three terms are absorbed by $dE/4$, $D_4A$ and $2\zeta B$, respectively. The last term is absorbed by the remaining $dE/4+D_4A$ using $X\le\sqrt{EA}$. Completing the square yields the coefficients in Eq.~\eqref{eq:cdiff}, leaving $-dE/2$. Leakage and repair change $u$ by $\mp\ee/2$ and contribute at most $g_\ee(\leak+\repair\ell)$. The additional control in Sec.~\ref{sec:comparison-class} contributes $\Tr[\widehat E\,\mathcal M_t(\rho)]\le0$ and leaves $\dot\ell=\leak(1-\ell)-\repair\ell$ unchanged. Therefore
+\begin{equation}
+ \dot E\le-\alpha E+c_0+c_1\ell(t). \label{eq:comparison-detail}
+\end{equation}
+At a discrete admissible intervention, $E$ cannot increase and $\ell$ is unchanged. The same scalar comparison therefore holds across such interventions and in their continuous-projection limit. For formation, integrating Eq.~\eqref{eq:comparison-detail} with $E(0)\le E_0$ and the leakage profile \eqref{eq:leakage-transient} gives Eq.~\eqref{eq:mainbound}. The operator inequality \eqref{eq:geometry-order} then gives Eq.~\eqref{eq:Gbound}.
+
+For persistence from a configuration at $t_f$, we use $E(t_f)\le U_e^2$ and the conditional leakage profile $\ell(\tau)=\ellinf+(\ell_f-\ellinf)e^{-k\tau}$. The same integration gives Eq.~\eqref{eq:conditional-maint}, including its configuration-dependent leakage correction. The operator inequality \eqref{eq:geometry-order} yields Eq.~\eqref{eq:maintenance-intensity}. The inequalities involving occupation numbers hold at the operator level, with the operators diagonal in the physical number basis. Separability is required only for the weighted transport bound.
+
+\subsection{Bound on the integrated transport contribution}\label{app:integrated-transport}
+
+We derive Eq.~\eqref{eq:geometry-transport-budget} by retaining the transport contribution $\mathcal T$ in the estimates of Appendix~\ref{app:bounds-derivation}. For the dynamics, initial conditions and controls specified in Sec.~~\ref{sec:comparison-class}, these estimates give
+\begin{equation}
+ \dot E\le-\alpha E+c_0+g_\ee\repair\ell(t)+\mathcal T(t)
+ =-\alpha E+c_0+c_1\ell(t)+\mathcal R_{\mathrm{tr}}(t),
+ \qquad \mathcal R_{\mathrm{tr}}=\mathcal T-K_\ell\ell.
+ \label{eq:unrestricted-budget}
+\end{equation}
+The other estimates use positivity, operator bounds and dissipative terms and do not require separability. Subtracting the differential equation satisfied by $\Bsep$ gives
+\[
+ \frac{d}{dt}(E-\Bsep)\le-\alpha(E-\Bsep)+\mathcal R_{\mathrm{tr}},
+ \qquad E(0)-\Bsep(0)\le0.
+\]
+Multiplying by the integrating factor $e^{\alpha t}$ and integrating gives an upper bound on $E(t)-\Bsep(t)$ in terms of the exponentially weighted integral of $\mathcal R_{\mathrm{tr}}$. Using $\mathcal G_g\le E$ gives the first inequality in Eq.~\eqref{eq:geometry-transport-budget}. For the second inequality, $f_x\le16U_e^2$ on the square grid implies
+\begin{equation}
+ 2J M^{-1}\sum_x\langle P_{0,x}f_x\rangle+2J\ee^2\ell
+ \le K_\ell\ell,
+\end{equation}
+so $\mathcal R_{\mathrm{tr}}\le\mathcal W_{\mathrm{tr}}$. All expectations in Eq.~\eqref{eq:geometry-transport-budget} are evaluated with the
+unconditional density operator. Figure~\ref{fig:resource-geometry}(b) plots $\mathcal W_{\mathrm{tr}}$, which enters the integrated bound \eqref{eq:geometry-transport-budget}.
+

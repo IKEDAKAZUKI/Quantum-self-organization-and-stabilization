@@ -1,0 +1,42 @@
+{
+  "scope": "Existing empirical vector panels. Regions outside the stated crop were redacted before saving. The retained curves are unchanged.",
+  "source_release": "v49",
+  "panels": [
+    {
+      "source": "entropy_diagnostics.pdf",
+      "output": "entropy_initial_and_registers.pdf",
+      "crop": [
+        0.0,
+        0.0,
+        543.5999755859375,
+        230.0
+      ],
+      "source_sha256": "a655eae6611a7e5fd369904de556f2fece0cee618399cfe6a8ba57ded36d74be",
+      "panel_sha256": "18841c2d09fa284fe1f4083f8ec3c74c5234c5a1ae1612436fcc96376077e066"
+    },
+    {
+      "source": "entropy_common_times.pdf",
+      "output": "entropy_classicalization.pdf",
+      "crop": [
+        0.0,
+        29.0,
+        185.5,
+        193.0
+      ],
+      "source_sha256": "cf74586154c48a1e3085a4054a043c2672015b4ccc43725eeb9ce889c0a13a94",
+      "panel_sha256": "513f7d976411933ce23b51e10517f8cf5de9edb4697df3daf6ebb7f52e41e513"
+    },
+    {
+      "source": "entropy_common_times.pdf",
+      "output": "entropy_persistence.pdf",
+      "crop": [
+        185.5,
+        29.0,
+        369.5,
+        193.0
+      ],
+      "source_sha256": "cf74586154c48a1e3085a4054a043c2672015b4ccc43725eeb9ce889c0a13a94",
+      "panel_sha256": "53b61ea8a49dbd32bffa197866fd9784e538d200bd22fdfb0d740a8cb779b53e"
+    }
+  ]
+}

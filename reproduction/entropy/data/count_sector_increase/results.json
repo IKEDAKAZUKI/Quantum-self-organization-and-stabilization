@@ -1,0 +1,254 @@
+{
+  "schema": "QTP-count-sector-increase-results-1",
+  "scope": "Original rates, full interacting generator and reservoir partition, fixed lattice/cutoff, initially zero leakage, and all six original conditions. Each per-cell count sums the two polarization ports. The results concern the increase in the mean entropy within the count sectors between 400 and 1200, and its fraction of each output entropy at these endpoints.",
+  "units": "nats per cell",
+  "parameters": {
+    "a": "1/5000",
+    "b": "2",
+    "M": 2688,
+    "time_start": "400",
+    "time_end": "1200",
+    "initial_leakage_flag": "0"
+  },
+  "verified_sources": {
+    "record_parameters": {
+      "path": "data/models/leakage_repair_parameters.json",
+      "sha256": "767a2b7e3cf06a5fdc3d895ea0bbd96de60fc594ac69efad7a31d9ee814cb800"
+    },
+    "quantum_late_certificate": {
+      "path": "data/reference_results/reservoir_correlations/exact_rational_certificate.json",
+      "sha256": "b7da85ab56449b7af9343e89120a07270005e74907eb2023ace72f1787618aa9"
+    },
+    "quantum_increment_proof": {
+      "path": "parts/entropy_output_bounds.tex",
+      "selection": {
+        "start_inclusive": "% Begin analytic output increment bound.",
+        "end_exclusive": "% End analytic output increment bound."
+      },
+      "sha256": "5fff60f8cbe56bd62512bb7964f0f47d1e33395f1e7867f705b67ec66c05ab90"
+    },
+    "count_increment_proof": {
+      "path": "parts/entropy_reservoir_sectors.tex",
+      "selection": {
+        "start_inclusive": "% Begin analytic count-sector increment bound.",
+        "end_exclusive": "% End analytic count-sector increment bound."
+      },
+      "sha256": "d36b49d6b10fb42c3663be58302136f0dd1b061bfb68eb5d6875ecb63690d1ff"
+    },
+    "quantum_increment_evaluation": {
+      "path": "data/full_generator_bounds/results.json",
+      "sha256": "9ffda75e0dbede5591bf7ada1a3a2009c71265f7bfadb69283c82348b67206ec"
+    }
+  },
+  "input_quantum_inequality": {
+    "increment_lower_per_cell": "57/100",
+    "source_equation": "eq:entropy-reservoir-persistence-increase",
+    "status": "Analytic two-time comparison checked against the pinned full-generator evaluation.",
+    "evaluation_source": "data/full_generator_bounds/results.json",
+    "qualification": "The full-generator component evaluates the quantum temporal-mode upper bound. This component verifies its pinned result before applying the count-entropy correction."
+  },
+  "method": {
+    "arithmetic": "Exact integers and fractions, including decimal endpoints.",
+    "exp_even_degree": 24,
+    "fast_exp_upper": "2^(-800)",
+    "log_series_terms": 32,
+    "log_remainder": "2*z^(2*N+1)/((2*N+1)*(1-z^2)), z=(y-1)/(y+1), 1<=y<=2",
+    "probability_decimal_places": 18,
+    "endpoint_decimal_places": 18,
+    "late_entropy_upper_formula": "mu*(1+log(1/mu))+(mu^2/2)*log(2), mu=6/25",
+    "early_entropy_lower": "Entropy of the events 0, 1, and at least 2 counts.",
+    "sector_identity": "Mean within-sector entropy = s(B_i)-M*H(J_i)."
+  },
+  "common_strict_targets": {
+    "count_entropy_start_lower": "283/1000",
+    "count_entropy_end_upper": "603/1000",
+    "count_entropy_increment_upper": "8/25",
+    "mean_sector_increment_lower": "1/4"
+  },
+  "rows": [
+    {
+      "family": "leak",
+      "coarse_probabilities_400": [
+        {
+          "event": "0",
+          "lower": {
+            "exact_rational": "461558173193317891/500000000000000000",
+            "decimal": "0.923116346386635782"
+          },
+          "upper": {
+            "exact_rational": "923116346386635783/1000000000000000000",
+            "decimal": "0.923116346386635783"
+          }
+        },
+        {
+          "event": "1",
+          "lower": {
+            "exact_rational": "14771336829451783/200000000000000000",
+            "decimal": "0.073856684147258915"
+          },
+          "upper": {
+            "exact_rational": "18464171036814729/250000000000000000",
+            "decimal": "0.073856684147258916"
+          }
+        },
+        {
+          "event": "at_least_2",
+          "lower": {
+            "exact_rational": "3026969466105301/1000000000000000000",
+            "decimal": "0.003026969466105301"
+          },
+          "upper": {
+            "exact_rational": "1513484733052651/500000000000000000",
+            "decimal": "0.003026969466105302"
+          }
+        }
+      ],
+      "coarse_entropy_400_lower": {
+        "exact_rational": "283849416488462739/1000000000000000000",
+        "decimal": "0.283849416488462739"
+      },
+      "coarse_entropy_400_upper": {
+        "exact_rational": "283849416488462751/1000000000000000000",
+        "decimal": "0.283849416488462751"
+      },
+      "count_entropy_1200_upper": {
+        "exact_rational": "120494112830752281/200000000000000000",
+        "decimal": "0.602470564153761405"
+      },
+      "count_entropy_increment_upper": {
+        "exact_rational": "159310573832649333/500000000000000000",
+        "decimal": "0.318621147665298666"
+      },
+      "mean_sector_entropy_increment_lower": {
+        "exact_rational": "125689426167350667/500000000000000000",
+        "decimal": "0.251378852334701334"
+      },
+      "strict_six_decimal_lower": "0.251378",
+      "strict_margin_above_common_target": {
+        "exact_rational": "689426167350667/500000000000000000",
+        "decimal": "0.001378852334701334"
+      },
+      "all_strict_targets_passed": true
+    },
+    {
+      "family": "repair",
+      "coarse_probabilities_400": [
+        {
+          "event": "0",
+          "lower": {
+            "exact_rational": "923208667253361119/1000000000000000000",
+            "decimal": "0.923208667253361119"
+          },
+          "upper": {
+            "exact_rational": "5770054170333507/6250000000000000",
+            "decimal": "0.923208667253361120"
+          }
+        },
+        {
+          "event": "1",
+          "lower": {
+            "exact_rational": "7377173122064567/100000000000000000",
+            "decimal": "0.073771731220645670"
+          },
+          "upper": {
+            "exact_rational": "73771731220645671/1000000000000000000",
+            "decimal": "0.073771731220645671"
+          }
+        },
+        {
+          "event": "at_least_2",
+          "lower": {
+            "exact_rational": "301960152599321/100000000000000000",
+            "decimal": "0.003019601525993210"
+          },
+          "upper": {
+            "exact_rational": "3019601525993211/1000000000000000000",
+            "decimal": "0.003019601525993211"
+          }
+        }
+      ],
+      "coarse_entropy_400_lower": {
+        "exact_rational": "283592648423806139/1000000000000000000",
+        "decimal": "0.283592648423806139"
+      },
+      "coarse_entropy_400_upper": {
+        "exact_rational": "283592648423806151/1000000000000000000",
+        "decimal": "0.283592648423806151"
+      },
+      "count_entropy_1200_upper": {
+        "exact_rational": "120494112830752281/200000000000000000",
+        "decimal": "0.602470564153761405"
+      },
+      "count_entropy_increment_upper": {
+        "exact_rational": "159438957864977633/500000000000000000",
+        "decimal": "0.318877915729955266"
+      },
+      "mean_sector_entropy_increment_lower": {
+        "exact_rational": "125561042135022367/500000000000000000",
+        "decimal": "0.251122084270044734"
+      },
+      "strict_six_decimal_lower": "0.251122",
+      "strict_margin_above_common_target": {
+        "exact_rational": "561042135022367/500000000000000000",
+        "decimal": "0.001122084270044734"
+      },
+      "all_strict_targets_passed": true
+    }
+  ],
+  "fraction_certificates": {
+    "units": "dimensionless",
+    "output_families": [
+      "leak",
+      "repair"
+    ],
+    "scope": "Both outputs and all six original conditions at each stated endpoint.",
+    "identity": "Mean entropy fraction = 1-H(J_i)/(s(B_i)/M).",
+    "quantum_lower_inequality": "s(B_i(t))/M >= L(t).",
+    "fraction_inequality": "Mean entropy fraction >= 1-H(J_i(t))/L(t).",
+    "record_lower_formula": "L(t) > ab/(a+b)*(t-1/(a+b))*log(b/a).",
+    "record_lower_computation": "Positive exponential term discarded, logarithm bounded by the same rational series.",
+    "rows": [
+      {
+        "time": "400",
+        "count_entropy_upper": {
+          "exact_rational": "284276362522452261/1000000000000000000",
+          "decimal": "0.284276362522452261"
+        },
+        "record_entropy_lower": {
+          "exact_rational": "735832704544636837/1000000000000000000",
+          "decimal": "0.735832704544636837"
+        },
+        "count_entropy_strict_upper_target": "57/200",
+        "record_entropy_strict_lower_target": "147/200",
+        "strict_fraction_lower": "30/49",
+        "fraction_display_threshold": "61/100",
+        "margin_above_display_threshold": "11/4900",
+        "pinned_record_endpoint_verified": true,
+        "all_strict_targets_passed": true
+      },
+      {
+        "time": "1200",
+        "count_entropy_upper": {
+          "exact_rational": "120494112830752281/200000000000000000",
+          "decimal": "0.602470564153761405"
+        },
+        "record_entropy_lower": {
+          "exact_rational": "276167476668743193/125000000000000000",
+          "decimal": "2.209339813349945544"
+        },
+        "count_entropy_strict_upper_target": "603/1000",
+        "record_entropy_strict_lower_target": "2209/1000",
+        "strict_fraction_lower": "1606/2209",
+        "fraction_display_threshold": "18/25",
+        "margin_above_display_threshold": "388/55225",
+        "pinned_record_endpoint_verified": true,
+        "all_strict_targets_passed": true
+      }
+    ],
+    "all_checks_passed": true
+  },
+  "new_lattice_trajectories": 0,
+  "new_confidence_events": 0,
+  "statistical_allocation": "none",
+  "all_checks_passed": true
+}

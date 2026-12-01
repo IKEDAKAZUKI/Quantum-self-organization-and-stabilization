@@ -1,0 +1,196 @@
+% Full-generator output upper bound, included within Appendix E.6.
+\paragraph{Entropy bounds from temporal modes.}
+To compare output entropies at two times, we also need an upper bound
+at the earlier time. For a family with $P$ ports, write its normally
+ordered one-particle kernel on $[0,T]$ as
+$K_{\mu\nu}(u,v)=\langle f_\mu(u),f_\nu(v)\rangle$.
+Suppose the generator gives
+\begin{equation}
+ \sum_{\mu=1}^P\|f_\mu(v)-f_\mu(u)\|^2
+ \leq C(T)|v-u|,\qquad 0\leq u,v\leq T.
+ \label{eq:entropy-output-gram-increment}
+\end{equation}
+Put $N(T)=\int_0^T\sum_\mu\|f_\mu(u)\|^2du$.
+A bosonic mode of mean occupation $n$ has entropy at most
+\begin{equation}
+ g(n)=(n+1)\ln(n+1)-n\ln n,\qquad g(0)=0.
+ \label{eq:entropy-mode-entropy}
+\end{equation}
+Relative entropy to the thermal state of that mean proves this bound,
+which permits arbitrary correlations and non-Gaussian output states
+\cite{HolevoWerner2001Gaussian}.
+
+Use the constant temporal mode and normalized Haar wavelets.
+For a wavelet on an interval of length $q$, pairing its two halves
+and applying Cauchy--Schwarz bounds its total mean occupation,
+summed over ports, by $C(T)q^2/8$.
+Subadditivity and concavity of $g$ then bound level $j$ by
+$P2^j g[C(T)T^2/(8P4^j)]$.
+Retain the constant mode and levels $0,\ldots,J-1$, giving
+$d=P2^J$ modes, and choose $J$ so that
+$\beta_J=C(T)T^2/(8P4^J)\leq1$.
+Using $g(x)\leq x(1-\ln x)+x^2/2$, the sums of
+$2^{-j}$, $j2^{-j}$ and $8^{-j}$ bound the entropy of the discarded
+modes by
+\begin{equation}
+ R_J(T)=d\left\{2\beta_J[1-\ln\beta_J+\ln4]
+                       +\frac47\beta_J^2\right\}.
+ \label{eq:entropy-haar-remainder}
+\end{equation}
+The summable tail establishes finite entropy and gives
+\begin{equation}
+ s_{B_i}(T)\leq d\,g\!\left(\frac{N(T)}d\right)+R_J(T).
+ \label{eq:entropy-output-upper}
+\end{equation}
+
+We now verify the condition in
+Eq.~\eqref{eq:entropy-output-gram-increment} for each output family.
+For the Lindblad generator
+$\mathcal L$ defined above, quantum regression and contraction
+of its unital Heisenberg semigroup give
+\begin{equation}
+ C_\alpha=\sum_{\mu\in\alpha}\left[
+ \|\mathcal L^\dagger(L_\mu^\dagger L_\mu)\|_\infty
+ +2\|L_\mu\|_\infty\|\mathcal L^\dagger(L_\mu)\|_\infty
+ \right]<\infty
+ \label{eq:entropy-all-family-finiteness}
+\end{equation}
+as a constant in Eq.~\eqref{eq:entropy-output-gram-increment}.
+Indeed, for $v\geq u$,
+$K_{\mu\mu}(u,v)=\Tr[\rho_X(u)L_\mu^\dagger
+e^{(v-u)\mathcal L^\dagger}(L_\mu)]$.
+Its change from the equal-time value is bounded by
+$(v-u)\|L_\mu\|_\infty\|\mathcal L^\dagger(L_\mu)\|_\infty$,
+while the intensity change is bounded by
+$(v-u)\|\mathcal L^\dagger(L_\mu^\dagger L_\mu)\|_\infty$.
+Adding the intensity bound and twice the bound on the change in
+$K_{\mu\mu}(u,v)$ from its equal-time value gives the stated estimate.
+The finite-dimensional Hilbert space of $X$ makes these operator norms finite, and
+Eq.~\eqref{eq:entropy-output-upper} applies to all families.
+
+\paragraph{Constants for leakage and repair.}
+For leakage and repair, sharper constants give the finite-time
+comparison. Each family has $P=2M$ ports. Rotating the $L,R$ ports to
+$\sigma=+,-$ gives the coherent jump sums
+\begin{equation}
+ A_{\mathrm l,x,\sigma}
+ =\sqrt{\leak}\sum_{n=0}^{n_{\max}}|n,0\rangle\langle n,\sigma|,
+ \qquad
+ A_{\mathrm r,x,\sigma}
+ =\sqrt{\repair/2}\sum_{n=0}^{n_{\max}}|n,\sigma\rangle\langle n,0|,
+ \label{eq:entropy-flag-output-jumps}
+\end{equation}
+with $n_{\max}=2U/\varepsilon$. This rotation preserves the family
+entropies. Their Heisenberg evolution preserves the span of operators
+connecting $|n,\sigma\rangle$ and $|n,0\rangle$.
+In the occupation, phase and register basis, the time-dependent
+coefficients multiplying the original jump matrix elements obey an
+auxiliary linear equation with nonnegative
+transition rates and an additional nonnegative decay term. The
+transition rates are geometric means of the ket and bra rates.
+The additional decay is at most
+\begin{equation}
+ c_{\mathrm{coh}}+\frac r2\mathbf1_{\{\sigma=-,h_x=0\}},
+ \qquad
+ c_{\mathrm{coh}}=\frac{\leak+\repair}{2}+\eta+\gamma_{\mathrm f}
+                  +\Lambda_{\max}+2\Gamma.
+ \label{eq:entropy-output-coherence-constant}
+\end{equation}
+With registers, $\Lambda_{\max}=\Gamma+\beta$. Central conversion
+contributes at most $\Lambda_{\max}$, and each of its four neighboring
+centers contributes at most $\Gamma/2$, since the cooperative terms
+agree for the ket and bra configurations. Without registers set
+$h_x=0$ and omit the final two terms of $c_{\mathrm{coh}}$.
+
+The field contribution satisfies
+\begin{align}
+ \gamma_{\mathrm f}
+ &\leq\frac{4J_{\mathrm e}U_{\mathrm e}}{\varepsilon}
+ +\frac14\bigl[\delta_++64D_4+4\zeta+8D_{\mathrm{cl}}+8J_{\mathrm e}
+ \nonumber\\[-2pt]
+ &\hspace{7.5em}+2|\nu|U_{\mathrm e}
+             +3bU_{\mathrm e}^2+5cU_{\mathrm e}^4\bigr],
+ \label{eq:entropy-output-field-constant}
+\end{align}
+where $J_{\mathrm e}=D_2(1+w)$, $U_{\mathrm e}=U+\varepsilon/2$,
+and $\delta_+=\delta(1+w)$. To verify the estimate, the field rates
+$q^\pm(F)=[\sqrt{F^2+s_0^2}\pm F]/(2\varepsilon)$ obey
+\begin{equation}
+ \sum_\pm[\sqrt{q^\pm(F)}-\sqrt{q^\pm(F')}]^2
+ \leq\frac{|F-F'|}{\varepsilon}.
+ \label{eq:entropy-output-rate-difference}
+\end{equation}
+This follows because $q^+,q^-$ are respectively increasing and
+decreasing in $F$, and their absolute differences sum to
+$|F-F'|/\varepsilon$.
+The two configurations connected by $|n,\sigma\rangle\langle n,0|$
+have central coherence eigenvalues differing by one and contrasts
+differing by $\varepsilon/2$. The absolute column sums of
+$L,L^2,L_y$ are $8,64,4$, and the weighted transport column sum is at
+most $8J_{\mathrm e}$. The converted gain obeys $|\chi|<1$.
+These bounds, with the factor $1/2$ in coherence damping, give
+Eq.~\eqref{eq:entropy-output-field-constant}.
+At the cutoff, the same shifts are allowed for the bra and ket
+configurations. Background shifts act equally on these configurations.
+The cutoff and background shifts therefore add no decay term.
+Choose a common bound $c_*\geq c_{\mathrm{coh}}$ for all parameter
+sets, with and without registers.
+
+Over a lag $\tau$, the auxiliary equation bounds each time-dependent coefficient
+between $e^{-(c_*+r/2)\tau}$ and one.
+The leakage intensity $\iota_{\mathrm l}(t)=\leak[1-\ell(t)]$
+has derivative magnitude at most $\leak^2$. The probability that a
+cell is unconverted and has $s=-$ is at most $1/2$, by comparison
+of the local phase and leakage equations with those without
+registers, starting from the same unbiased initial state.
+Conversion adds only removal terms.
+The repair intensity $\iota_{\mathrm r}(t)=\repair\ell(t)$ has
+derivative $\leak\repair e^{-(\leak+\repair)t}$.
+Repair emissions have equal weights in the two local output ports.
+Summing over them therefore gives the source term
+$r/2$ a weight of at most one half.
+Let $K_{i,x}(u,v)$ be the sum of $K_{\mu\mu}(u,v)$ over the two local
+output ports of family $i$ at cell $x$. These sums satisfy
+\begin{align}
+ 0\leq\iota_{\mathrm l}(t)-\operatorname{Re}K_{\mathrm l,x}(t,t+\tau)
+ &\leq\leak(c_*+r/4)\tau,\nonumber\\
+ 0\leq\iota_{\mathrm r}(t)-\operatorname{Re}K_{\mathrm r,x}(t,t+\tau)
+ &\leq\repair\ell(t)(c_*+r/4)\tau.
+ \label{eq:entropy-output-kernel-deficits}
+\end{align}
+The squared norm difference in
+Eq.~\eqref{eq:entropy-output-gram-increment}, summed over the two
+ports at a cell, is
+$\iota_i(t+\tau)-\iota_i(t)+2[\iota_i(t)-\operatorname{Re}K_{i,x}(t,t+\tau)]$.
+Thus $C_i(T)\leq M\overline C_i$ uniformly in $T$, where
+\begin{equation}
+ \overline C_{\mathrm l}=\leak^2+2\leak c_*+\leak r/2,
+ \qquad
+ \overline C_{\mathrm r}=\leak\repair
+ +\frac{\leak\repair}{\leak+\repair}(2c_*+r/2).
+ \label{eq:entropy-output-gram-constants}
+\end{equation}
+The total mean is $N_i(T)=M m_i(T)$, with
+$m_{\mathrm r}$ from Eq.~\eqref{eq:entropy-record-closed-lower} and
+$m_{\mathrm l}=m_{\mathrm r}+\ell$.
+
+% Begin analytic output increment bound.
+For leakage and repair, choose a nonnegative integer $J$ such that
+$\overline C_iT^2/(16\,4^J)\leq1$.
+Define $U_i(T)$ as the right side of
+Eq.~\eqref{eq:entropy-output-upper} divided by $M$, using
+$N_i(T)=Mm_i(T)$, $C_i=M\overline C_i$ and $d/M=2^{J+1}$.
+Then $s_{B_i}(T)/M\leq U_i(T)$, and
+Eq.~\eqref{eq:entropy-record-closed-lower} gives the two-time bound
+\begin{equation}
+ \frac{s_{B_i}(t_2)-s_{B_i}(t_1)}M
+ \geq L(t_2)-U_i(t_1),\qquad 0<t_1<t_2,
+ \label{eq:entropy-reservoir-persistence-increase}
+\end{equation}
+for $i=\mathrm l,\mathrm r$.
+Evaluating these bounds for the parameters in Table~\ref{tab:model-parameters}
+and Eq.~\eqref{eq:classicalization_parameters}, together with the
+count-sector estimate below, gives
+Eq.~\eqref{eq:entropy-persistence-entropy-increments}.
+Figure~\ref{fig:entropy}(c) shows the resulting comparison.
+% End analytic output increment bound.

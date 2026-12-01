@@ -1,0 +1,28 @@
+{
+  "times": [
+    400.0,
+    500.0,
+    600.0,
+    800.0,
+    1200.0
+  ],
+  "families": [
+    "stripe",
+    "spot",
+    "labyrinth"
+  ],
+  "entropy_units": "nats per cell",
+  "all_spatial_correlations_retained": true,
+  "outcome_selection": false,
+  "lower_parents": 252,
+  "upper_parents": 192,
+  "overlap": 192,
+  "mean_covariance": "Positive-semidefinite covariance from fixed membership groups60 lower-only and192 shared. Each group contributes n_g Cov(Y_i/n_i,Y_j/n_j).",
+  "endpoint_mcse": "Ordinary whole-cohort std/sqrt(n), with fixed-membership diagonal values retained alongside.",
+  "paired_mcse": "Uses the full fixed-membership covariance, including all parent overlap and all paired time dependence.",
+  "all_late_change_intervals_allow_both_signs": true,
+  "new_confidence_claims": false,
+  "main_conclusion": "The selected normalized four-component reference improves Stripe upper bounds at400,500,600,800,1200; other upper bounds and all lower bounds remain unchanged. The two-sided widths do not resolve the sign of any tested late-time entropy change.",
+  "table_sha256": "80d95024b14518c285070223d66c11264713ea5503309049c3a2e54083e169d2",
+  "paired_intervals_sha256": "754506654a1f2289224121fedb246b488962c41b7b97a05efe47cd4d38689fe9"
+}

@@ -1,0 +1,83 @@
+{
+  "schema": "QTP-full-generator-bounds-inputs-1",
+  "rates": {
+    "a": "1/5000",
+    "b": "2",
+    "r": "20",
+    "eta": "1"
+  },
+  "common_parameters": {
+    "delta": "0.3",
+    "D4": "1",
+    "b3": "1",
+    "c5": "0.1",
+    "Dcl": "0.001",
+    "w": "0.05",
+    "U": "1",
+    "epsilon": "0.01",
+    "Gamma": "0.002",
+    "beta": "0.08"
+  },
+  "morphologies": [
+    {
+      "name": "stripe",
+      "D2": "1.6",
+      "nu": "0",
+      "zeta": "0.8"
+    },
+    {
+      "name": "spot",
+      "D2": "1.4",
+      "nu": "0.55",
+      "zeta": "0"
+    },
+    {
+      "name": "labyrinth",
+      "D2": "1.8",
+      "nu": "0",
+      "zeta": "0"
+    }
+  ],
+  "required_common_coherence_ceiling": "783",
+  "arithmetic": {
+    "decimal_precision": 80,
+    "output_decimal_places": 18,
+    "transcendental_enclosure": "Correctly rounded Decimal exp/ln, expanded to adjacent representable numbers at the working precision. All arithmetic operations use directed rounding."
+  },
+  "time_grid": {
+    "start": 0,
+    "stop": 1200,
+    "step": 10
+  },
+  "temporal_levels": {
+    "minimum_J": 0,
+    "maximum_J": 32
+  },
+  "endpoint_certificate": {
+    "early_time": 400,
+    "late_time": 1200,
+    "fixed_J": 22,
+    "early_upper_target": "1.632",
+    "late_lower_target": "2.209",
+    "increment_lower_target": "0.57"
+  },
+  "sources": [
+    {
+      "path": "manuscript/parameters.tex",
+      "sha256": "b20dc80d8be6fbb4e10c809415be9794499a9a6ada81fe16a60cc1b7f0381bd8"
+    },
+    {
+      "path": "data/models/coherence_parameters.json",
+      "sha256": "14bb27a1f64482534a876783e39e9910df9926c477fe260b9845ed2a87ff37df"
+    },
+    {
+      "path": "manuscript/methods.tex",
+      "selection": {
+        "start_inclusive": "\\begin{equation}\n \\Gamma=0.002",
+        "end_inclusive": "\\end{equation}"
+      },
+      "sha256": "9af0c798fb3f1ebfc46fd9d7f0d26be47200a886c6d24671c38723bf7e56320a"
+    }
+  ],
+  "scope": "Analytical full-generator temporal-mode bounds of Appendix E.6 for the original six conditions. The lower curve is the simple record lower bound L. No new trajectories, reference fits or statistical claims."
+}

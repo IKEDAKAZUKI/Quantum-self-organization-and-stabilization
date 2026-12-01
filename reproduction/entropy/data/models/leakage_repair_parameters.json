@@ -1,0 +1,11 @@
+{
+  "a": "1/5000",
+  "b": "2",
+  "M": 2688,
+  "report_times": [
+    "400",
+    "1200"
+  ],
+  "initial_leakage_flag": "0",
+  "scope": "Original interacting generator, fixed lattice and occupation cutoff, all six parameter and register conditions."
+}

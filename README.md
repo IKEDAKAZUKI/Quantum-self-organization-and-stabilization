@@ -67,6 +67,8 @@ The [environmental extension guide](classicalization/README.md) describes its ad
 
 </details>
 
+Entropy calculations, Figures 6 and 7, and the machine-readable numerical settings are provided in [`reproduction/entropy/`](reproduction/entropy/) ([specification](reproduction/entropy/REPRODUCTION.json)).
+
 ## Data
 
 The original model includes **228 recorded trajectories**, with parameters, initial configurations and available event diagnostics. The [environmental extension](classicalization/) adds **172 trajectories**, for **400 in total**.
