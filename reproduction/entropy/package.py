@@ -18,8 +18,8 @@ SELECTION_FILE = "DISTRIBUTION_FILES.json"
 DATA_HASH_FILE = "SOURCE_DATA_SHA256.json"
 MANIFEST_FILE = "DISTRIBUTION_MANIFEST.json"
 GENERATED_FILES = {DATA_HASH_FILE, MANIFEST_FILE}
-RELEASE = "QTP entropy v64"
-ARCHIVE_ROOT = "QTP_Entropy_Reproduction_v64"
+RELEASE = "QTP entropy v65"
+ARCHIVE_ROOT = "QTP_Entropy_Reproduction_v65"
 FORBIDDEN_DIRECTORIES = {
     "history", "archive", "archives", "feedback", "validation", "review",
     "__pycache__", ".pytest_cache", "node_modules", ".git", "qa",
@@ -43,7 +43,7 @@ def validate_relative_name(name: str) -> None:
            for part in path.parts[:-1]):
         raise ValueError(f"Historical or temporary directory is not distributable: {name}")
     for match in re.finditer(r"(?:^|[_-])v(\d+)(?=[_.-]|$)", path.name, flags=re.IGNORECASE):
-        if match.group(1) != "64":
+        if match.group(1) != "65":
             raise ValueError(f"A previous-release filename was selected: {name}")
 
 

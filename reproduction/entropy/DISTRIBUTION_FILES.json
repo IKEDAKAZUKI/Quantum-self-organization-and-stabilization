@@ -1,7 +1,7 @@
 {
   "schema": "QTP-current-distribution-1",
-  "release": "QTP entropy v64",
-  "archive_root": "QTP_Entropy_Reproduction_v64",
+  "release": "QTP entropy v65",
+  "archive_root": "QTP_Entropy_Reproduction_v65",
   "scope": "Computation inputs, preserved source fragments, scientific code, machine-readable settings and equation labels. The integrated manuscript PDF is distributed separately.",
   "files": [
     "DISTRIBUTION_FILES.json",

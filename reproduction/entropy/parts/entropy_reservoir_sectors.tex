@@ -1,6 +1,6 @@
 % Continuation of Appendix E.6, within the blue addition environment.
 \paragraph{Information in the leakage and repair records.}
-The independent leakage indicators in Eq.~\eqref{eq:entropy-leakage}
+The independent leakage processes described in Appendix~\ref{app:entropy}
 have rates $\leak$ and $\repair$, with $0<\leak<\repair$ for the
 parameters in Appendix~\ref{app:methods}.
 The output entropies refer to the unconditional ensembles.
@@ -63,8 +63,8 @@ finite output entropies at every finite time.
 \input{entropy_output_bounds.tex}
 
 \paragraph{Entropy within the count sectors.}
-Let $J_{i,x}$ count emissions in both local output ports of family $i$
-at cell $x$, and put $\boldsymbol J_i=(J_{i,x})_{x=1}^M$.
+Let $J_{i,x}$ count the total emissions into the two local output ports
+of family $i$ at cell $x$, and put $\boldsymbol J_i=(J_{i,x})_{x=1}^M$.
 The joint state has support only where
 $J_{\mathrm l,x}-J_{\mathrm r,x}=l_x$. This relation holds for the
 coherent sums over occupation indices. Tracing the retained system
@@ -81,7 +81,6 @@ probability and $\rho_{i,\boldsymbol j}(t)$ its normalized state,
  \end{aligned}
  \label{eq:entropy-count-sector-lower}
 \end{equation}
-The count label does not distinguish emissions into the two local output ports.
 Let $J_i(t)$ denote the emission count at one cell. Independence of
 the indicator histories gives $H(\boldsymbol J_i(t))=M H(J_i(t))$.
 
