@@ -9,6 +9,14 @@ the original empirical curves, error bars and confidence limits as vectors.
 Their old text is removed and rebuilt with Tinos body text and STIX math.
 The source panels and the analytic curve table are byte-identical to v52.
 
+Revision 66 applies neutral gray fills in Figure 6(a,c). Panel (a) keeps
+the original 0.12 opacity and uses RGB (0.5, 0.5, 0.5) for each region.
+Panel (c) uses #e0e0e0 with #333333 bound curves. Upper bounds are solid
+and lower bounds are dashed throughout Figure 6, including the conversion
+output in (b). The bound legends and manuscript caption follow this rule.
+The style edits operate on the retained vector panel during composition.
+Its path coordinates, widths, error bars and markers are unchanged.
+
 Figure 6(c) draws the simple lower bound and full-generator upper bound
 from data/full_generator_bounds/curve.csv. Its title is "Leakage and
 repair outputs". Figure 6(a) includes the time-axis label t. The two reservoir-entropy

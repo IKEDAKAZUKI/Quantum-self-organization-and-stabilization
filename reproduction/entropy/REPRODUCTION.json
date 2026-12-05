@@ -1,6 +1,6 @@
 {
   "schema": "QTP-reproduction-metadata-1",
-  "manuscript_revision": 65,
+  "manuscript_revision": 66,
   "settings_preserved_from_revision": 62,
   "repository": "https://github.com/IKEDAKAZUKI/Quantum-self-organization-and-stabilization",
   "repository_directory": "reproduction/entropy",
@@ -122,12 +122,27 @@
       "regenerated": [
         "figure_composition",
         "labels",
-        "analytic_output_bound_curves"
+        "analytic_output_bound_curves",
+        "bound_presentation_styles"
       ],
       "preserved_empirical_vector_panels": "data/figure_panels",
       "empirical_panels_reestimated_from_trajectories": false,
       "font": "code/figures/fonts/Tinos-Regular.ttf",
-      "font_license": "code/figures/fonts/LICENSE.txt"
+      "font_license": "code/figures/fonts/LICENSE.txt",
+      "figure_6_style": {
+        "upper_bound": "solid",
+        "lower_bound": "dashed",
+        "panel_a_fill_rgb": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "panel_a_fill_opacity": 0.12,
+        "panel_c_fill": "#e0e0e0",
+        "panel_c_bound_color": "#333333",
+        "empirical_path_coordinates_unchanged": true,
+        "source_panel_bytes_unchanged": true
+      }
     },
     "unavailable_in_this_entropy_bundle": [
       "full_physical_histories",

@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 from pathlib import Path
+import re
 import tempfile
 import fitz
 import matplotlib
@@ -64,6 +65,44 @@ def graphic_panel(path):
     page.clean_contents()
     return document, text
 
+def style_entropy_bounds(document):
+    """Restyle the preserved vector panel without changing any path coordinates.
+
+    The source PDF is hash-pinned in SOURCE_DATA_SHA256.json. Counted edits
+    affect only its three shaded regions and the bound curves and samples.
+    Error bars, endpoint markers, axes and the dotted reference are retained.
+    """
+    page = document[0]
+    content = page.read_contents().decode("ascii")
+
+    def replace(pattern, replacement, expected):
+        nonlocal content
+        content, count = re.subn(pattern, replacement, content)
+        if count != expected:
+            raise ValueError(f"Unexpected source-panel styling: {pattern!r}: {count}")
+
+    # Keep the original opacity and overlapping regions, with neutral fills.
+    number = r"[0-9.]+"
+    replace(r"/A3 gs " + number + " " + number + " " + number + r" rg",
+            "/A3 gs .5 .5 .5 rg", 3)
+    # All original dashed bound curves and their legend samples are upper bounds.
+    for dash, count in (("[3.885 1.68]0 d", 3),
+                        ("[4.07 1.76]0 d", 4),
+                        ("[4.255 1.84]0 d", 1)):
+        replace(re.escape(dash), "[]0 d", count)
+    # Lower bounds include the three conversion-output curves in panel (b).
+    for width, count in (("1.15", 6), ("1.1", 3)):
+        replace(re.escape(f"RG 2 J 1 j {width} w"),
+                f"RG [4 1.8]0 d 0 J 1 j {width} w", count)
+    # Local graphics-state changes leave the adjacent triangle marker intact.
+    for start in ("54.075 370.89189", "477.63627 373.24"):
+        replace(re.escape(start) + r" m [^SQ]+ S",
+                lambda match: "q [4 1.8]0 d 0 J " + match.group() + " Q", 1)
+    streams = page.get_contents()
+    if len(streams) != 1:
+        raise ValueError("The cleaned source panel must have one content stream.")
+    document.update_stream(streams[0], content.encode("ascii"))
+
 def common_legend(figure, y):
     handles = [plt.Line2D([], [], color=color, lw=1.25)
                for color in ("#1f77b4", "#ff7f0e", "#2ca02c")]
@@ -74,6 +113,7 @@ def common_legend(figure, y):
 
 def initial_and_registers(temporary):
     document, original = graphic_panel(PANELS / "entropy_initial_and_registers.pdf")
+    style_entropy_bounds(document)
     page = document[0]
     # Replace the old top legend, including its retained vector line samples.
     page.draw_rect(fitz.Rect(0, 0, WIDTH, 24), color=None, fill=(1, 1, 1))
@@ -124,9 +164,9 @@ def output_bounds(temporary):
     path = Path(temporary) / "output_bounds.pdf"
     figure, ax = plt.subplots(figsize=(7.55, 2.30))
     figure.subplots_adjust(left=.085, right=.965, top=.81, bottom=.23)
-    ax.fill_between(t, lower, upper, color="#cce1ea", alpha=.9)
-    ax.plot(t, upper, color="#286391", lw=1.3, label="Common upper bound")
-    ax.plot(t, lower, color="#294c59", lw=1.3, label="Common lower bound")
+    ax.fill_between(t, lower, upper, color="#e0e0e0")
+    ax.plot(t, upper, color="#333333", lw=1.3, ls="-", label="Common upper bound")
+    ax.plot(t, lower, color="#333333", lw=1.3, ls="--", label="Common lower bound")
     ax.plot(400, upper[i400], "v", color="#252525", ms=5)
     ax.plot(1200, lower[i1200], "^", color="#252525", ms=5, clip_on=False)
     ax.hlines([upper[i400], lower[i1200]], 400, 1200,

@@ -1,28 +1,28 @@
 {
-  "release": "QTP entropy v65",
+  "release": "QTP entropy v66",
   "scope": "Only the checked current paths in DISTRIBUTION_FILES.json are distributed.",
   "selection_file": "DISTRIBUTION_FILES.json",
   "data_hashes_file": "SOURCE_DATA_SHA256.json",
   "files": [
     {
       "path": "DISTRIBUTION_FILES.json",
-      "bytes": 3446,
-      "sha256": "d1ada6395cbb608fae233ad3580614359e39162936f5693d4b31bf3ae581d87b"
+      "bytes": 3525,
+      "sha256": "a2d640159b9608bceb65aeadb942ed197555b479c21aa970890e191091b7ab34"
     },
     {
       "path": "EQUATION_MAP.json",
       "bytes": 14582,
-      "sha256": "3cf206a0d430b1f48e27ae08ffa071e367859921ba59307c75c53120d57c50b8"
+      "sha256": "5ebf7127710c15057b28b1241e28b7c3d67a3a65f8c3bb829f4d98b9f665e927"
     },
     {
       "path": "README.md",
       "bytes": 322,
-      "sha256": "94e68cba820004651764378b9d163880412270bf3456a45e9fe2799db9b01d29"
+      "sha256": "a4254c308a7bde7474e912b4ef5f94375203c106787aba05dfedf6ef392276b6"
     },
     {
       "path": "REPRODUCTION.json",
-      "bytes": 28354,
-      "sha256": "09fd46a67d3413421a8b811961d3ddbd234efd479b9f16d3c8dc231acd8a4dd2"
+      "bytes": 28790,
+      "sha256": "a5f19aa0c9698aead89446357a44797dce3f2d6ef37fe62de4e649d9efc56da7"
     },
     {
       "path": "SOURCE_DATA_SHA256.json",
@@ -51,13 +51,13 @@
     },
     {
       "path": "code/figures/README.txt",
-      "bytes": 1736,
-      "sha256": "ac4902066058dddb31d6819fc926ebcd1d69347f142a2e7049ee3fb45c2abf3d"
+      "bytes": 2244,
+      "sha256": "c19cb57b58246e008ceb61432f9d28ef80abcad5c9514a90fd9b2f5112833244"
     },
     {
       "path": "code/figures/compose_figures.py",
-      "bytes": 10043,
-      "sha256": "f83d6f61e67175b39819f54166884fbc50f4ca6e7b6b3dfd15179014d072c3d9"
+      "bytes": 11977,
+      "sha256": "feb1552346b549fb45ed41432023e842428c3047bef571204ad0082f0e46b0b7"
     },
     {
       "path": "code/figures/fonts/LICENSE.txt",
@@ -307,7 +307,7 @@
     {
       "path": "package.py",
       "bytes": 8033,
-      "sha256": "9ee63ce1a7741ab129939509aab4e791954b0fc63d9609e3d4ded80a25486186"
+      "sha256": "cc73a6f3025f32b6839ef7ba350f941942d069c5e49a808d40e1a1935571dc99"
     },
     {
       "path": "parts/entropy_output_bounds.tex",
