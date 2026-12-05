@@ -7,28 +7,28 @@ The bosonic parameters are listed in Table~\ref{tab:model-parameters}. For the e
  \chi=0.91.
  \label{eq:classicalization_parameters}
 \end{equation}
-\revised{Times are measured in units of $D_4^{-1}$, with $D_4=1$.} Pattern formation starts from a state diagonal in the physical number basis, with Gaussian occupation fluctuations of root-mean-square contrast $0.02$, zero intermode coherence and no leakage. The \bodyrevised{environmental registers} in Sec.~\ref{sec:Classicalization} initially have $h_x=0$. The initial second moment $E_0=M^{-1}\sum_xu_x(0)^2$ determines the formation bound in Eq.~\eqref{eq:mainbound}.
+Times are measured in units of $D_4^{-1}$, with $D_4=1$. Pattern formation starts from a state diagonal in the physical number basis, with Gaussian occupation fluctuations of root-mean-square contrast $0.02$, zero intermode coherence and no leakage. The environmental registers in Sec.~\ref{sec:Classicalization} initially have $h_x=0$. The initial second moment $E_0=M^{-1}\sum_xu_x(0)^2$ determines the formation bound in Eq.~\eqref{eq:mainbound}.
 
 \input{entropy_methods_initialization.tex}
 
 \input{parameters.tex}
 
-\revised{For the parameters in Table~\ref{tab:model-parameters},
+For the parameters in Table~\ref{tab:model-parameters},
 Eq.~\eqref{eq:sourceinf} gives $2\ellinf\simeq2.0\times10^{-4}$
 and $\einf\simeq0.91$.
 The thresholds $e_c$ obtained from Eq.~\eqref{eq:amplification-guide}
 range from approximately $0.61$ to $0.78$, so all three parameter sets
-satisfy Eq.~\eqref{eq:causal-threshold}.}
+satisfy Eq.~\eqref{eq:causal-threshold}.
 
 We simulate the continuous-time population dynamics using the Gillespie algorithm~\cite{gillespie}. The original bosonic model is sampled in the joint $|n,s\rangle$ basis. For Sec.~\ref{sec:Classicalization}, the sampled states also include the environmental variables and the corresponding local basis specified there.
 
 The formation, persistence and autonomous classicalization simulations use $48\times56$ cells with periodic boundaries and unit lattice spacing. For the formation and persistence comparisons in Sec.~\ref{sec:results}, each parameter set has sixteen independent stochastic realizations with the initial field and disorder held fixed. Quantum and number-projected evolutions start from the same occupation and leakage configurations. \input{entropy_methods_classicalization_scope.tex} \input{entropy_methods_sampling.tex} The dephasing cycle uses $24\times28$ cells and four realizations per parameter set. At $\eta=30$, the stationary coherence is approximately $0.25$, below the thresholds in Eq.~\eqref{eq:amplification-guide}.
 
-\revised{Additional formation and persistence calculations use four independently
+Additional formation and persistence calculations use four independently
 sampled combinations of the initial field and static disorder, with two stochastic
 realizations for each combination. Standard errors are computed from the four
 mean intensities obtained by averaging over the two realizations for each
-combination.}
+combination.
 
 The spectral band comprises the unstable modes of Eq.~\eqref{eq:linear-guide} at $e=1$ on the finite reciprocal lattice. The same fixed criteria for morphology and spatial extent apply to quantum and projected evolution. \input{entropy_methods_errorbars_scope.tex}
 

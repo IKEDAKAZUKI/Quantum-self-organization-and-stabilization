@@ -1,11 +1,11 @@
 Full-generator output-entropy bounds
 ====================================
 
-Run from any directory with Python 3 (standard library only):
+Run from the entropy component root with Python 3 (standard library only):
 
   python code/full_generator_bounds/evaluate_bounds.py
 
-The release root is inferred from the script location. Outputs are written to
+The component root is inferred from the script location. Outputs are written to
 reproduced/full_generator_bounds/results.json and curve.csv. Set QTP_OUTPUT_DIR
 to select a different parent output directory. The retained reference copies
 are data/full_generator_bounds/results.json and curve.csv. These two files are
@@ -93,7 +93,7 @@ endpoint comparisons. They certify
   L(1200)-U_common,22(400) >= 0.577402799257952588 > 0.57.
 
 These are deterministic bounds for both output families in all six original
-conditions. The displayed conservative increment >=0.57 is unchanged.
+conditions. The common conservative increment is >=0.57.
 
 curve.csv has 121 rows at times 0,10,...,1200. Its columns are time,
 lower_L_nats_per_cell, upper_common_nats_per_cell,

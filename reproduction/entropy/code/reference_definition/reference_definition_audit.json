@@ -1,86 +1,50 @@
 {
-  "version": "v51",
   "status": "complete",
-  "scope": "Static audit of the already used occupation and register reference definitions. No trajectories, reference fitting or entropy scores were regenerated.",
-  "archive_manifest": {
-    "drive_file_id": "178i6QwykiUOi_G4EzhcIB9tIwFzipFRz",
-    "sha256": "809824fba4e75cf18b565a38619272cdfbe7ab0c24242ce57550150bc57f4040",
-    "recovered_source_entries_checked": 10
-  },
-  "v50_summary_cross_checks": [
+  "scope": "Occupation and register reference definitions and the corresponding public source-file checksums.",
+  "definition_cross_checks": [
     "common_time_entropy_jump.cpp",
     "window_plan.json"
   ],
   "files": [
     {
       "path": "code/reference_definition/common_time_entropy_jump.cpp",
-      "original_path": "calculations/v20/full_lattice/code/common_time_entropy_jump.cpp",
-      "drive_file_id": "1rxS1CgT6V-PAHZufEfcWaRufqzosjwF9",
-      "sha256": "ce774d96af5c5ebb17172431811f943482235296402b67ff266c6097aa471822",
-      "archive_manifest_match": true
+      "sha256": "ce774d96af5c5ebb17172431811f943482235296402b67ff266c6097aa471822"
     },
     {
       "path": "code/reference_definition/window_plan.json",
-      "original_path": "calculations/v20/full_lattice/window_plan.json",
-      "drive_file_id": "1NVHkynjUlLtqvtvEzsdS_VuZ_rJit-YS",
-      "sha256": "fb2706c19d4daa5b210661a5b1cb2d8bd9b58da252ea4228852988fd1fdf4f3a",
-      "archive_manifest_match": true
+      "sha256": "fb2706c19d4daa5b210661a5b1cb2d8bd9b58da252ea4228852988fd1fdf4f3a"
     },
     {
       "path": "code/reference_definition/reference_probabilities.py",
-      "original_path": "calculations/v26/late_entropy/code/reference_probabilities.py",
-      "drive_file_id": "1iSVwegiDOwVEInlNdEtsownfezRwTtIg",
-      "sha256": "fada0126ff414e9df67390b6cbdc825c64bf530ac92d6e213fb120609b525939",
-      "archive_manifest_match": true
+      "sha256": "fada0126ff414e9df67390b6cbdc825c64bf530ac92d6e213fb120609b525939"
     },
     {
       "path": "code/reference_definition/score_common_windows.py",
-      "original_path": "calculations/v20/lower_bounds/score_common_windows.py",
-      "drive_file_id": "11CEPgF0t_AsciPXcurDoC0pl8RSsb_sY",
-      "sha256": "50da8474675e8aac759cd7620d6637eb2f9b9a363ecd3bca080cea92fb3b88aa",
-      "archive_manifest_match": true
+      "sha256": "50da8474675e8aac759cd7620d6637eb2f9b9a363ecd3bca080cea92fb3b88aa"
     },
     {
       "path": "code/reference_definition/finalize_bounds.py",
-      "original_path": "calculations/v20/lower_bounds/finalize_bounds.py",
-      "drive_file_id": "1d6eieaD_qzOXwOaA0O1493Tadv9p9gL4",
-      "sha256": "ee71350aab37628e0f1ba30c0dc28affa966043b49f9ed37ed69fc837a049769",
-      "archive_manifest_match": true
+      "sha256": "ee71350aab37628e0f1ba30c0dc28affa966043b49f9ed37ed69fc837a049769"
     },
     {
       "path": "code/reference_definition/refine_homogeneous_reference.py",
-      "original_path": "calculations/v23/entropy/refine_homogeneous_reference.py",
-      "drive_file_id": "1j3_X4BhRpxxKJcM89beWH0YyGU15dP0g",
-      "sha256": "9badbfd7be363104266bb6f8d00c4a3acd808a63276c5dc053713769d6583d75",
-      "archive_manifest_match": true
+      "sha256": "0ecbd50827bd730747e50b87db5f30332666e666141f441f3405e0d04b248a44"
     },
     {
       "path": "code/reference_definition/support_consistency.json",
-      "original_path": "calculations/v23/entropy/support_consistency.json",
-      "drive_file_id": "1bOAZEwXeAZ3ZTtVl7h9Z_GlelrelznMw",
-      "sha256": "2f92ad373ed8897f286de2e8eecc6810b9771b26325b05f3636a6e89e7b1adcb",
-      "archive_manifest_match": true
+      "sha256": "2f92ad373ed8897f286de2e8eecc6810b9771b26325b05f3636a6e89e7b1adcb"
     },
     {
       "path": "code/reference_definition/late_entropy_observer.cpp",
-      "original_path": "calculations/v26/late_entropy/code/late_entropy_observer.cpp",
-      "drive_file_id": "1XDY1hjg56hAW9_847s_shlAPgkqRh_GX",
-      "sha256": "1825d824a117010b2bb831af333e942ed390334b5a220b10c29a80dec43f698d",
-      "archive_manifest_match": true
+      "sha256": "1825d824a117010b2bb831af333e942ed390334b5a220b10c29a80dec43f698d"
     },
     {
       "path": "code/reference_definition/score_lower.py",
-      "original_path": "calculations/v26/late_entropy/score_lower.py",
-      "drive_file_id": "1E0IGr5cthB9tmI3BQmJtL7kjSBwUgexo",
-      "sha256": "a924c0dbe9f6287f12bb30b50267b8d7a1e91d043cb6abdf8272b84398239915",
-      "archive_manifest_match": true
+      "sha256": "3a7691a2f7163bcb1d41c19adbc33d1782b539fa56e65f13a72623316abdcb97"
     },
     {
       "path": "code/reference_definition/lower_provenance.json",
-      "original_path": "calculations/v26/late_entropy/results/lower_provenance.json",
-      "drive_file_id": "1hmdfPsntBqj1pcVeAwEmCnyAbwb_Zg_N",
-      "sha256": "727c37de4211b88f90ae9503b664542cbeaad7a4f01c45cf1538176d6e7d368a",
-      "archive_manifest_match": true
+      "sha256": "79db6240af16190721707c38964be3090e1ec8c24ce32ab597f82ff5b39a9c82"
     }
   ],
   "checks": {
@@ -142,6 +106,5 @@
       },
       "register_turnover": "Separate reference retains physical system rates, changes only conversion clocks, and reweights the stored lambda_0=.002 divergence to lambda=log(2)/20 on the common 20-unit window, as Appendix D derives."
     }
-  },
-  "remaining_implementation_gap": null
+  }
 }

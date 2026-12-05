@@ -1,8 +1,8 @@
 {
   "schema": "QTP-current-distribution-1",
-  "release": "QTP entropy v66",
-  "archive_root": "QTP_Entropy_Reproduction_v66",
-  "scope": "Computation inputs, preserved source fragments, scientific code, machine-readable settings and equation labels. Figure 6 uses neutral shading and solid upper bounds with dashed lower bounds. The integrated manuscript PDF is distributed separately.",
+  "release": "QTP entropy reproduction",
+  "archive_root": "QTP_Entropy_Reproduction",
+  "scope": "Computation inputs, mathematical source fragments, scientific code, machine-readable settings, equation labels and Figures 6 and 7.",
   "files": [
     "DISTRIBUTION_FILES.json",
     "DISTRIBUTION_MANIFEST.json",
@@ -62,6 +62,8 @@
     "data/reference_results/coherence_comparison/uniform_gap_certificate.json",
     "data/reference_results/reservoir_correlations/exact_rational_certificate.json",
     "data/release_claims/results.json",
+    "figures/entropy_common_times.pdf",
+    "figures/entropy_diagnostics.pdf",
     "manuscript/comparison_proof.tex",
     "manuscript/methods.tex",
     "manuscript/parameters.tex",

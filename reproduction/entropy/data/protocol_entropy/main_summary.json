@@ -79,7 +79,7 @@
       "upper_selection_fit_histories": 30,
       "upper_selection_validation_histories": 30,
       "upper_refit_histories": 60,
-      "upper_provenance": "entropy/final/upper/stripe_no_environment_N128_provenance.json"
+      "upper_provenance_object_included": false
     },
     {
       "family": "spot",
@@ -153,7 +153,7 @@
       "upper_selection_fit_histories": 30,
       "upper_selection_validation_histories": 30,
       "upper_refit_histories": 60,
-      "upper_provenance": "entropy/final/upper/spot_no_environment_N128_provenance.json"
+      "upper_provenance_object_included": false
     },
     {
       "family": "labyrinth",
@@ -227,7 +227,7 @@
       "upper_selection_fit_histories": 30,
       "upper_selection_validation_histories": 30,
       "upper_refit_histories": 60,
-      "upper_provenance": "entropy/final/upper/labyrinth_no_environment_N128_provenance.json"
+      "upper_provenance_object_included": false
     },
     {
       "family": "stripe",
@@ -433,7 +433,7 @@
       "upper_selection_fit_histories": 126,
       "upper_selection_validation_histories": 126,
       "upper_refit_histories": 252,
-      "upper_provenance": "entropy/final/upper/stripe_autonomous_N512_provenance.json"
+      "upper_provenance_object_included": false
     },
     {
       "family": "spot",
@@ -639,7 +639,7 @@
       "upper_selection_fit_histories": 126,
       "upper_selection_validation_histories": 126,
       "upper_refit_histories": 252,
-      "upper_provenance": "entropy/final/upper/spot_autonomous_N512_provenance.json"
+      "upper_provenance_object_included": false
     },
     {
       "family": "labyrinth",
@@ -845,7 +845,7 @@
       "upper_selection_fit_histories": 126,
       "upper_selection_validation_histories": 126,
       "upper_refit_histories": 252,
-      "upper_provenance": "entropy/final/upper/labyrinth_autonomous_N512_provenance.json"
+      "upper_provenance_object_included": false
     }
   ],
   "exact_initial": {
@@ -8679,7 +8679,7 @@
     "combined_one_sided_inequalities": 12586,
     "combined_failure_probability": 0.05,
     "combined_confidence_at_least": 0.95,
-    "legacy_reservoir_324_event": "separate",
+    "reservoir_324_event": "separate",
     "persistence_bands": 6,
     "persistence_band_failure_probability_exact": "1/6000"
   },
@@ -9067,7 +9067,7 @@
       "window_plan.json": "fb2706c19d4daa5b210661a5b1cb2d8bd9b58da252ea4228852988fd1fdf4f3a"
     }
   },
-  "covariance": "All differences and sums use complete parent IDs and the fixed-membership-group variance estimator from lower_bounds/finalize_bounds.py. This retains covariance with unequal component cohorts.",
+  "covariance": "All differences and sums use complete parent IDs and a variance estimator with fixed membership groups. This retains covariance with unequal component cohorts.",
   "entropy_bound_uncertainty": "Monte Carlo standard errors quantify the raw estimators of bound expectations. They are not finite-sample confidence intervals for S, SE or N.",
   "clipping": "A negative raw lower estimate is preserved and displayed as zero. Its reported MCSE remains the raw-estimator MCSE. Ordered-time and information formulas retain raw expressions alongside displayed endpoints.",
   "no_dropped_intervals": true,
@@ -12205,7 +12205,6 @@
       "disorder_seed": 73000
     }
   ],
-  "version": "v26",
   "direct_information_bounds_total_nats": [
     {
       "family": "stripe",
@@ -12222,7 +12221,7 @@
       "p_C_upper": 0.7778432657774091,
       "agreement_lower": 0.584803667846652,
       "alpha_per_tail": 0.0002666666666666,
-      "v21_original_pinsker_lower_nats": 0.0001261154172117,
+      "baseline_pinsker_lower_nats": 0.0001261154172117,
       "covariance_positive_part_lower": 0.0020583598699409,
       "mi_lower_pinsker_nats": 3.389475283346657e-05,
       "mi_lower_agreement_KL_nats": 3.4833123911338354e-05,
@@ -12254,7 +12253,7 @@
       "p_C_upper": 0.5749216925052106,
       "agreement_lower": 0.7548390128756107,
       "alpha_per_tail": 0.0002666666666666,
-      "v21_original_pinsker_lower_nats": 0.0963219644360131,
+      "baseline_pinsker_lower_nats": 0.0963219644360131,
       "covariance_positive_part_lower": 0.1081538468053825,
       "mi_lower_pinsker_nats": 0.0935780366204171,
       "mi_lower_agreement_KL_nats": 0.0998139637447334,
@@ -12286,7 +12285,7 @@
       "p_C_upper": 0.3179898007416061,
       "agreement_lower": 0.1952369046901216,
       "alpha_per_tail": 0.0002666666666666,
-      "v21_original_pinsker_lower_nats": 0.0,
+      "baseline_pinsker_lower_nats": 0.0,
       "covariance_positive_part_lower": 0.0,
       "mi_lower_pinsker_nats": 0.0,
       "mi_lower_agreement_KL_nats": 0.0,
@@ -12318,7 +12317,7 @@
       "p_C_upper": 0.480680399812504,
       "agreement_lower": 0.7997036936838012,
       "alpha_per_tail": 0.0002666666666666,
-      "v21_original_pinsker_lower_nats": 0.0537413275984505,
+      "baseline_pinsker_lower_nats": 0.0537413275984505,
       "covariance_positive_part_lower": 0.0800915758891799,
       "mi_lower_pinsker_nats": 0.051317284217298,
       "mi_lower_agreement_KL_nats": 0.0610502410004804,
@@ -12350,7 +12349,7 @@
       "p_C_upper": 0.8650856168330825,
       "agreement_lower": 0.3846024732153975,
       "alpha_per_tail": 0.0002666666666666,
-      "v21_original_pinsker_lower_nats": 0.0,
+      "baseline_pinsker_lower_nats": 0.0,
       "covariance_positive_part_lower": 0.0,
       "mi_lower_pinsker_nats": 0.0,
       "mi_lower_agreement_KL_nats": 0.0,
@@ -12382,7 +12381,7 @@
       "p_C_upper": 0.5800274302362278,
       "agreement_lower": 0.687923890113731,
       "alpha_per_tail": 0.0002666666666666,
-      "v21_original_pinsker_lower_nats": 0.0394050224070967,
+      "baseline_pinsker_lower_nats": 0.0394050224070967,
       "covariance_positive_part_lower": 0.068489311241032,
       "mi_lower_pinsker_nats": 0.0375262860241676,
       "mi_lower_agreement_KL_nats": 0.0391847304544405,
@@ -12402,11 +12401,11 @@
   ],
   "fixed_information": {
     "common_simultaneous_confidence": 0.95,
-    "all_1170_lower_curve_rows_unchanged": true,
-    "all_original_selected_point_lower_bounds_unchanged": true,
-    "new_measurement_training": false,
-    "new_measurement_evaluation_histories": 0,
-    "new_selected_point_event": false,
+    "all_1170_lower_curve_rows_use_frozen_measurements": true,
+    "selected_point_lower_bounds_use_frozen_measurements": true,
+    "additional_measurement_training": false,
+    "additional_measurement_evaluation_histories": 0,
+    "additional_selected_point_event": false,
     "Spot112_5_lower_total_nats": 0.10843035696408755,
     "selected_all_future": [
       {
@@ -12493,7 +12492,7 @@
   },
   "persistence_probability": {
     "failure_probability_per_family_and_window_exact": "1/6000",
-    "old_and_continued_bands": 6,
+    "initial_and_continuation_bands": 6,
     "at_classicalization": [
       {
         "trace_tolerance": 0.1,
@@ -12515,9 +12514,9 @@
         "minimum_power_ratio_q05": 0.991692408499188,
         "minimum_power_ratio_median": 0.9968612846286626,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9831560440416282,
-        "v24_classical_persistence_probability_lower": 0.8943730179444191,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+        "baseline_allocation_classical_persistence_probability_lower": 0.8943730179444191,
         "classical_persistence_probability_lower": 0.8930429188062697
       },
       {
@@ -12540,9 +12539,9 @@
         "minimum_power_ratio_q05": 0.9918575380888838,
         "minimum_power_ratio_median": 0.997035018920211,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9831560440416282,
-        "v24_classical_persistence_probability_lower": 0.9430147509155152,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+        "baseline_allocation_classical_persistence_probability_lower": 0.9430147509155152,
         "classical_persistence_probability_lower": 0.941684651777366
       },
       {
@@ -12565,9 +12564,9 @@
         "minimum_power_ratio_q05": 0.9920609511295688,
         "minimum_power_ratio_median": 0.996800143373916,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9831560440416282,
-        "v24_classical_persistence_probability_lower": 0.962401235422283,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+        "baseline_allocation_classical_persistence_probability_lower": 0.962401235422283,
         "classical_persistence_probability_lower": 0.9610711362841337
       },
       {
@@ -12590,9 +12589,9 @@
         "minimum_power_ratio_q05": 0.9920609511295688,
         "minimum_power_ratio_median": 0.996800143373916,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9831560440416282,
-        "v24_classical_persistence_probability_lower": 0.962401235422283,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+        "baseline_allocation_classical_persistence_probability_lower": 0.962401235422283,
         "classical_persistence_probability_lower": 0.9610711362841337
       },
       {
@@ -12615,9 +12614,9 @@
         "minimum_power_ratio_q05": 0.9920147274293756,
         "minimum_power_ratio_median": 0.9973809968004024,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9831560440416282,
-        "v24_classical_persistence_probability_lower": 0.96925512022212,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+        "baseline_allocation_classical_persistence_probability_lower": 0.96925512022212,
         "classical_persistence_probability_lower": 0.9679250210839706
       },
       {
@@ -12640,9 +12639,9 @@
         "minimum_power_ratio_q05": 0.9920147274293756,
         "minimum_power_ratio_median": 0.9973809968004024,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9831560440416282,
-        "v24_classical_persistence_probability_lower": 0.96925512022212,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+        "baseline_allocation_classical_persistence_probability_lower": 0.96925512022212,
         "classical_persistence_probability_lower": 0.9679250210839706
       },
       {
@@ -12665,9 +12664,9 @@
         "minimum_power_ratio_q05": 0.9899626589017948,
         "minimum_power_ratio_median": 0.9963653814343538,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.771817812741043,
-        "v24_classical_persistence_probability_lower": 0.709094717918599,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.771817812741043,
+        "baseline_allocation_classical_persistence_probability_lower": 0.709094717918599,
         "classical_persistence_probability_lower": 0.7066183014306048
       },
       {
@@ -12690,9 +12689,9 @@
         "minimum_power_ratio_q05": 0.989406684018222,
         "minimum_power_ratio_median": 0.9965039998836848,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.7792060574137836,
-        "v24_classical_persistence_probability_lower": 0.7479170536430328,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.7792060574137836,
+        "baseline_allocation_classical_persistence_probability_lower": 0.7479170536430328,
         "classical_persistence_probability_lower": 0.7454573915197449
       },
       {
@@ -12715,9 +12714,9 @@
         "minimum_power_ratio_q05": 0.9897263877546728,
         "minimum_power_ratio_median": 0.9967793392522284,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.7816817867641002,
-        "v24_classical_persistence_probability_lower": 0.760926978144755,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.7816817867641002,
+        "baseline_allocation_classical_persistence_probability_lower": 0.760926978144755,
         "classical_persistence_probability_lower": 0.7584731293662009
       },
       {
@@ -12740,9 +12739,9 @@
         "minimum_power_ratio_q05": 0.9897263877546728,
         "minimum_power_ratio_median": 0.9967793392522284,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.7816817867641002,
-        "v24_classical_persistence_probability_lower": 0.760926978144755,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.7816817867641002,
+        "baseline_allocation_classical_persistence_probability_lower": 0.760926978144755,
         "classical_persistence_probability_lower": 0.7584731293662009
       },
       {
@@ -12765,9 +12764,9 @@
         "minimum_power_ratio_q05": 0.9914032290656682,
         "minimum_power_ratio_median": 0.9979970147090091,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.7916529848506455,
-        "v24_classical_persistence_probability_lower": 0.7777520610311374,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.7916529848506455,
+        "baseline_allocation_classical_persistence_probability_lower": 0.7777520610311374,
         "classical_persistence_probability_lower": 0.7753226709449481
       },
       {
@@ -12790,9 +12789,9 @@
         "minimum_power_ratio_q05": 0.9914032290656682,
         "minimum_power_ratio_median": 0.9979970147090091,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.7916529848506455,
-        "v24_classical_persistence_probability_lower": 0.7777520610311374,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.7916529848506455,
+        "baseline_allocation_classical_persistence_probability_lower": 0.7777520610311374,
         "classical_persistence_probability_lower": 0.7753226709449481
       },
       {
@@ -12815,9 +12814,9 @@
         "minimum_power_ratio_q05": 0.9950660221483564,
         "minimum_power_ratio_median": 0.9983706068470666,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.926245096855658,
-        "v24_classical_persistence_probability_lower": 0.8385328552480934,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.926245096855658,
+        "baseline_allocation_classical_persistence_probability_lower": 0.8385328552480934,
         "classical_persistence_probability_lower": 0.8366667972282401
       },
       {
@@ -12840,9 +12839,9 @@
         "minimum_power_ratio_q05": 0.9951843719288688,
         "minimum_power_ratio_median": 0.9983657391539416,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.933170619389989,
-        "v24_classical_persistence_probability_lower": 0.8956864503437687,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.933170619389989,
+        "baseline_allocation_classical_persistence_probability_lower": 0.8956864503437687,
         "classical_persistence_probability_lower": 0.8938680586613065
       },
       {
@@ -12865,9 +12864,9 @@
         "minimum_power_ratio_q05": 0.99544123696473,
         "minimum_power_ratio_median": 0.9985182843756142,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9441443530823376,
-        "v24_classical_persistence_probability_lower": 0.928909348534438,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9441443530823376,
+        "baseline_allocation_classical_persistence_probability_lower": 0.928909348534438,
         "classical_persistence_probability_lower": 0.9271732903276142
       },
       {
@@ -12890,9 +12889,9 @@
         "minimum_power_ratio_q05": 0.99544123696473,
         "minimum_power_ratio_median": 0.9985182843756142,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9441443530823376,
-        "v24_classical_persistence_probability_lower": 0.928909348534438,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9441443530823376,
+        "baseline_allocation_classical_persistence_probability_lower": 0.928909348534438,
         "classical_persistence_probability_lower": 0.9271732903276142
       },
       {
@@ -12915,9 +12914,9 @@
         "minimum_power_ratio_q05": 0.99544123696473,
         "minimum_power_ratio_median": 0.9985182843756142,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9441443530823376,
-        "v24_classical_persistence_probability_lower": 0.928909348534438,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9441443530823376,
+        "baseline_allocation_classical_persistence_probability_lower": 0.928909348534438,
         "classical_persistence_probability_lower": 0.9271732903276142
       },
       {
@@ -12940,12 +12939,13 @@
         "minimum_power_ratio_q05": 1.0,
         "minimum_power_ratio_median": 1.0,
         "common_simultaneous_confidence": 0.95,
-        "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-        "v24_persistence_probability_lower": 0.9605692153792994,
-        "v24_classical_persistence_probability_lower": 0.9494299160241566,
+        "scope": "all_candidate_starts_through400_joint_with_continuation",
+        "baseline_allocation_persistence_probability_lower": 0.9605692153792994,
+        "baseline_allocation_classical_persistence_probability_lower": 0.9494299160241566,
         "classical_persistence_probability_lower": 0.9478369357105834
       }
-    ]
+    ],
+    "baseline_allocation_scope": "The baseline_allocation fields retain the lower endpoints before the persistence allocation was shared with the continuation bands. The unprefixed persistence endpoints use the joint allocation."
   },
   "completion_cohort_counts": [
     {
@@ -12985,7 +12985,7 @@
     "target": "S",
     "t1": 1.0,
     "t2": 400.0,
-    "new_independent_parents": 128,
+    "independent_parents": 128,
     "frozen_plan_sha256": "5f94e31a7d35bad6f6f79c11f283833a6aa494cfd11c139ed0c42d237170f8e5",
     "upper_S_t1": 1.1514712045842572,
     "upper_S_t1_mcse": 0.0016777941605418507,
@@ -13000,14 +13000,14 @@
       -0.002824474779158518,
       0.004583258161460475
     ],
-    "independence": "New seeds disjoint from all2936 prior main, early-confirmation and short-reference seeds.",
-    "reference_selection": "All references and128 seeds frozen before generation. No new fitting or outcome-based selection.",
+    "independence": "Seeds are disjoint from all 2,936 seeds used for the main, early-confirmation and short-reference cohorts.",
+    "reference_selection": "All references and 128 seeds were frozen before generation. No fitting or selection used the confirmation outcomes.",
     "maximum_scale_identity_error": 1.733613252952182e-13,
     "maximum_moment_dual_gap": 4.5324854980322016e-14,
     "numerical_allowance_per_cell": 1e-08,
     "history_exclusions": 0,
     "runtime_seconds": 28.355470895767212,
-    "versions": {
+    "software_versions": {
       "python": "3.12.14",
       "numpy": "2.3.5",
       "scipy": "1.17.0",
@@ -13747,7 +13747,7 @@
     "relative_entropy_lower": 23.751128049215772,
     "gaussian_projected_upper": 236.9636370114513,
     "haar_entropy_remainder": 0.5272318822578673,
-    "old_covariance_upper": 237.49086889370918,
+    "baseline_covariance_upper": 237.49086889370918,
     "continuous_source_entropy_upper": 213.7397408544934,
     "display_relative_entropy_lower": 23.75,
     "display_source_entropy_upper": 213.74,
@@ -13755,7 +13755,7 @@
     "original_total_count_relative_entropy_lower_published": 15.738811694497471,
     "original_total_count_source_upper": 221.7520572092117,
     "relative_entropy_improvement": 8.012316354718301,
-    "old_total_count_test_is_feasible": true,
+    "baseline_total_count_test_is_feasible": true,
     "early_count_series_last_included": 300,
     "late_count_series_last_included": 2000,
     "late_count_tail_upper": "1.205149061566762027851829186127e-19",
@@ -13933,9 +13933,9 @@
     },
     "scope": "Deterministic bounds on the original interacting full-grid quantum outputs in all six conditions. The comparison is t=100 to400."
   },
-  "original_paired_entropy_curves_unchanged": true,
-  "new_continued_parents": 1536,
-  "new_independent_entropy_reference_parents": 384,
+  "paired_entropy_curves_retained": true,
+  "continued_parents": 1536,
+  "independent_entropy_reference_parents": 384,
   "continuation": {
     "parents": 1536,
     "fine_observations_per_parent": 321,
@@ -14452,20 +14452,13 @@
       "all_counts_match_independent_inference": true,
       "all_histories_per_family": 512
     },
-    "index_convention": "Engine index from-100 to100, shifted by n0=100 to manuscript pair index0 to200. Original occupation cutoff unchanged.",
-    "source_and_inference_audits": [
-      "validation/continuation_state_audit.json",
-      "validation/continuation_audit.json",
-      "validation/continuation_confidence_independent_audit.json",
-      "validation/figure_visual_audit.json"
-    ]
+    "index_convention": "Engine index from-100 to100, shifted by n0=100 to manuscript pair index0 to200. Original occupation cutoff unchanged."
   },
   "entropy_reference_correction": {
-    "version": "v25",
     "time": 400,
     "population_bounds_valid_for_arbitrary_physical_correlations": true,
     "physical_histories": 384,
-    "fit_or_selection_on_new_histories": false,
+    "fit_or_selection_on_evaluation_histories": false,
     "frozen_plan_sha256": "7271c86da47c94f1e8be2907d1259b6e75313bcb113d38b985cb4613bedf56a2",
     "separate_correction_total_failure_probability": 0.05,
     "families": [
@@ -15057,8 +15050,7 @@
           "alpha": 0.016666666666666666
         }
       }
-    ],
-    "completed_utc": "2026-11-14T04:33:56.548671+00:00"
+    ]
   },
   "late_occupation_gap": [
     {
@@ -15328,7 +15320,7 @@
       "common_simultaneous_confidence": 0.95
     }
   ],
-  "v25_confidence_allocation": {
+  "joint_confidence_allocation": {
     "register_failure_probability": 0.039,
     "original_persistence_failure_probability": 0.0005,
     "continuation_persistence_failure_probability": 0.0005,
@@ -15342,8 +15334,8 @@
     "information_events": 5100,
     "Gaussian_correction_event": "Separate simultaneous95% correction event, with cross-entropy estimates reported using parent-level MCSE."
   },
-  "new_physical_trajectories_in_v24": 128,
-  "new_physical_trajectories_in_v25": 384,
+  "independent_confirmation_physical_histories": 128,
+  "reference_correction_physical_histories": 384,
   "order_after_classicalization_persistence": [
     {
       "trace_tolerance": 0.1,
@@ -15365,9 +15357,9 @@
       "minimum_power_ratio_q05": 0.991692408499188,
       "minimum_power_ratio_median": 0.9968612846286626,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9831560440416282,
-      "v24_classical_persistence_probability_lower": 0.8943730179444191,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+      "baseline_allocation_classical_persistence_probability_lower": 0.8943730179444191,
       "classical_persistence_probability_lower": 0.8930429188062697
     },
     {
@@ -15390,9 +15382,9 @@
       "minimum_power_ratio_q05": 0.9918575380888838,
       "minimum_power_ratio_median": 0.997035018920211,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9831560440416282,
-      "v24_classical_persistence_probability_lower": 0.9430147509155152,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+      "baseline_allocation_classical_persistence_probability_lower": 0.9430147509155152,
       "classical_persistence_probability_lower": 0.941684651777366
     },
     {
@@ -15415,9 +15407,9 @@
       "minimum_power_ratio_q05": 0.9920609511295688,
       "minimum_power_ratio_median": 0.996800143373916,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9831560440416282,
-      "v24_classical_persistence_probability_lower": 0.962401235422283,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+      "baseline_allocation_classical_persistence_probability_lower": 0.962401235422283,
       "classical_persistence_probability_lower": 0.9610711362841337
     },
     {
@@ -15440,9 +15432,9 @@
       "minimum_power_ratio_q05": 0.9920609511295688,
       "minimum_power_ratio_median": 0.996800143373916,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9831560440416282,
-      "v24_classical_persistence_probability_lower": 0.962401235422283,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+      "baseline_allocation_classical_persistence_probability_lower": 0.962401235422283,
       "classical_persistence_probability_lower": 0.9610711362841337
     },
     {
@@ -15465,9 +15457,9 @@
       "minimum_power_ratio_q05": 0.9920147274293756,
       "minimum_power_ratio_median": 0.9973809968004024,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9831560440416282,
-      "v24_classical_persistence_probability_lower": 0.96925512022212,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+      "baseline_allocation_classical_persistence_probability_lower": 0.96925512022212,
       "classical_persistence_probability_lower": 0.9679250210839706
     },
     {
@@ -15490,9 +15482,9 @@
       "minimum_power_ratio_q05": 0.9920147274293756,
       "minimum_power_ratio_median": 0.9973809968004024,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9831560440416282,
-      "v24_classical_persistence_probability_lower": 0.96925512022212,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9831560440416282,
+      "baseline_allocation_classical_persistence_probability_lower": 0.96925512022212,
       "classical_persistence_probability_lower": 0.9679250210839706
     },
     {
@@ -15515,9 +15507,9 @@
       "minimum_power_ratio_q05": 0.9899626589017948,
       "minimum_power_ratio_median": 0.9963653814343538,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.771817812741043,
-      "v24_classical_persistence_probability_lower": 0.709094717918599,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.771817812741043,
+      "baseline_allocation_classical_persistence_probability_lower": 0.709094717918599,
       "classical_persistence_probability_lower": 0.7066183014306048
     },
     {
@@ -15540,9 +15532,9 @@
       "minimum_power_ratio_q05": 0.989406684018222,
       "minimum_power_ratio_median": 0.9965039998836848,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.7792060574137836,
-      "v24_classical_persistence_probability_lower": 0.7479170536430328,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.7792060574137836,
+      "baseline_allocation_classical_persistence_probability_lower": 0.7479170536430328,
       "classical_persistence_probability_lower": 0.7454573915197449
     },
     {
@@ -15565,9 +15557,9 @@
       "minimum_power_ratio_q05": 0.9897263877546728,
       "minimum_power_ratio_median": 0.9967793392522284,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.7816817867641002,
-      "v24_classical_persistence_probability_lower": 0.760926978144755,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.7816817867641002,
+      "baseline_allocation_classical_persistence_probability_lower": 0.760926978144755,
       "classical_persistence_probability_lower": 0.7584731293662009
     },
     {
@@ -15590,9 +15582,9 @@
       "minimum_power_ratio_q05": 0.9897263877546728,
       "minimum_power_ratio_median": 0.9967793392522284,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.7816817867641002,
-      "v24_classical_persistence_probability_lower": 0.760926978144755,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.7816817867641002,
+      "baseline_allocation_classical_persistence_probability_lower": 0.760926978144755,
       "classical_persistence_probability_lower": 0.7584731293662009
     },
     {
@@ -15615,9 +15607,9 @@
       "minimum_power_ratio_q05": 0.9914032290656682,
       "minimum_power_ratio_median": 0.9979970147090091,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.7916529848506455,
-      "v24_classical_persistence_probability_lower": 0.7777520610311374,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.7916529848506455,
+      "baseline_allocation_classical_persistence_probability_lower": 0.7777520610311374,
       "classical_persistence_probability_lower": 0.7753226709449481
     },
     {
@@ -15640,9 +15632,9 @@
       "minimum_power_ratio_q05": 0.9914032290656682,
       "minimum_power_ratio_median": 0.9979970147090091,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.7916529848506455,
-      "v24_classical_persistence_probability_lower": 0.7777520610311374,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.7916529848506455,
+      "baseline_allocation_classical_persistence_probability_lower": 0.7777520610311374,
       "classical_persistence_probability_lower": 0.7753226709449481
     },
     {
@@ -15665,9 +15657,9 @@
       "minimum_power_ratio_q05": 0.9950660221483564,
       "minimum_power_ratio_median": 0.9983706068470666,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.926245096855658,
-      "v24_classical_persistence_probability_lower": 0.8385328552480934,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.926245096855658,
+      "baseline_allocation_classical_persistence_probability_lower": 0.8385328552480934,
       "classical_persistence_probability_lower": 0.8366667972282401
     },
     {
@@ -15690,9 +15682,9 @@
       "minimum_power_ratio_q05": 0.9951843719288688,
       "minimum_power_ratio_median": 0.9983657391539416,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.933170619389989,
-      "v24_classical_persistence_probability_lower": 0.8956864503437687,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.933170619389989,
+      "baseline_allocation_classical_persistence_probability_lower": 0.8956864503437687,
       "classical_persistence_probability_lower": 0.8938680586613065
     },
     {
@@ -15715,9 +15707,9 @@
       "minimum_power_ratio_q05": 0.99544123696473,
       "minimum_power_ratio_median": 0.9985182843756142,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9441443530823376,
-      "v24_classical_persistence_probability_lower": 0.928909348534438,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9441443530823376,
+      "baseline_allocation_classical_persistence_probability_lower": 0.928909348534438,
       "classical_persistence_probability_lower": 0.9271732903276142
     },
     {
@@ -15740,9 +15732,9 @@
       "minimum_power_ratio_q05": 0.99544123696473,
       "minimum_power_ratio_median": 0.9985182843756142,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9441443530823376,
-      "v24_classical_persistence_probability_lower": 0.928909348534438,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9441443530823376,
+      "baseline_allocation_classical_persistence_probability_lower": 0.928909348534438,
       "classical_persistence_probability_lower": 0.9271732903276142
     },
     {
@@ -15765,9 +15757,9 @@
       "minimum_power_ratio_q05": 0.99544123696473,
       "minimum_power_ratio_median": 0.9985182843756142,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9441443530823376,
-      "v24_classical_persistence_probability_lower": 0.928909348534438,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9441443530823376,
+      "baseline_allocation_classical_persistence_probability_lower": 0.928909348534438,
       "classical_persistence_probability_lower": 0.9271732903276142
     },
     {
@@ -15790,9 +15782,9 @@
       "minimum_power_ratio_q05": 1.0,
       "minimum_power_ratio_median": 1.0,
       "common_simultaneous_confidence": 0.95,
-      "scope": "all_original_candidate_starts_through400_joint_with_new_continuation",
-      "v24_persistence_probability_lower": 0.9605692153792994,
-      "v24_classical_persistence_probability_lower": 0.9494299160241566,
+      "scope": "all_candidate_starts_through400_joint_with_continuation",
+      "baseline_allocation_persistence_probability_lower": 0.9605692153792994,
+      "baseline_allocation_classical_persistence_probability_lower": 0.9494299160241566,
       "classical_persistence_probability_lower": 0.9478369357105834
     }
   ],
@@ -15800,59 +15792,7 @@
     400,
     1200
   ],
-  "v26_components": {
-    "reservoir": {
-      "complete": true,
-      "files": [
-        "common_leakage_repair_bounds.csv",
-        "condition_constants.csv",
-        "endpoint_bounds.csv",
-        "independent_audit.json",
-        "leakage_repair_intervals_v26.json",
-        "net_increase_bounds.csv"
-      ]
-    },
-    "theory": {
-      "complete": true,
-      "files": [
-        "criterion_reconstruction.csv",
-        "formation_retention.csv",
-        "formation_retention_audit.json",
-        "late_endpoint_statistics_audit.csv",
-        "late_entropy_independent_audit.json",
-        "late_lower_parent_audit.csv",
-        "late_mean_covariance_independent.csv",
-        "late_paired_interval_audit.csv",
-        "observer_integral_independent_audit.json",
-        "original_history_hashes.json",
-        "reservoir_independent_audit.json",
-        "retention_parent_audit.csv",
-        "upper_entropy_independent_audit.json",
-        "upper_reference_improvements.csv",
-        "upper_statistics_independent_audit.csv"
-      ]
-    },
-    "late_entropy": {
-      "complete": true,
-      "files": [
-        "entropy_bounds.csv",
-        "lower_parent_scores.csv",
-        "lower_provenance.json",
-        "lower_summary.csv",
-        "mean_covariance.csv",
-        "paired_bound_changes.csv",
-        "paired_time_intervals.csv",
-        "parent_scores.csv",
-        "summary.json",
-        "upper_parent_scores.csv",
-        "upper_reference_comparison.csv",
-        "upper_summary.csv",
-        "variable_definitions.csv"
-      ]
-    }
-  },
-  "v26_assembly_complete": true,
-  "v26_reservoir_comparison": {
+  "reservoir_comparison": {
     "times": [
       400,
       1200
@@ -15860,6 +15800,5 @@
     "common_net_increase_per_cell": 0.57,
     "method": "Deterministic analytic bounds with directed interval evaluation"
   },
-  "v26_confidence_allocation_unchanged": true,
-  "v26_late_entropy_scope": "Original unconditional ensembles, preserving 252 lower and 192 upper evaluation parents per family. Matched checkpoints at 400, 500, 600, 800 and 1200 with parent-level MCSE."
+  "late_entropy_scope": "Original unconditional ensembles, preserving 252 lower and 192 upper evaluation parents per family. Matched checkpoints at 400, 500, 600, 800 and 1200 with parent-level MCSE."
 }

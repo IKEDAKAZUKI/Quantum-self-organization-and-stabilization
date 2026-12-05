@@ -1,6 +1,5 @@
 {
   "scope": "Existing empirical vector panels. Regions outside the stated crop were redacted before saving. The retained curves are unchanged.",
-  "source_release": "v49",
   "panels": [
     {
       "source": "entropy_diagnostics.pdf",

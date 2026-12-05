@@ -1,8 +1,13 @@
 {
-  "calculations/v25/entropy_correction/refine_covariance.py": "e81ad670ab64b55688ce2199af9bf2edd00ad13f6600d32ef1adf1735cef4963",
-  "calculations/v26/late_entropy/score_upper.py": "58f0eb9b836234c0aa5094ffa56a454427192ce81ef883e1f51f1c65958e6a1d",
-  "calculations/v26/late_entropy/frozen_upper_selection.json": "6106a9c2e8c4092c3150c49efb5d88510d4d4297a29d9969f85777a23853bc71",
-  "calculations/v26/late_entropy/model_storage.json": "2a6626ca97bbbc0b1c5ac441fea1bd9209f47c3e5026e7d87f4dd7e67aa512fb",
-  "calculations/v26/late_entropy/results/lower_parent_scores.csv": "8d07bed718c98d2b95200a98aadeba6010a1d2e21eccedcdfc7cb4317794eb62",
-  "calculations/v26/late_entropy/results/entropy_bounds.csv": "81a5c06ae8d804e0558c0973951a6fd892601def02780701c9fea3a01ae1e0c3"
+  "hash_algorithm": "sha256",
+  "original_source_objects_included": false,
+  "scope": "These hashes identify the original scoring and model artifacts. The exact source objects are not included in this package.",
+  "sources": {
+    "covariance_refinement_code": "e81ad670ab64b55688ce2199af9bf2edd00ad13f6600d32ef1adf1735cef4963",
+    "late_entropy_upper_scoring_code": "58f0eb9b836234c0aa5094ffa56a454427192ce81ef883e1f51f1c65958e6a1d",
+    "late_entropy_frozen_upper_selection": "6106a9c2e8c4092c3150c49efb5d88510d4d4297a29d9969f85777a23853bc71",
+    "late_entropy_model_storage": "2a6626ca97bbbc0b1c5ac441fea1bd9209f47c3e5026e7d87f4dd7e67aa512fb",
+    "late_entropy_lower_parent_scores": "8d07bed718c98d2b95200a98aadeba6010a1d2e21eccedcdfc7cb4317794eb62",
+    "late_entropy_bound_table": "81a5c06ae8d804e0558c0973951a6fd892601def02780701c9fea3a01ae1e0c3"
+  }
 }

@@ -8,7 +8,7 @@ Run from the distribution root with Python 3 and its standard library:
 
 The default inputs and output are data/count_sector_increase/inputs.json
 and results.json. --inputs and --source-root may select another complete
-distribution. Replay is deterministic. There are four files in this component.
+distribution. Replay is deterministic.
 
 Claim and scope
 ---------------
@@ -35,8 +35,7 @@ bounds >0.251378 for leakage and >0.251122 for repair. This statement is
 deterministic for all six original conditions at fixed lattice/cutoff.
 
 At the two endpoints, the same mean entropy accounts for more than 61%
-and 72% of each output entropy, respectively. The paper summarizes
-these retained evaluations as more than half at both endpoints. The exact lower bounds are
+and 72% of each output entropy, respectively. The exact lower bounds are
 30/49 at 400 and 1606/2209 at 1200. These fractions are dimensionless.
 
 The full-generator component evaluates the quantum temporal-mode upper bound.
@@ -169,9 +168,9 @@ The increase compares two specified endpoints. It does not
 assert monotonicity at every intervening time, an increase for each fixed
 count sector, or an entanglement or coherence measure. The six-condition
 entropy statement does not extend the spatial-pattern observation window.
-The existing register histories reach 1200, while no-register pattern
-histories stop at 400. There are no new trajectories, output spectra,
-fitted references, confidence events, or statistical allocations.
+The supplied register histories reach 1200, while no-register pattern
+histories stop at 400. The deterministic calculation uses the supplied
+source rates, reference evaluations and analytic proofs.
 
 Appendix E.6 gives the count laws and analytic entropy comparisons. The
 exponential and logarithm evaluation algorithms are documented in this README.

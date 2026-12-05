@@ -12,7 +12,7 @@
   "formula_S": "lower_N + E[number of converted nonleaked sites]*ln(2)/M",
   "conditioning": "Reference conditioned on each original physical state at t\u22120.1. Complete paths are integrated to the exact saved endpoint t.",
   "averaging": "Average parent scores before any nonnegativity truncation. No clipping needed for reported means.",
-  "baseline": "t400 parent scores retained unchanged from original v20 stripe/spot and v23 labyrinth pipelines.",
+  "baseline": "Initial t=400 parent scores supplied separately for each morphology.",
   "new_lower_numerical_guard_per_cell": 1e-08,
   "probability_method": "Killed birth-death uniformization with positive escape and Poisson-tail upper additions to endpoint probabilities. Checked against independent matrix exponential and exact Skellam probabilities when alpha=0.",
   "source_reference_probability_sha256": "fada0126ff414e9df67390b6cbdc825c64bf530ac92d6e213fb120609b525939"

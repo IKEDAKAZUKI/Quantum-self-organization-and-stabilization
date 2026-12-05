@@ -185,7 +185,7 @@ def reaggregate_late(output):
                 require(row["kind"] == "mixture" and row["k"] == 4
                         and row["source"] == "fixed400", "Stripe reference selection differs")
             else:
-                require(row["kind"] == "baseline" and row["candidate"] == "single_v26",
+                require(row["kind"] == "baseline" and row["candidate"] == "single_gaussian",
                         f"Single-Gaussian reference selection differs for {family}")
         audits.append({"family": family, "lower_parents": 252, "upper_parents": 192,
                        "shared_parents": 192, "lower_only_parents": 60})

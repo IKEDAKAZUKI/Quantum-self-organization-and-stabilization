@@ -53,8 +53,8 @@ def main() -> None:
     with tempfile.TemporaryDirectory(prefix="qtp-package-gate-") as temporary:
         parent = Path(temporary)
         root, names = fixture(parent, "explicit")
-        # An old PDF and unselected JSON would have matched the old suffix scan.
-        (root / "figures/old_v45.pdf").write_bytes(b"old image")
+        # Unselected files must stay outside the archive and its data hashes.
+        (root / "figures/old_v1.pdf").write_bytes(b"old image")
         (root / "data/old.json").write_text('{"obsolete": true}\n')
         first = parent / "first.zip"
         package.make_package(root, first)
@@ -90,7 +90,7 @@ def main() -> None:
 
         for index, bad in enumerate(["../outside.json", "/outside.json", "data/../outside.json",
                                       "data//current.json", "data/./current.json", "data\\current.json",
-                                      ".", "C:/outside.json", "history/old.json", "figures/old_v45.pdf"]):
+                                      ".", "C:/outside.json", "history/old.json", "figures/old_v1.pdf"]):
             root, names = fixture(parent, f"unsafe_{index}")
             selection(root, names + [bad])
             expect_error(lambda: package.load_selection(root), ValueError)

@@ -2,7 +2,7 @@
 """Train-only optimization of the saved homogeneous path reference.
 
 No new physical trajectories are generated. The validation comparison is
-between the fixed v22 reference and one candidate optimized on training.
+between the fixed baseline reference and one candidate optimized on training.
 Evaluation is a separate command and reads the frozen selection first.
 """
 import os
@@ -28,19 +28,19 @@ def hash_file(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def load_modules(v22):
+def load_modules(reference_root):
     sys.dont_write_bytecode = True
-    sys.path.insert(0, str(v22))
+    sys.path.insert(0, str(reference_root))
     rec = importlib.import_module('recover_lower_reference')
     return rec, rec.tr, rec.lo
 
 
-def input_data(v22, evaluation=False):
+def input_data(reference_root, evaluation=False):
     path = ROOT / 'inputs' / ('evaluation.npz' if evaluation else 'development.npz')
     if not path.exists():
         path.parent.mkdir(exist_ok=True)
         matches = []
-        for source in (v22 / 'lower_recovery').glob('inputs_*.npz'):
+        for source in (reference_root / 'lower_recovery').glob('inputs_*.npz'):
             with np.load(source) as z:
                 ids = np.unique(z['parent_ids'])
                 is_eval = bool(np.all(ids % 8 >= 4))
@@ -74,11 +74,11 @@ def scores(data, indices, alpha, base, duration, rec, lo, role, candidate):
     return rows
 
 
-def develop(v22):
+def develop(reference_root):
     started = time.time()
-    rec, tr, lo = load_modules(v22)
+    rec, tr, lo = load_modules(reference_root)
     training, validation, _, _ = tr.split()
-    data = input_data(v22)
+    data = input_data(reference_root)
     design = dict(target='labyrinth autonomous lower entropy at t=400',
                   training_ids=training.tolist(), validation_ids=validation.tolist(),
                   baseline=dict(alpha=2.5, base=2.5, duration=0.1),
@@ -88,7 +88,7 @@ def develop(v22):
                   optimization_bounds=[[0., 10.], [0.25, 6.]],
                   continuous_method='bounded Powell on the best coarse training point at each duration',
                   candidate_rule='One candidate with largest aggregate training objective, then round alpha and base to three decimal places.',
-                  validation_rule='Accept only when the full per-parent validation mean exceeds the fixed v22 reference.',
+                  validation_rule='Accept only when the full per-parent validation mean exceeds the fixed baseline reference.',
                   evaluation_accessed=False, new_physical_histories=0,
                   numerical_allowance_per_cell=rec.TOL,
                   optimization_objective='Cross entropy minus a moment-dual upper on the mean training path cost. Parent costs are evaluated separately for validation and evaluation.')
@@ -132,7 +132,7 @@ def develop(v22):
     assert base>0
     pd.DataFrame(calls).to_csv(ROOT/'training_objective_calls.csv',index=False)
     (ROOT/'training_optimization.json').write_text(json.dumps(opt_results,indent=2)+'\n')
-    candidates=[('v22_baseline',2.5,2.5,.1),('training_optimized',alpha,base,duration)]
+    candidates=[('baseline_reference',2.5,2.5,.1),('training_optimized',alpha,base,duration)]
     raw=[]
     for candidate,a,b,dt in candidates:
         for role,ids in [('training',training),('validation',validation)]:
@@ -148,7 +148,7 @@ def develop(v22):
                             lower_S=float(g.lower_S.mean()),mcse=float(g.lower_S.std(ddof=1)/np.sqrt(len(g)))))
     table=pd.DataFrame(summary);table.to_csv(ROOT/'development_summary.csv',index=False)
     v=frame[frame.role.eq('validation')].pivot(index='parent_id',columns='candidate',values='lower_S')
-    gain=v.training_optimized-v.v22_baseline
+    gain=v.training_optimized-v.baseline_reference
     accepted=bool(gain.mean()>0)
     frozen=dict(alpha=alpha if accepted else 2.5,base=base if accepted else 2.5,
                 duration=duration if accepted else .1,accepted=accepted,
@@ -157,41 +157,41 @@ def develop(v22):
                 development_design_sha256=hash_file(ROOT/'development_design.json'),
                 development_scores_sha256=hash_file(ROOT/'development_parent_scores.csv.gz'),
                 evaluation_accessed=False,
-                evaluation_scope='Original v22 held-out parent trajectories, reused in sequential reference development.',
+                evaluation_scope='Held-out parent trajectories, reused in sequential reference development.',
                 new_physical_histories=0,runtime_seconds=time.time()-started)
     (ROOT/'frozen_selection.json').write_text(json.dumps(frozen,indent=2)+'\n')
     print(json.dumps(frozen,indent=2),flush=True)
 
 
-def evaluate(v22):
+def evaluate(reference_root):
     frozen=json.loads((ROOT/'frozen_selection.json').read_text())
     assert frozen['accepted'], 'No validation-supported refinement was selected.'
-    rec,tr,lo=load_modules(v22)
+    rec,tr,lo=load_modules(reference_root)
     frozen_hash=hash_file(ROOT/'frozen_selection.json')
-    data=input_data(v22,True)
+    data=input_data(reference_root,True)
     alpha,base,duration=(frozen[k] for k in ['alpha','base','duration'])
     take=np.flatnonzero(np.isclose(data['duration'],duration,rtol=0,atol=1e-12))
     assert len(take)==252
     frame=pd.DataFrame(scores(data,take,alpha,base,duration,rec,lo,'evaluation','training_optimized'))
-    previous=pd.read_csv(v22/'lower_recovery/evaluation_parent_scores.csv').pivot(index='parent_id',columns='target',values='score')
+    previous=pd.read_csv(reference_root/'lower_recovery/evaluation_parent_scores.csv').pivot(index='parent_id',columns='target',values='score')
     for target in ['S','N','SE']:
-        frame['v22_lower_'+target]=previous.loc[frame.parent_id,target].to_numpy()
-        frame['paired_gain_'+target]=frame['lower_'+target]-frame['v22_lower_'+target]
+        frame['baseline_lower_'+target]=previous.loc[frame.parent_id,target].to_numpy()
+        frame['paired_gain_'+target]=frame['lower_'+target]-frame['baseline_lower_'+target]
     frame.to_csv(ROOT/'evaluation_parent_scores.csv',index=False)
     out=[]
     for target in ['S','N','SE']:
         x=frame['lower_'+target];g=frame['paired_gain_'+target]
         out.append(dict(target=target,parents=len(frame),lower=float(x.mean()),
                         lower_mcse=float(x.std(ddof=1)/np.sqrt(len(x))),
-                        v22_lower=float(frame['v22_lower_'+target].mean()),
+                        baseline_lower=float(frame['baseline_lower_'+target].mean()),
                         paired_gain=float(g.mean()),paired_gain_mcse=float(g.std(ddof=1)/np.sqrt(len(g)))))
     pd.DataFrame(out).to_csv(ROOT/'evaluation_summary.csv',index=False)
-    up=pd.read_csv(v22/'upper_final/original192_scores.csv').set_index('parent_id').upper_S
+    up=pd.read_csv(reference_root/'upper_final/original192_scores.csv').set_index('parent_id').upper_S
     lower=frame.set_index('parent_id').lower_S
     common=lower.index.intersection(up.index)
     from finalize_bounds import combination
     _, primary_mcse = combination([(1.,lower),(-1.,up)])
-    separate=pd.read_csv(v22/'upper_final/previous_confirmation512_scores.csv').upper_S
+    separate=pd.read_csv(reference_root/'upper_final/previous_confirmation512_scores.csv').upper_S
     result=dict(selected=frozen,results=out,frozen_selection_sha256=frozen_hash,
                 primary_comparison=dict(lower=float(lower.mean()),upper=float(up.mean()),gap=float(lower.mean()-up.mean()),mcse=float(primary_mcse),lower_parents=len(lower),upper_parents=len(up),shared_parents=len(common)),
                 reused_512_comparison=dict(lower=float(lower.mean()),upper=float(separate.mean()),gap=float(lower.mean()-separate.mean()),mcse=float(np.sqrt(lower.var(ddof=1)/len(lower)+separate.var(ddof=1)/len(separate))),lower_parents=len(lower),upper_parents=len(separate)),
@@ -204,10 +204,9 @@ def evaluate(v22):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    default=ROOT.parents[1]/'work_v22/entropy'
-    if not default.exists(): default=ROOT.parents[1]/'v22/entropy'
-    parser.add_argument('--v22',type=Path,default=default)
+    parser.add_argument('--reference-root',type=Path,required=True,
+                        help='Directory containing recover_lower_reference.py, lower_recovery and upper_final inputs')
     parser.add_argument('--mode',choices=['develop','evaluate'],required=True)
     args=parser.parse_args()
-    if args.mode=='develop':develop(args.v22.resolve())
-    else:evaluate(args.v22.resolve())
+    if args.mode=='develop':develop(args.reference_root.resolve())
+    else:evaluate(args.reference_root.resolve())

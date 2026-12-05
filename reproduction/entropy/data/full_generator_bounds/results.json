@@ -1,7 +1,7 @@
 {
   "schema": "QTP-full-generator-bounds-results-1",
   "scope": "Analytical full-generator temporal-mode bounds of Appendix E.6 for the original six conditions. The lower curve is the simple record lower bound L. No new trajectories, reference fits or statistical claims.",
-  "input_sha256": "2e5f65cb8812ce13f040e15983c4ae24bb7dc0f9344b8e5f31ff9b8ebb2e25db",
+  "input_sha256": "7365461d83500c2b6cb51312df48696c80550985d68ef251071fc9532f809fa8",
   "verified_sources": [
     {
       "path": "manuscript/parameters.tex",
@@ -9,7 +9,7 @@
     },
     {
       "path": "data/models/coherence_parameters.json",
-      "sha256": "14bb27a1f64482534a876783e39e9910df9926c477fe260b9845ed2a87ff37df"
+      "sha256": "76d86fb440c6dbf0c178fe66d71268d4ac633605b9d2972864bff8efb08f4250"
     },
     {
       "path": "manuscript/methods.tex",

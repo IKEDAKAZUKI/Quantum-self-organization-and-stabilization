@@ -18,8 +18,8 @@ SELECTION_FILE = "DISTRIBUTION_FILES.json"
 DATA_HASH_FILE = "SOURCE_DATA_SHA256.json"
 MANIFEST_FILE = "DISTRIBUTION_MANIFEST.json"
 GENERATED_FILES = {DATA_HASH_FILE, MANIFEST_FILE}
-RELEASE = "QTP entropy v66"
-ARCHIVE_ROOT = "QTP_Entropy_Reproduction_v66"
+RELEASE = "QTP entropy reproduction"
+ARCHIVE_ROOT = "QTP_Entropy_Reproduction"
 FORBIDDEN_DIRECTORIES = {
     "history", "archive", "archives", "feedback", "validation", "review",
     "__pycache__", ".pytest_cache", "node_modules", ".git", "qa",
@@ -42,9 +42,8 @@ def validate_relative_name(name: str) -> None:
     if any(part.lower() in FORBIDDEN_DIRECTORIES or re.fullmatch(r"v\d+", part.lower())
            for part in path.parts[:-1]):
         raise ValueError(f"Historical or temporary directory is not distributable: {name}")
-    for match in re.finditer(r"(?:^|[_-])v(\d+)(?=[_.-]|$)", path.name, flags=re.IGNORECASE):
-        if match.group(1) != "66":
-            raise ValueError(f"A previous-release filename was selected: {name}")
+    if re.search(r"(?:^|[_-])v\d+(?=[_.-]|$)", path.name, flags=re.IGNORECASE):
+        raise ValueError(f"Version-tagged filenames are not distributable: {name}")
 
 
 def regular_file(root: Path, name: str, allow_missing: bool = False) -> Path:
@@ -76,7 +75,7 @@ def load_selection(root: Path = ROOT) -> tuple[str, ...]:
     if selection.get("schema") != "QTP-current-distribution-1":
         raise ValueError("Unrecognized distribution selection schema.")
     if selection.get("release") != RELEASE or selection.get("archive_root") != ARCHIVE_ROOT:
-        raise ValueError("The selection must identify the current release and archive root.")
+        raise ValueError("The selection must identify the reproduction package and archive root.")
     names = selection.get("files")
     if not isinstance(names, list):
         raise ValueError("The selected files must be an explicit JSON array.")

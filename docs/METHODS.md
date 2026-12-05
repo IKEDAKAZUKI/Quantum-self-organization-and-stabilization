@@ -1,6 +1,6 @@
 # Equations and public functions
 
-Equation and section references follow manuscript revision 66 of *Quantum entanglement as a resource for self-organization and stabilization*, with the environmental model in Section 5 and numerical methods in Appendix D. Stable LaTeX labels and the corresponding numbers are recorded in [EQUATION_MAP.json](../reproduction/entropy/EQUATION_MAP.json).
+Equation and section references follow *Quantum entanglement as a resource for self-organization and stabilization*, with the environmental model in Section 5 and numerical methods in Appendix D. Stable LaTeX labels and the corresponding numbers are recorded in [EQUATION_MAP.json](../reproduction/entropy/EQUATION_MAP.json).
 
 | Function or implementation | Article | Meaning |
 |---|---|---|

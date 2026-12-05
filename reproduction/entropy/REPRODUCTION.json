@@ -1,7 +1,5 @@
 {
   "schema": "QTP-reproduction-metadata-1",
-  "manuscript_revision": 66,
-  "settings_preserved_from_revision": 62,
   "repository": "https://github.com/IKEDAKAZUKI/Quantum-self-organization-and-stabilization",
   "repository_directory": "reproduction/entropy",
   "path_base": "directory_containing_this_file",
@@ -24,9 +22,6 @@
     "persistence_time_scope": "predetermined_observation_times_only",
     "uninterrupted_continuous_time_persistence_claimed": false,
     "monte_carlo_standard_errors_are_simultaneous_confidence_bands": false,
-    "new_physical_trajectories_in_this_revision": 0,
-    "new_reference_fits_in_this_revision": 0,
-    "new_probability_events_in_this_revision": 0,
     "completion_probability_bounds_extend_by_irreversibility_to_all_times_at_least": 400,
     "completion_based_register_entropy_upper_bounds_extend_to_all_times_at_least": 400
   },
@@ -142,7 +137,11 @@
         "panel_c_bound_color": "#333333",
         "empirical_path_coordinates_unchanged": true,
         "source_panel_bytes_unchanged": true
-      }
+      },
+      "included_outputs": [
+        "figures/entropy_diagnostics.pdf",
+        "figures/entropy_common_times.pdf"
+      ]
     },
     "unavailable_in_this_entropy_bundle": [
       "full_physical_histories",
@@ -159,7 +158,11 @@
       "checked_source_files": 10,
       "audit": "code/reference_definition/reference_definition_audit.json",
       "executed_by_standard_replay": false,
-      "historical_imports_and_paths_preserved": true
+      "direct_execution_requires_additional_inputs": true,
+      "additional_python_packages": [
+        "pandas"
+      ],
+      "input_requirements": "code/reference_definition/README.txt"
     }
   },
   "observation_design": {
@@ -662,11 +665,7 @@
       "validation": 4,
       "refit": 16,
       "independent_evaluation": 16,
-      "archived_source": {
-        "revision": 62,
-        "file": "README.txt",
-        "heading": "SAMPLING AND OBSERVATION SETTINGS"
-      }
+      "source_pointer": "#/settings_provenance"
     },
     "common_ensembles": [
       {
@@ -908,18 +907,14 @@
         300
       ],
       "exact_certified_observation_subset_available_in_compact_bundle": false,
-      "observation_count_status": "preserved_archived_design_count",
+      "observation_count_status": "reported_design_count",
       "inactive_register_exposure": "A_tau*Delta_t-sum_j(t-T_j)",
       "maximum_physical_conversion_rate": 0.082,
       "conditions": [
         "Lambda_max*Delta_t<=exp(1)*ln(2)",
         "0<lambda0<=ln(2)/Delta_t"
       ],
-      "archived_source": {
-        "revision": 62,
-        "file": "README.txt",
-        "heading": "REGISTER IMPLEMENTATION AND PROBABILITY ALLOCATION"
-      }
+      "source_pointer": "#/settings_provenance"
     },
     "register_upper": {
       "history_assignment": {
@@ -1057,7 +1052,7 @@
     "long_time_scope": "fixed_finite_lattice_and_fixed_occupation_cutoff",
     "endpoint_fraction_supplements_remain_in_code_and_saved_results": true
   },
-  "lyapunov_historical_summary": {
+  "lyapunov_validation_summary": {
     "autonomous_runs": 48,
     "stored_post_classicalization_configurations": 9225,
     "end_time": 1200,
@@ -1074,12 +1069,8 @@
     "finite_noise_statement": "Observed persistence over the reported simulation interval.",
     "raw_configurations_in_entropy_bundle": false,
     "rerun_by_reproduce_py": false,
-    "status": "preserved_historical_validation_summary",
-    "archived_source": {
-      "revision": 62,
-      "file": "README.txt",
-      "heading": "LYAPUNOV CONFIGURATION CHECKS"
-    }
+    "status": "reported_validation_summary",
+    "source_pointer": "#/settings_provenance"
   },
   "runtime": {
     "historically_validated_python": "3.12",
@@ -1126,9 +1117,10 @@
       "absolute": 2e-13
     }
   },
-  "settings_source_archive": {
-    "name": "QTP_Readability_Revision_v62.zip",
-    "sha256": "5bfc5f353ce766e51d3c7b798f509be003d450e815b19f5ece7014cb015dd545"
+  "settings_provenance": {
+    "repository_commit": "7aed1230967cc1963ccc128b7cd8c2403b4cadc7",
+    "path": "reproduction/entropy/REPRODUCTION.json",
+    "sha256": "a5f19aa0c9698aead89446357a44797dce3f2d6ef37fe62de4e649d9efc56da7"
   },
   "source_fragments": {
     "purpose": [

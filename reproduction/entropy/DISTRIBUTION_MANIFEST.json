@@ -1,33 +1,33 @@
 {
-  "release": "QTP entropy v66",
+  "release": "QTP entropy reproduction",
   "scope": "Only the checked current paths in DISTRIBUTION_FILES.json are distributed.",
   "selection_file": "DISTRIBUTION_FILES.json",
   "data_hashes_file": "SOURCE_DATA_SHA256.json",
   "files": [
     {
       "path": "DISTRIBUTION_FILES.json",
-      "bytes": 3525,
-      "sha256": "a2d640159b9608bceb65aeadb942ed197555b479c21aa970890e191091b7ab34"
+      "bytes": 3493,
+      "sha256": "cd21fa03b2f02ccf083b93c149842706ff7fb180202757e6760fdce5f43e2b26"
     },
     {
       "path": "EQUATION_MAP.json",
-      "bytes": 14582,
-      "sha256": "5ebf7127710c15057b28b1241e28b7c3d67a3a65f8c3bb829f4d98b9f665e927"
+      "bytes": 14501,
+      "sha256": "72377b108d561d624ec8f34e967fccd89049bad24b7d09f683273f864bb080b8"
     },
     {
       "path": "README.md",
-      "bytes": 322,
-      "sha256": "a4254c308a7bde7474e912b4ef5f94375203c106787aba05dfedf6ef392276b6"
+      "bytes": 556,
+      "sha256": "42f14274fd9a17599a169ed82798b56f43200f387b20e3c650701c3c0f89ccd7"
     },
     {
       "path": "REPRODUCTION.json",
-      "bytes": 28790,
-      "sha256": "a5f19aa0c9698aead89446357a44797dce3f2d6ef37fe62de4e649d9efc56da7"
+      "bytes": 28586,
+      "sha256": "66e2e87a69fcd799f1e900c42054279a2b28a7fef6e3274a9b24f58841c3ca22"
     },
     {
       "path": "SOURCE_DATA_SHA256.json",
       "bytes": 3084,
-      "sha256": "2e65990d77698cd4e8e43a893b70e1eaf75ecc79d4a8a0e0b14938b803bb2902"
+      "sha256": "f5cf9147041b06b02015e31816a2bd2b122969e220f4ce2c2eae40ca9b3c79ec"
     },
     {
       "path": "code/coherence_comparison/evaluate_coherence_gap.py",
@@ -36,8 +36,8 @@
     },
     {
       "path": "code/count_sector_increase/README.txt",
-      "bytes": 8118,
-      "sha256": "a1bbc6a978183b174222543f37f7398853cb74bb4922218f6e980098ac72a6a9"
+      "bytes": 7985,
+      "sha256": "6ef373c618052ccd397b5e2209ee518f06f9593382207dcf6d890d6d1a809e9c"
     },
     {
       "path": "code/count_sector_increase/verify_count_sector_increase.py",
@@ -46,13 +46,13 @@
     },
     {
       "path": "code/distribution/check_packaging.py",
-      "bytes": 6115,
-      "sha256": "475fc3f89c0a258a3a454d18f55d8fb1350b6530d9ff25e6295af25e69a4520a"
+      "bytes": 6110,
+      "sha256": "318290c7633dc55c5ae72eefabeddbbdc232a218d3923b6bc5fca8ff2edb8b31"
     },
     {
       "path": "code/figures/README.txt",
-      "bytes": 2244,
-      "sha256": "c19cb57b58246e008ceb61432f9d28ef80abcad5c9514a90fd9b2f5112833244"
+      "bytes": 1703,
+      "sha256": "052f657d8ef8d522fdb3c224c4bd8cbaa3a1083f22915db717027902c2767aec"
     },
     {
       "path": "code/figures/compose_figures.py",
@@ -71,8 +71,8 @@
     },
     {
       "path": "code/full_generator_bounds/README.txt",
-      "bytes": 4757,
-      "sha256": "4996983e87e610ada2180b0333ed8b8347e0d51d1674e8697f807836c952e906"
+      "bytes": 4759,
+      "sha256": "32b1922ca7ea4b3598fbb6c10400eb362150a15710eeed9324d258f0f10e650a"
     },
     {
       "path": "code/full_generator_bounds/evaluate_bounds.py",
@@ -86,13 +86,13 @@
     },
     {
       "path": "code/reference_definition/README.txt",
-      "bytes": 2588,
-      "sha256": "38626de987d53b721c57b6671045b3bfc141a1f0078cd3efeb2e843dacb5a766"
+      "bytes": 2682,
+      "sha256": "c360c7448c044633edc37b7ace623e7e6cc1458cccec03550c002b3978ac5401"
     },
     {
       "path": "code/reference_definition/SOURCE_SHA256SUMS.txt",
       "bytes": 896,
-      "sha256": "ffa2fbea71010ed296ef6b238dae01381a6c62df7971ff6c643739f844fdffc4"
+      "sha256": "7835a84f319643cddcbb472ea9a0f2fd47dccdb31a83bbbf8d0ecb7a77f43f65"
     },
     {
       "path": "code/reference_definition/common_time_entropy_jump.cpp",
@@ -111,13 +111,13 @@
     },
     {
       "path": "code/reference_definition/lower_provenance.json",
-      "bytes": 1163,
-      "sha256": "727c37de4211b88f90ae9503b664542cbeaad7a4f01c45cf1538176d6e7d368a"
+      "bytes": 1135,
+      "sha256": "79db6240af16190721707c38964be3090e1ec8c24ce32ab597f82ff5b39a9c82"
     },
     {
       "path": "code/reference_definition/reference_definition_audit.json",
-      "bytes": 6951,
-      "sha256": "a553b6e4f0ac8debfc6f273bdfe75f443df7a3a08a63fc9b51a5303e362ec2c8"
+      "bytes": 4836,
+      "sha256": "e19012eeae20d684ad654562c78e8bba18008ab2b9edeb1ce11411ccc6783067"
     },
     {
       "path": "code/reference_definition/reference_probabilities.py",
@@ -126,8 +126,8 @@
     },
     {
       "path": "code/reference_definition/refine_homogeneous_reference.py",
-      "bytes": 12107,
-      "sha256": "9badbfd7be363104266bb6f8d00c4a3acd808a63276c5dc053713769d6583d75"
+      "bytes": 12315,
+      "sha256": "0ecbd50827bd730747e50b87db5f30332666e666141f441f3405e0d04b248a44"
     },
     {
       "path": "code/reference_definition/score_common_windows.py",
@@ -136,8 +136,8 @@
     },
     {
       "path": "code/reference_definition/score_lower.py",
-      "bytes": 7329,
-      "sha256": "a924c0dbe9f6287f12bb30b50267b8d7a1e91d043cb6abdf8272b84398239915"
+      "bytes": 7983,
+      "sha256": "3a7691a2f7163bcb1d41c19adbc33d1782b539fa56e65f13a72623316abdcb97"
     },
     {
       "path": "code/reference_definition/support_consistency.json",
@@ -151,8 +151,8 @@
     },
     {
       "path": "code/release_claims/verify_claims.py",
-      "bytes": 23564,
-      "sha256": "897b439f19ec6357931df6ae8ce81c4858a10cd4a780c80debb1c9345eebb882"
+      "bytes": 23569,
+      "sha256": "defa36a86487198ece3bcdb85f305a82c6d6589cc08f5941007f0f1b194a3265"
     },
     {
       "path": "code/reservoir_correlations/evaluate_record_bound.py",
@@ -162,12 +162,12 @@
     {
       "path": "data/count_sector_increase/inputs.json",
       "bytes": 2489,
-      "sha256": "3a0f04afe2cb64990eb35510e5a009613629548f006381bf6391ebff006bfc64"
+      "sha256": "b6bb84763cd7222de6107352edbe1503edda33c0cb01ed2c68a63bdaed2a03e9"
     },
     {
       "path": "data/count_sector_increase/results.json",
       "bytes": 9704,
-      "sha256": "b634762d8423ea8d4e5e374d502261ff732799457f79d3cf2cde8ff65c6e6480"
+      "sha256": "bd08ea36f189d04c6f8d1a86d22072e2e6154731a756531a2c49d8db35209ece"
     },
     {
       "path": "data/figure_panels/entropy_classicalization.pdf",
@@ -186,8 +186,8 @@
     },
     {
       "path": "data/figure_panels/provenance.json",
-      "bytes": 1302,
-      "sha256": "9aea357a7171e574f8210259b918a36179e43c6482abf7c33bfa685c763d626b"
+      "bytes": 1275,
+      "sha256": "a93581a23a00c6f1b26400e266c1f1375a2d3e6a0c8c5bc0470488d6aa7717a5"
     },
     {
       "path": "data/full_generator_bounds/curve.csv",
@@ -197,17 +197,17 @@
     {
       "path": "data/full_generator_bounds/inputs.json",
       "bytes": 2112,
-      "sha256": "2e5f65cb8812ce13f040e15983c4ae24bb7dc0f9344b8e5f31ff9b8ebb2e25db"
+      "sha256": "7365461d83500c2b6cb51312df48696c80550985d68ef251071fc9532f809fa8"
     },
     {
       "path": "data/full_generator_bounds/results.json",
       "bytes": 5989,
-      "sha256": "9ffda75e0dbede5591bf7ada1a3a2009c71265f7bfadb69283c82348b67206ec"
+      "sha256": "f0df418ed5d336ac34cb933181ae20a0f0c49ce3983343f0001c36d434bbd483"
     },
     {
       "path": "data/models/coherence_parameters.json",
-      "bytes": 691,
-      "sha256": "14bb27a1f64482534a876783e39e9910df9926c477fe260b9845ed2a87ff37df"
+      "bytes": 687,
+      "sha256": "76d86fb440c6dbf0c178fe66d71268d4ac633605b9d2972864bff8efb08f4250"
     },
     {
       "path": "data/models/leakage_repair_parameters.json",
@@ -231,13 +231,13 @@
     },
     {
       "path": "data/protocol_entropy/late_frozen_plan.json",
-      "bytes": 8939,
-      "sha256": "440814584f967bcbecbcdeacc02592c5c806ac7d20696346c06c10bde49a4b23"
+      "bytes": 8961,
+      "sha256": "f0055775e3d949e919a255c82aa54282a340d3dc4d2abbe0efd4963b05b0fef8"
     },
     {
       "path": "data/protocol_entropy/late_frozen_selection.json",
-      "bytes": 17211,
-      "sha256": "2759d25c86a175d446de508200540f607de84f8fecf4891c794aebc7376e030f"
+      "bytes": 17261,
+      "sha256": "180109cbc5252a2cf1de252e15ad421d0aee13948a1565843b180aa991a33dc1"
     },
     {
       "path": "data/protocol_entropy/late_mean_covariance.csv",
@@ -261,8 +261,8 @@
     },
     {
       "path": "data/protocol_entropy/main_summary.json",
-      "bytes": 579594,
-      "sha256": "17fa28a688e52bcd6050dd5ca068bc175d055b6247f8488d24b50017dc967106"
+      "bytes": 578311,
+      "sha256": "0cb19c0166fd7a817dff1abe366a7cf1b87572e26113303f433686bc0c66095b"
     },
     {
       "path": "data/protocol_entropy/matched_entropy_bounds.csv",
@@ -271,8 +271,8 @@
     },
     {
       "path": "data/protocol_entropy/original_score_sources.json",
-      "bytes": 769,
-      "sha256": "afba421feffc2026d63cd1e184022ca44ccebcbc98388615eb83bb736087e9ea"
+      "bytes": 864,
+      "sha256": "6c53d34fa507cfcfe9c320f1bbd41bf9087ee5d027c59998fe683b4513f511cb"
     },
     {
       "path": "data/reference_results/coherence_comparison/uniform_gap_certificate.json",
@@ -287,17 +287,27 @@
     {
       "path": "data/release_claims/results.json",
       "bytes": 10729,
-      "sha256": "4577f1723ad9b509d1721b01a333e8497ceadd47895d80edec2ebfd0b23b0959"
+      "sha256": "31f1864e6a34e0f1b3e423168316413cb7d8182b8bdbed3d386a5a2d15bef59c"
+    },
+    {
+      "path": "figures/entropy_common_times.pdf",
+      "bytes": 21925,
+      "sha256": "a6d0717b972a842d6f3fce8989f8347c827a9fe348f5364fb018841afc9702aa"
+    },
+    {
+      "path": "figures/entropy_diagnostics.pdf",
+      "bytes": 39941,
+      "sha256": "7d26e122b73848793e47f04b80ddf754d1c6c1dc093647c1bb8f4da8bce9e3b5"
     },
     {
       "path": "manuscript/comparison_proof.tex",
-      "bytes": 9357,
-      "sha256": "84ae47010cf445d2e9b03615038f1ec40d16d6b3c2ef479e32b53f61611dabc5"
+      "bytes": 9333,
+      "sha256": "97d4a9b6deba0552137e089ff0d64b8ab413837e2eeb48b5a3697f91ea317348"
     },
     {
       "path": "manuscript/methods.tex",
-      "bytes": 4277,
-      "sha256": "60c031ae2fa40c15fd7f27dcedf7659b377ce2e5e4d1deca9c91b837cfe89f4e"
+      "bytes": 4233,
+      "sha256": "ab9e488702e061333588b3788cb95a2840d4a9d240099dcacffcbcc1748eea12"
     },
     {
       "path": "manuscript/parameters.tex",
@@ -306,18 +316,18 @@
     },
     {
       "path": "package.py",
-      "bytes": 8033,
-      "sha256": "cc73a6f3025f32b6839ef7ba350f941942d069c5e49a808d40e1a1935571dc99"
+      "bytes": 7996,
+      "sha256": "bf37dba783202c47d1e396817cefa0094497c55d0a9f9c17ada3a729d33b2e7e"
     },
     {
       "path": "parts/entropy_output_bounds.tex",
-      "bytes": 8632,
-      "sha256": "4b2dfaea7dd7f20eb5cdad9b6f71a66b22038da546989c3b6ea8792edeba4a11"
+      "bytes": 8565,
+      "sha256": "296887171ab28e4bed2797ac34202ba9dda197c79df070d07f235c7fb1605605"
     },
     {
       "path": "parts/entropy_reservoir_sectors.tex",
-      "bytes": 9571,
-      "sha256": "878c4f656141748271706bd8bf60554419a4358d6cc1263206bf21b01d232aa3"
+      "bytes": 9501,
+      "sha256": "7749a78d213eafa69768f123701cb3354324de94e6b220c13128e03d2938367d"
     },
     {
       "path": "reproduce.py",
